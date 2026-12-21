@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-19",
- "note": "《魏书》原文与白话语料，据公开整理本清洗切分。",
- "texts": [
-  {
-   "id": "baiwen",
-   "title": "魏书·原文（繁体·整理本）",
-   "abbr": "繁文",
-   "lang": "zh-Hant",
-   "file": "",
-   "chapterDir": "corpus/texts/chapters/baiwen",
-   "units": 129,
-   "chars": 1100747,
-   "kind": "原文"
-  },
-  {
-   "id": "baiwen_cn",
-   "title": "魏书·原文（简体）",
-   "abbr": "简文",
-   "lang": "zh-Hans",
-   "file": "",
-   "chapterDir": "corpus/texts/chapters/baiwen_cn",
-   "units": 129,
-   "chars": 1100747,
-   "kind": "原文·简体"
-  },
-  {
-   "id": "zh",
-   "title": "魏书·白话今译",
-   "abbr": "白话",
-   "lang": "zh-Hans",
-   "file": "",
-   "chapterDir": "corpus/texts/chapters/zh",
-   "units": 95,
-   "chars": 831853,
-   "kind": "白话"
-  }
- ],
- "materials": [],
- "statusVocab": [
-  {
-   "id": "readable",
-   "label": "全文入库",
-   "desc": "已在站内接入逐篇阅读"
-  }
- ]
+  "updated": "2026-12-19",
+  "note": "《魏书》原文与白话语料，据公开整理本清洗切分。",
+  "texts": [
+    {
+      "id": "baiwen",
+      "title": "魏书·原文（繁体·整理本）",
+      "abbr": "繁文",
+      "lang": "zh-Hant",
+      "file": "",
+      "chapterDir": "corpus/texts/chapters/baiwen",
+      "units": 130,
+      "chars": 1214884,
+      "kind": "原文"
+    },
+    {
+      "id": "baiwen_cn",
+      "title": "魏书·原文（简体）",
+      "abbr": "简文",
+      "lang": "zh-Hans",
+      "file": "",
+      "chapterDir": "corpus/texts/chapters/baiwen_cn",
+      "units": 130,
+      "chars": 1214884,
+      "kind": "原文·简体"
+    },
+    {
+      "id": "zh",
+      "title": "魏书·白话今译",
+      "abbr": "白话",
+      "lang": "zh-Hans",
+      "file": "",
+      "chapterDir": "corpus/texts/chapters/zh",
+      "units": 95,
+      "chars": 831853,
+      "kind": "白话"
+    }
+  ],
+  "materials": [],
+  "statusVocab": [
+    {
+      "id": "readable",
+      "label": "全文入库",
+      "desc": "已在站内接入逐篇阅读"
+    }
+  ]
 }
