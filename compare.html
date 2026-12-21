@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<script src="./js/theme-init.js?v=21cc7cbd"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国通史本体论 · 数据对照</title>
+<meta name="description" content="老数据（舆图内嵌数据集）与新本体（结构化时空本体）的规模、结构与能力对照，兼列图层包登记表。">
+<link rel="icon" href="./assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/tongshi.css?v=21cc7cbd">
+<link rel="stylesheet" href="./css/theme.css?v=21cc7cbd">
+<style>
+  .cmp-table { width:100%; border-collapse:collapse; margin-top:14px; font-size:13px; }
+  .cmp-table th, .cmp-table td { padding:9px 12px; border-bottom:1px solid var(--hairline); text-align:left; vertical-align:top; }
+  .cmp-table thead th { font-family:var(--serif-stack); font-size:12.5px; color:var(--text-secondary); font-weight:600;
+    border-bottom:1px solid rgba(198,149,43,.45); white-space:nowrap; }
+  .cmp-table tbody tr:hover { background:rgba(255,255,255,.55); }
+  .cmp-table .dim { font-family:var(--serif-stack); font-size:14px; font-weight:600; color:var(--text-main); white-space:nowrap; }
+  .num-old { font-family:ui-monospace,Menlo,monospace; font-size:13.5px; color:var(--text-secondary); }
+  .num-new { font-family:ui-monospace,Menlo,monospace; font-size:13.5px; font-weight:600; color:var(--vermilion); }
+  .dash { color:var(--text-muted); }
+  .cmp-note { font-size:12px; color:var(--text-secondary); line-height:1.7; }
+  .cap-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px; margin-top:12px; }
+  .cap { padding:14px 16px; border:1px solid var(--hairline); border-radius:var(--corner-radius); background:rgba(255,255,255,.6); }
+  .cap h3 { font-size:14.5px; color:var(--text-main); }
+  .cap .side { font-size:11px; letter-spacing:.08em; color:var(--amber-gold); }
+  .cap li { font-size:12.5px; line-height:1.85; color:var(--text-secondary); }
+  .cap ul { margin:7px 0 0; padding-left:17px; }
+  .layer-row { display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; padding:11px 15px;
+    border:1px solid var(--hairline); border-radius:10px; background:rgba(255,255,255,.6); }
+  .layer-row + .layer-row { margin-top:7px; }
+  .lr-name { font-family:var(--serif-stack); font-size:14.5px; font-weight:600; }
+  .lr-id { font-family:ui-monospace,Menlo,monospace; font-size:11.5px; color:var(--text-muted); }
+  .lr-tag { font-size:10.5px; padding:0 7px; border-radius:8px; border:1px solid var(--hairline); background:rgba(255,255,255,.7); color:var(--text-secondary); }
+  .lr-tag.on { color:#fff; background:var(--amber-gold); border-color:var(--amber-gold); }
+  .lr-tag.off { color:var(--text-muted); }
+  .lr-file { font-size:11.5px; color:var(--text-secondary); margin-left:auto; }
+</style>
+</head>
+<body data-page="compare">
+
+<header class="th-header">
+  <div class="th-brand">
+    <a href="./index.html" title="回到门厅"><span class="th-seal">中国通史</span></a>
+    <span class="th-sub">本体论 · 数据对照</span>
+  </div>
+  <nav class="th-nav">
+    <a data-nav="home" href="./index.html">门厅</a>
+    <a data-nav="map" href="./map.html">时空舆图</a>
+    <a data-nav="ontology" href="./ontology.html">本体库</a>
+    <a data-nav="sites" href="./sites.html">文献目录</a>
+    <a data-nav="compare" href="./compare.html">数据对照</a>
+    <div class="th-nav-drop">
+      <a class="th-nav-parent" href="./history.html" aria-haspopup="true">正史·通鉴 ▾</a>
+      <div class="th-nav-menu">
+        <span class="th-nav-group">二十四史 · 纪传体</span>
+        <a href="books/shiji/" target="_blank" rel="noopener"><b>1</b>史记</a>
+        <a href="books/hanshu/" target="_blank" rel="noopener"><b>2</b>汉书</a>
+        <a href="books/houhanshu/" target="_blank" rel="noopener"><b>3</b>后汉书</a>
+        <a href="books/sanguozhi/" target="_blank" rel="noopener"><b>4</b>三国志</a>
+        <a href="books/jinshu/" target="_blank" rel="noopener"><b>5</b>晋书</a>
+        <a href="books/songshu/" target="_blank" rel="noopener"><b>6</b>宋书</a>
+        <a href="books/nanqishu/" target="_blank" rel="noopener"><b>7</b>南齐书</a>
+        <a href="books/liangshu/" target="_blank" rel="noopener"><b>8</b>梁书</a>
+        <a href="books/chenshu/" target="_blank" rel="noopener"><b>9</b>陈书</a>
+        <a href="books/weishu/" target="_blank" rel="noopener"><b>10</b>魏书</a>
+        <a href="books/beiqishu/" target="_blank" rel="noopener"><b>11</b>北齐书</a>
+        <a href="books/zhoushu/" target="_blank" rel="noopener"><b>12</b>周书</a>
+        <a href="books/suishu/" target="_blank" rel="noopener"><b>13</b>隋书</a>
+        <a href="books/nanshi/" target="_blank" rel="noopener"><b>14</b>南史</a>
+        <a href="books/beishi/" target="_blank" rel="noopener"><b>15</b>北史</a>
+        <a href="books/jiutangshu/" target="_blank" rel="noopener"><b>16</b>旧唐书</a>
+        <a href="books/xintangshu/" target="_blank" rel="noopener"><b>17</b>新唐书</a>
+        <a href="books/jiuwudaishi/" target="_blank" rel="noopener"><b>18</b>旧五代史</a>
+        <a href="books/xinwudaishi/" target="_blank" rel="noopener"><b>19</b>新五代史</a>
+        <a href="books/songshi/" target="_blank" rel="noopener"><b>20</b>宋史</a>
+        <a href="books/liaoshi/" target="_blank" rel="noopener"><b>21</b>辽史</a>
+        <a href="books/jinshi/" target="_blank" rel="noopener"><b>22</b>金史</a>
+        <a href="books/yuanshi/" target="_blank" rel="noopener"><b>23</b>元史</a>
+        <a href="books/mingshi/" target="_blank" rel="noopener"><b>24</b>明史</a>
+        <span class="th-nav-group th-nav-group2">编年通史</span>
+        <a href="https://yejinlei.github.io/history/pages/zizhitongjian.html" target="_blank" rel="noopener" class="th-nav-special"><b>鑑</b>资治通鉴<span class="th-nav-tag">胡三省注</span></a>
+      </div>
+    </div>
+    <a href="https://github.com/yejinlei/china-history" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section class="hero" style="padding-top:34px">
+    <h1 class="hero-t" style="font-size:32px;letter-spacing:6px;text-indent:6px">数据对照</h1>
+    <p class="hero-s" id="cmp-span">老数据 · 新本体 · 同源两形</p>
+    <p class="hero-d">舆图当前渲染用的是照搬上游的<b>老数据集</b>（内嵌 JS 变量）；<b>新本体库</b>是把同一批内容重排成的结构化实体。两者同源不同形，本页把规模、结构与加载来源并排对照，老数据整批冻结于 <code>legacy/</code>，不再改动。</p>
+  </section>
+
+  <section class="block">
+    <h2 class="ink-title">规模对照 · 老数据 vs 新本体</h2>
+    <p class="note" id="cmp-note">载入中…</p>
+    <table class="cmp-table">
+      <thead>
+        <tr>
+          <th>维度</th>
+          <th>老数据（内嵌数据集）</th>
+          <th>新本体（<code>ontology/</code>）</th>
+          <th>对应与差异</th>
+        </tr>
+      </thead>
+      <tbody id="cmp-body"></tbody>
+    </table>
+  </section>
+
+  <section class="block">
+    <h2 class="ink-title">结构与能力对照</h2>
+    <div class="cap-grid">
+      <div class="cap">
+        <div class="side">老数据</div>
+        <h3>内嵌 JS 变量 · 只供渲染</h3>
+        <ul>
+          <li>以 <code>window.DYNASTY_DATA</code> 等全局变量载入，随页面加载；</li>
+          <li>无稳定 ID、无轴层、无出处与置信度字段，不可按字段检索；</li>
+          <li>自带疆域几何（<code>atlas_snapshots.js</code>），是地图逐期绘制的数据源；</li>
+          <li>口径埋在脚本里，新增数据得改脚本。</li>
+        </ul>
+      </div>
+      <div class="cap">
+        <div class="side">新本体</div>
+        <h3>JSONL 实体库 · 可校验可扩展</h3>
+        <ul>
+          <li>每条实体带稳定 ID、六轴七层归属、<code>source</code>／<code>provenance</code>／<code>confidence</code>；</li>
+          <li>按同人多名、同名多人、同地多名归并，跨站用 <code>crossrefs</code> 互指；</li>
+          <li>按规范不内嵌几何，只留快照键或 <code>geometryRef</code>，另行叠加上图；</li>
+          <li>新增史书只需追加 JSONL 行，页面不必改。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="ink-title">图层包登记表 · 新数据的上图入口</h2>
+    <p class="note">舆图按此表当天加载启用的图层包，按实体 ID 去重合并；子站交包只须在此登记一行。</p>
+    <div id="layer-list" class="onto-list"><p class="note">载入中…</p></div>
+  </section>
+
+  <section class="block">
+    <h2 class="ink-title">为什么老数据不删</h2>
+    <p class="note">老数据是舆图当下的渲染源，也是新本体的母本与对照基准：新本体暂缺疆域几何，地图底图仍取自老数据；将来从更多史书提取时，两者并排比对即可看出增补是否与既有口径一致。归档副本在仓库内 <code>legacy/</code>，逐文件 <code>sha256</code> 留痕于 <code>legacy/MANIFEST.json</code>。</p>
+  </section>
+
+</main>
+
+<footer class="th-foot">
+  中国通史本体论 · 数据对照　|　老数据归档 <code>legacy/</code>　·　新本体 <code>ontology/</code><br>
+  老数据集照搬自开源项目 <a href="https://github.com/DeanChensj/jiangshan-map" target="_blank" rel="noopener">江山时序 Jiangshan Atlas</a>（GPL-3.0）；疆域与政区为示意性近似，非测绘边界，不作界址依据。
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  function fetchJSON(p) {
+    return fetch(p, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error(p + ' HTTP ' + r.status);
+      return r.json();
+    });
+  }
+  function fetchLines(p) {
+    return fetch(p, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error(p + ' HTTP ' + r.status);
+      return r.text();
+    }).then(function (t) {
+      return t.split('\n').filter(function (l) { return l.trim(); }).length;
+    });
+  }
+  function dashIf(v) { return (v === null || v === undefined || v === '' || v === 0) ? '<span class="dash">—</span>' : v; }
+
+  function render() {
+    Promise.all([
+      fetchJSON('legacy/legacy-counts.json'),
+      fetchJSON('ontology/index.json'),
+      fetchJSON('ontology/layers/index.json'),
+      fetchLines('ontology/works.jsonl'),
+    ]).then(function (res) {
+      var L = res[0], onto = res[1], reg = res[2], works = res[3];
+      var c = onto.counts || {};
+      var dl = L.dynasty || {}, lo = L.lore || {}, dt = L.detail || {}, sr = L.sources || {};
+
+      var rows = [
+        { dim: '朝代 Period',   old: dl.periods,        neo: c['periods.jsonl'],  note: '逐朝代骨架，一一对应。' },
+        { dim: '分期 Phase',    old: dl.phases,         neo: c['phases.jsonl'],   note: '朝代内的时段切分，口径一致。' },
+        { dim: '政权 Polity',   old: lo.polityProfiles, neo: c['polities.jsonl'], note: '并立政权简介，一一对应。' },
+        { dim: '人物 Person',   old: lo.personDetails,  neo: c['persons.jsonl'],  note: '档案数一致，新本体另带别名与史源。' },
+        { dim: '地点 Place',    old: dl.settlements + '（分期）／' + dt.placeGazetteer + ' 地名志／' + dt.cityLore + ' 典故',
+                                neo: c['places.jsonl'],
+                                note: '老数据城邑按分期重复计数；新本体按名称＋坐标归并为唯一地点，故总数下降属预期。' },
+        { dim: '事件 Event',    old: dl.milestones + ' 编年 ＋ ' + dt.landmarkEvents + ' 地标',
+                                neo: c['events.jsonl'],
+                                note: '编年与地标合并计 1507；新本体其中 399 条已补正史卷次史源。' },
+        { dim: '纪年 Reign',    old: lo.eraSpans,       neo: c['reigns.jsonl'],   note: '帝王纪年，一一对应。' },
+        { dim: '行迹 Journey',  old: dt.journeys,       neo: c['journeys.jsonl'], note: '历史行迹，一一对应。' },
+        { dim: '廊道 Corridor', old: dt.corridorNodes,  neo: c['corridors.jsonl'],note: '丝路等廊道节点，一一对应。' },
+        { dim: '语音音轨 Audio', old: lo.guqinTracks,   neo: c['audios.jsonl'],   note: '古琴配乐，一一对应；新本体可挂版权、时长与字幕。' },
+        { dim: '事件注音 Pinyin', old: sr.eventPinyin,  neo: c['pinyins.jsonl'],  note: '编年与地标的注音包，一一对应，供旁白朗读。' },
+        { dim: '并立政权纪年 RegionalEra', old: lo.regionalEraTracks, neo: c['regional_eras.jsonl'], note: '同一时段多政权并行纪年，一一对应。' },
+        { dim: '典籍 Work',     old: null,              neo: works,               note: '老数据只在史源中引用书名；新本体把引用典籍立为独立实体。' },
+        { dim: '关系 Relation', old: null,              neo: c['relations.jsonl'],note: '老数据无显式关系；新本体以三元组建表，供图上关联。' },
+        { dim: '疆域快照',      old: '17 朝代 / 约 2.7MB', neo: null,              note: '老数据自带几何；新本体按规范不内嵌几何，仅留快照键。' },
+      ];
+
+      document.getElementById('cmp-body').innerHTML = rows.map(function (r) {
+        return '<tr>' +
+          '<td class="dim">' + r.dim + '</td>' +
+          '<td class="num-old">' + dashIf(r.old) + '</td>' +
+          '<td class="num-new">' + dashIf(r.neo) + '</td>' +
+          '<td class="cmp-note">' + r.note + '</td>' +
+          '</tr>';
+      }).join('');
+
+      document.getElementById('cmp-note').textContent =
+        '老数据统计自 legacy/legacy-counts.json；新本体统计自 ontology/index.json 与 works.jsonl。' +
+        '老数据 ' + (L.countedAt || '') + ' 冻结，新本体 ' + ((onto.version ? 'v' + onto.version : '') || '') + '。';
+
+      document.getElementById('cmp-span').textContent =
+        '老数据（内嵌数据集）· 新本体 v' + (onto.version || '0.1.0') + ' · 同源两形';
+
+      var regs = (reg.layers || []);
+      document.getElementById('layer-list').innerHTML = regs.map(function (e) {
+        var on = e.enabled !== false;
+        return '<div class="layer-row">' +
+          '<span class="lr-tag ' + (on ? 'on' : 'off') + '">' + (on ? '启用' : '未启用') + '</span>' +
+          '<span class="lr-name">' + (e.name || e.datasetId) + '</span>' +
+          '<span class="lr-id">' + e.datasetId + '</span>' +
+          '<span class="lr-tag">' + (e.license || '') + '</span>' +
+          '<span class="lr-file">' + e.file + '</span>' +
+          '</div>';
+      }).join('');
+    }).catch(function (err) {
+      document.getElementById('cmp-note').textContent = '数据载入失败：' + err.message + '（请在本地静态服务下打开本页）';
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', render);
+})();
+</script>
+<script src="./js/theme-switch.js?v=21cc7cbd"></script>
+</body>
+</html>

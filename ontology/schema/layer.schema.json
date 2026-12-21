@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yejinlei.github.io/china-history/ontology/schema/layer.schema.json",
+  "title": "中国通史本体论 · 图层包规范 schema",
+  "version": "1.0.0",
+  "description": "对应 ontology/ONTOLOGY-SPEC.md v1.0 第 15 章。一个数据集交付一个图层包。",
+  "type": "object",
+  "required": ["datasetId", "name", "license", "generatedAt", "layers"],
+  "properties": {
+    "datasetId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+    "name": { "type": "string" },
+    "license": { "type": "string", "description": "SPDX 标识或授权描述；受限许可须写明" },
+    "source": {
+      "type": "object",
+      "properties": {
+        "work": { "type": "string" },
+        "edition": { "type": "string" },
+        "url": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "generatedAt": { "type": "string", "description": "ISO 日期，如 2026-12-19" },
+    "counts": {
+      "type": "object",
+      "additionalProperties": { "type": "integer", "minimum": 0 }
+    },
+    "layers": {
+      "type": "object",
+      "properties": {
+        "periods": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Period" } },
+        "phases": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Phase" } },
+        "polities": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Polity" } },
+        "persons": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Person" } },
+        "places": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Place" } },
+        "events": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Event" } },
+        "reigns": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Reign" } },
+        "journeys": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Journey" } },
+        "corridors": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Corridor" } },
+        "works": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Work" } },
+        "relations": { "type": "array", "items": { "$ref": "entity.schema.json#/$defs/Relation" } }
+      },
+      "additionalProperties": false,
+      "minProperties": 1
+    }
+  },
+  "additionalProperties": false
+}

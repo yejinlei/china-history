@@ -1,0 +1,4265 @@
+{
+ "editions": [],
+ "bodies": [
+  {
+   "id": "benji",
+   "label": "本纪",
+   "count": 10,
+   "volumeRange": "共 10",
+   "desc": "帝王传记，以年统事、纲纪天下。"
+  },
+  {
+   "id": "zhi",
+   "label": "志",
+   "count": 56,
+   "volumeRange": "共 56",
+   "desc": "典章制度分门记述，为一代政法之总汇。"
+  },
+  {
+   "id": "biao",
+   "label": "表",
+   "count": 22,
+   "volumeRange": "共 22",
+   "desc": "世系、封爵与年表，纬以谱牒。"
+  },
+  {
+   "id": "liezhuan",
+   "label": "列传",
+   "count": 160,
+   "volumeRange": "共 160",
+   "desc": ""
+  }
+ ],
+ "chapters": [
+  {
+   "id": "xts001",
+   "seq": 1,
+   "title": "本纪第一 高祖",
+   "volume": 1,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第一 高祖"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts002",
+   "seq": 2,
+   "title": "本纪第二 太宗",
+   "volume": 2,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第二 太宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts003",
+   "seq": 3,
+   "title": "本纪第三 高宗",
+   "volume": 3,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第三 高宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts004",
+   "seq": 4,
+   "title": "本纪第四 则天皇后 中宗",
+   "volume": 4,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第四 则天皇后 中宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts005",
+   "seq": 5,
+   "title": "本纪第五 睿宗 玄宗",
+   "volume": 5,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第五 睿宗 玄宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts006",
+   "seq": 6,
+   "title": "本纪第六 肃宗 代宗",
+   "volume": 6,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第六 肃宗 代宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts007",
+   "seq": 7,
+   "title": "本纪第七 德宗 顺宗 宪宗",
+   "volume": 7,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第七 德宗 顺宗 宪宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts008",
+   "seq": 8,
+   "title": "本纪第八 穆宗 敬宗 文宗 武宗 宣宗",
+   "volume": 8,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第八 穆宗 敬宗 文宗 武宗 宣宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts009",
+   "seq": 9,
+   "title": "本纪第九 懿宗 僖宗",
+   "volume": 9,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第九 懿宗 僖宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts010",
+   "seq": 10,
+   "title": "本纪第十 昭宗 哀帝",
+   "volume": 10,
+   "body": "benji",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "本纪第十 昭宗 哀帝"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "xts026",
+   "seq": 11,
+   "title": "志第一 礼乐一",
+   "volume": 11,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第一 礼乐一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts027",
+   "seq": 12,
+   "title": "志第二 礼乐二",
+   "volume": 12,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二 礼乐二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts028",
+   "seq": 13,
+   "title": "志第三 礼乐三",
+   "volume": 13,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三 礼乐三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts029",
+   "seq": 14,
+   "title": "志第四 礼乐四",
+   "volume": 14,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四 礼乐四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts030",
+   "seq": 15,
+   "title": "志第五 礼乐五",
+   "volume": 15,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第五 礼乐五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts031",
+   "seq": 16,
+   "title": "志第六 礼乐六",
+   "volume": 16,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第六 礼乐六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts032",
+   "seq": 17,
+   "title": "志第七 礼乐七",
+   "volume": 17,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第七 礼乐七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts033",
+   "seq": 18,
+   "title": "志第八 礼乐八",
+   "volume": 18,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第八 礼乐八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts034",
+   "seq": 19,
+   "title": "志第九 礼乐九",
+   "volume": 19,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第九 礼乐九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts035",
+   "seq": 20,
+   "title": "志第十 礼乐十",
+   "volume": 20,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十 礼乐十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts036",
+   "seq": 21,
+   "title": "志第十一 礼乐十一",
+   "volume": 21,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十一 礼乐十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts037",
+   "seq": 22,
+   "title": "志第十二 礼乐十二",
+   "volume": 22,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十二 礼乐十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts038",
+   "seq": 23,
+   "title": "志第十三 上 仪卫上",
+   "volume": 23,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十三 上 仪卫上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts228",
+   "seq": 24,
+   "title": "志第十三 下 仪卫下",
+   "volume": 24,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十三 下 仪卫下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts039",
+   "seq": 25,
+   "title": "志第十四 车服",
+   "volume": 25,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十四 车服"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts040",
+   "seq": 26,
+   "title": "志第十五 历一",
+   "volume": 26,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十五 历一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts041",
+   "seq": 27,
+   "title": "志第十六 历二",
+   "volume": 27,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十六 历二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts042",
+   "seq": 28,
+   "title": "志第十七 上 历三上",
+   "volume": 28,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十七 上 历三上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts232",
+   "seq": 29,
+   "title": "志第十七 下 历三下",
+   "volume": 29,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十七 下 历三下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts233",
+   "seq": 30,
+   "title": "志第十八 上 历四上",
+   "volume": 30,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十八 上 历四上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts043",
+   "seq": 31,
+   "title": "志第十八 下 历四下",
+   "volume": 31,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十八 下 历四下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts044",
+   "seq": 32,
+   "title": "志第十九 历五",
+   "volume": 32,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第十九 历五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts234",
+   "seq": 33,
+   "title": "志第二十 上 历六上",
+   "volume": 33,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十 上 历六上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts045",
+   "seq": 34,
+   "title": "志第二十 下 历六下",
+   "volume": 34,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十 下 历六下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts046",
+   "seq": 35,
+   "title": "志第二十一 天文一",
+   "volume": 35,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十一 天文一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts047",
+   "seq": 36,
+   "title": "志第二十二 天文二",
+   "volume": 36,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十二 天文二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts048",
+   "seq": 37,
+   "title": "志第二十三 天文三",
+   "volume": 37,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十三 天文三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts049",
+   "seq": 38,
+   "title": "志第二十四 五行一",
+   "volume": 38,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十四 五行一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts050",
+   "seq": 39,
+   "title": "志第二十五 五行二",
+   "volume": 39,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十五 五行二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts051",
+   "seq": 40,
+   "title": "志第二十六 五行三",
+   "volume": 40,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十六 五行三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts052",
+   "seq": 41,
+   "title": "志第二十七 地理一",
+   "volume": 41,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十七 地理一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts053",
+   "seq": 42,
+   "title": "志第二十八 地理二",
+   "volume": 42,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十八 地理二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts054",
+   "seq": 43,
+   "title": "志第二十九 地理三",
+   "volume": 43,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第二十九 地理三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts055",
+   "seq": 44,
+   "title": "志第三十 地理四",
+   "volume": 44,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十 地理四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts056",
+   "seq": 45,
+   "title": "志第三十一 地理五",
+   "volume": 45,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十一 地理五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts057",
+   "seq": 46,
+   "title": "志第三十二 地理六",
+   "volume": 46,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十二 地理六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts235",
+   "seq": 47,
+   "title": "志第三十三 上 地理七上",
+   "volume": 47,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十三 上 地理七上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts058",
+   "seq": 48,
+   "title": "志第三十三 下 地理七下",
+   "volume": 48,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十三 下 地理七下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts059",
+   "seq": 49,
+   "title": "志第三十四 选举志上",
+   "volume": 49,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十四 选举志上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts060",
+   "seq": 50,
+   "title": "志第三十五 选举志下",
+   "volume": 50,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十五 选举志下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts061",
+   "seq": 51,
+   "title": "志第三十六 百官一",
+   "volume": 51,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十六 百官一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts062",
+   "seq": 52,
+   "title": "志第三十七 百官二",
+   "volume": 52,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十七 百官二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts063",
+   "seq": 53,
+   "title": "志第三十八 百官三",
+   "volume": 53,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十八 百官三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts064",
+   "seq": 54,
+   "title": "志第三十九 上 百官四上",
+   "volume": 54,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十九 上 百官四上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts236",
+   "seq": 55,
+   "title": "志第三十九 下 百官四下",
+   "volume": 55,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第三十九 下 百官四下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts065",
+   "seq": 56,
+   "title": "志第四十 兵",
+   "volume": 56,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十 兵"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts066",
+   "seq": 57,
+   "title": "志第四十一 食货一",
+   "volume": 57,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十一 食货一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts067",
+   "seq": 58,
+   "title": "志第四十二 食货二",
+   "volume": 58,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十二 食货二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts068",
+   "seq": 59,
+   "title": "志第四十三 食货三",
+   "volume": 59,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十三 食货三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts069",
+   "seq": 60,
+   "title": "志第四十四 食货四",
+   "volume": 60,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十四 食货四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts070",
+   "seq": 61,
+   "title": "志第四十五 食货五",
+   "volume": 61,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十五 食货五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts071",
+   "seq": 62,
+   "title": "志第四十六 刑法",
+   "volume": 62,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十六 刑法"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts072",
+   "seq": 63,
+   "title": "志第四十七 艺文一",
+   "volume": 63,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十七 艺文一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts073",
+   "seq": 64,
+   "title": "志第四十八 艺文二",
+   "volume": 64,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十八 艺文二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts074",
+   "seq": 65,
+   "title": "志第四十九 艺文三",
+   "volume": 65,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第四十九 艺文三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts075",
+   "seq": 66,
+   "title": "志第五十 艺文四",
+   "volume": 66,
+   "body": "zhi",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "志第五十 艺文四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts011",
+   "seq": 67,
+   "title": "表第一 宰相上",
+   "volume": 67,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第一 宰相上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts012",
+   "seq": 68,
+   "title": "表第二 宰相中",
+   "volume": 68,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第二 宰相中"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts013",
+   "seq": 69,
+   "title": "表第三 宰相下",
+   "volume": 69,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第三 宰相下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts014",
+   "seq": 70,
+   "title": "表第四 方镇一",
+   "volume": 70,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第四 方镇一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts015",
+   "seq": 71,
+   "title": "表第五 方镇二",
+   "volume": 71,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第五 方镇二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts016",
+   "seq": 72,
+   "title": "表第六 方镇三",
+   "volume": 72,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第六 方镇三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts017",
+   "seq": 73,
+   "title": "表第七 方镇四",
+   "volume": 73,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第七 方镇四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts018",
+   "seq": 74,
+   "title": "表第八 方镇五",
+   "volume": 74,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第八 方镇五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts019",
+   "seq": 75,
+   "title": "表第九 方镇六",
+   "volume": 75,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第九 方镇六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts020",
+   "seq": 76,
+   "title": "表第十 上 宗室世系上",
+   "volume": 76,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十 上 宗室世系上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts224",
+   "seq": 77,
+   "title": "表第十 下 宗室世系下",
+   "volume": 77,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十 下 宗室世系下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts021",
+   "seq": 78,
+   "title": "表第十一 上 宰相世系一上",
+   "volume": 78,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十一 上 宰相世系一上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts225",
+   "seq": 79,
+   "title": "表第十一 下 宰相世系一下",
+   "volume": 79,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十一 下 宰相世系一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts022",
+   "seq": 80,
+   "title": "表第十二 上 宰相世系二上",
+   "volume": 80,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十二 上 宰相世系二上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts226",
+   "seq": 81,
+   "title": "表第十二 中 宰相世系二中",
+   "volume": 81,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十二 中 宰相世系二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts227",
+   "seq": 82,
+   "title": "表第十二 下 宰相世系二下",
+   "volume": 82,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十二 下 宰相世系二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts023",
+   "seq": 83,
+   "title": "表第十三 上 宰相世系三上",
+   "volume": 83,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十三 上 宰相世系三上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts229",
+   "seq": 84,
+   "title": "表第十三 下 宰相世系三下",
+   "volume": 84,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十三 下 宰相世系三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts024",
+   "seq": 85,
+   "title": "表第十四 上 宰相世系四上",
+   "volume": 85,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十四 上 宰相世系四上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts230",
+   "seq": 86,
+   "title": "表第十四 下 宰相世系四下",
+   "volume": 86,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十四 下 宰相世系四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts231",
+   "seq": 87,
+   "title": "表第十五 上 宰相世系五十",
+   "volume": 87,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十五 上 宰相世系五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts025",
+   "seq": 88,
+   "title": "表第十五 下 宰相世系五下",
+   "volume": 88,
+   "body": "biao",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "表第十五 下 宰相世系五下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts076",
+   "seq": 89,
+   "title": "列传第一 后妃上",
+   "volume": 89,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一 后妃上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts077",
+   "seq": 90,
+   "title": "列传第二 后妃下",
+   "volume": 90,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二 后妃下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts078",
+   "seq": 91,
+   "title": "列传第三 宗室",
+   "volume": 91,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三 宗室"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts079",
+   "seq": 92,
+   "title": "列传第四 高祖诸子",
+   "volume": 92,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四 高祖诸子"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts080",
+   "seq": 93,
+   "title": "列传第五 太宗子",
+   "volume": 93,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五 太宗子"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts081",
+   "seq": 94,
+   "title": "列传第六 三宗诸子",
+   "volume": 94,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六 三宗诸子"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts082",
+   "seq": 95,
+   "title": "列传第七 十一宗诸子",
+   "volume": 95,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七 十一宗诸子"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts083",
+   "seq": 96,
+   "title": "列传第八 诸帝公主",
+   "volume": 96,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八 诸帝公主"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts084",
+   "seq": 97,
+   "title": "列传第九 李密",
+   "volume": 97,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九 李密"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts085",
+   "seq": 98,
+   "title": "列传第十 王窦",
+   "volume": 98,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十 王窦"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts086",
+   "seq": 99,
+   "title": "列传第十一 薛李二刘高徐",
+   "volume": 99,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十一 薛李二刘高徐"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts087",
+   "seq": 100,
+   "title": "列传第十二 萧辅沈李梁",
+   "volume": 100,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十二 萧辅沈李梁"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts088",
+   "seq": 101,
+   "title": "列传第十三 刘斐",
+   "volume": 101,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十三 刘斐"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts089",
+   "seq": 102,
+   "title": "列传第十四 屈实尉迟张秦唐段",
+   "volume": 102,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十四 屈实尉迟张秦唐段"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts090",
+   "seq": 103,
+   "title": "列传第十五 二刘殷许程柴任丘",
+   "volume": 103,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十五 二刘殷许程柴任丘"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts091",
+   "seq": 104,
+   "title": "列传第十六 温皇甫二李姜崔",
+   "volume": 104,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十六 温皇甫二李姜崔"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts092",
+   "seq": 105,
+   "title": "列传第十七 杜阚王李苑罗王",
+   "volume": 105,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十七 杜阚王李苑罗王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts093",
+   "seq": 106,
+   "title": "列传第十八 二李勣",
+   "volume": 106,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十八 二李勣"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts094",
+   "seq": 107,
+   "title": "列传第十九 侯张薛",
+   "volume": 107,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十九 侯张薛"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts095",
+   "seq": 108,
+   "title": "列传第二十 高窦",
+   "volume": 108,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十 高窦"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts096",
+   "seq": 109,
+   "title": "列传第二十一 房杜",
+   "volume": 109,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十一 房杜"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts097",
+   "seq": 110,
+   "title": "列传第二十二 魏徵",
+   "volume": 110,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十二 魏徵"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts098",
+   "seq": 111,
+   "title": "列传第二十三 王薛马韦",
+   "volume": 111,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十三 王薛马韦"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts099",
+   "seq": 112,
+   "title": "列传第二十四 二李戴刘崔",
+   "volume": 112,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十四 二李戴刘崔"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts100",
+   "seq": 113,
+   "title": "列传第二十五 陈杨封裴宇文郑权阎蒋姜张",
+   "volume": 113,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十五 陈杨封裴宇文郑权阎蒋姜张"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts101",
+   "seq": 114,
+   "title": "列传第二十六 萧瑀",
+   "volume": 114,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十六 萧瑀"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts102",
+   "seq": 115,
+   "title": "列传第二十七 岑虞李褚姚令狐",
+   "volume": 115,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十七 岑虞李褚姚令狐"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts103",
+   "seq": 116,
+   "title": "列传第二十八 苏世长（良嗣 弁） 韦云起 孙伏伽 张玄素",
+   "volume": 116,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十八 苏世长（良嗣 弁） 韦云起 孙伏伽 张玄素"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts104",
+   "seq": 117,
+   "title": "列传第二十九 于高张",
+   "volume": 117,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十九 于高张"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts105",
+   "seq": 118,
+   "title": "列传第三十 长孙褚韩来李上官",
+   "volume": 118,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十 长孙褚韩来李上官"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts106",
+   "seq": 119,
+   "title": "列传第三十一 杜二崔高郭赵崔杨卢二刘李刘孙邢",
+   "volume": 119,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十一 杜二崔高郭赵崔杨卢二刘李刘孙邢"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts107",
+   "seq": 120,
+   "title": "列传第三十二 傅吕陈",
+   "volume": 120,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十二 傅吕陈"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts108",
+   "seq": 121,
+   "title": "列传第三十三 刘裴娄",
+   "volume": 121,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十三 刘裴娄"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts109",
+   "seq": 122,
+   "title": "列传第三十四 崔杨窦宗祝王",
+   "volume": 122,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十四 崔杨窦宗祝王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts110",
+   "seq": 123,
+   "title": "列传第三十五 诸夷蕃将",
+   "volume": 123,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十五 诸夷蕃将"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts111",
+   "seq": 124,
+   "title": "列传第三十六 郭二张三王苏薛程唐",
+   "volume": 124,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十六 郭二张三王苏薛程唐"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts112",
+   "seq": 125,
+   "title": "列传第三十七 王韩苏薛王柳冯蒋",
+   "volume": 125,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十七 王韩苏薛王柳冯蒋"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts113",
+   "seq": 126,
+   "title": "列传第三十八 唐张徐",
+   "volume": 126,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十八 唐张徐"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts114",
+   "seq": 127,
+   "title": "列传第三十九 崔徐苏豆卢",
+   "volume": 127,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十九 崔徐苏豆卢"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts115",
+   "seq": 128,
+   "title": "列传第四十 狄郝硃",
+   "volume": 128,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十 狄郝硃"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts116",
+   "seq": 129,
+   "title": "列传第四十一 二玮 陆二李杜",
+   "volume": 129,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十一 二玮 陆二李杜"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts117",
+   "seq": 130,
+   "title": "列传第四十二 裴刘魏李吉",
+   "volume": 130,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十二 裴刘魏李吉"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts118",
+   "seq": 131,
+   "title": "列传第四十三 张韦韩宋辛二李裴",
+   "volume": 131,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十三 张韦韩宋辛二李裴"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts119",
+   "seq": 132,
+   "title": "列传第四十四 武李贾白",
+   "volume": 132,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十四 武李贾白"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts120",
+   "seq": 133,
+   "title": "列传第四十五 五王",
+   "volume": 133,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十五 五王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts121",
+   "seq": 134,
+   "title": "列传第四十六 刘钟崔二王",
+   "volume": 134,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十六 刘钟崔二王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts122",
+   "seq": 135,
+   "title": "列传第四十七 魏韦郭",
+   "volume": 135,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十七 魏韦郭"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts123",
+   "seq": 136,
+   "title": "列传第四十八 李萧卢韦赵和",
+   "volume": 136,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十八 李萧卢韦赵和"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts124",
+   "seq": 137,
+   "title": "列传第四十九 姚宋",
+   "volume": 137,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十九 姚宋"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts125",
+   "seq": 138,
+   "title": "列传第五十 苏张",
+   "volume": 138,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十 苏张"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts126",
+   "seq": 139,
+   "title": "列传第五十一 魏卢李杜张韩",
+   "volume": 139,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十一 魏卢李杜张韩"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts127",
+   "seq": 140,
+   "title": "列传第五十二 张源裴",
+   "volume": 140,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十二 张源裴"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts128",
+   "seq": 141,
+   "title": "列传第五十三 苏尹毕李郑王许潘倪席齐",
+   "volume": 141,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十三 苏尹毕李郑王许潘倪席齐"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts129",
+   "seq": 142,
+   "title": "列传第五十四 裴崔卢李王严",
+   "volume": 142,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十四 裴崔卢李王严"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts130",
+   "seq": 143,
+   "title": "列传第五十五 裴阳宋杨崔李解",
+   "volume": 143,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十五 裴阳宋杨崔李解"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts131",
+   "seq": 144,
+   "title": "列传第五十六 宗室宰相",
+   "volume": 144,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十六 宗室宰相"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts132",
+   "seq": 145,
+   "title": "列传第五十七 刘吴韦蒋柳沈",
+   "volume": 145,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十七 刘吴韦蒋柳沈"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts133",
+   "seq": 146,
+   "title": "列传第五十八 二郭两王张牛",
+   "volume": 146,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十八 二郭两王张牛"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts134",
+   "seq": 147,
+   "title": "列传第五十九 宇文韦杨王",
+   "volume": 147,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十九 宇文韦杨王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts135",
+   "seq": 148,
+   "title": "列传第六十 哥舒高封",
+   "volume": 148,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十 哥舒高封"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts136",
+   "seq": 149,
+   "title": "列传第六十一 李光弼",
+   "volume": 149,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十一 李光弼"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts137",
+   "seq": 150,
+   "title": "列传第六十二 郭子仪",
+   "volume": 150,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十二 郭子仪"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts138",
+   "seq": 151,
+   "title": "列传第六十三 二李马路",
+   "volume": 151,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十三 二李马路"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts139",
+   "seq": 152,
+   "title": "列传第六十四 房张李",
+   "volume": 152,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十四 房张李"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts140",
+   "seq": 153,
+   "title": "列传第六十五 崔苗二裴吕",
+   "volume": 153,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十五 崔苗二裴吕"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts141",
+   "seq": 154,
+   "title": "列传第六十六 崔邓魏卫李韩卢高",
+   "volume": 154,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十六 崔邓魏卫李韩卢高"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts142",
+   "seq": 155,
+   "title": "列传第六十七 李杨崔柳韦路",
+   "volume": 155,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十七 李杨崔柳韦路"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts143",
+   "seq": 156,
+   "title": "列传第六十八 高元李韦薛崔戴王徐郗辛",
+   "volume": 156,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十八 高元李韦薛崔戴王徐郗辛"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts144",
+   "seq": 157,
+   "title": "列传第六十九 来田侯崔严",
+   "volume": 157,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十九 来田侯崔严"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts145",
+   "seq": 158,
+   "title": "列传第七十 元王黎杨严窦",
+   "volume": 158,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十 元王黎杨严窦"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts146",
+   "seq": 159,
+   "title": "列传第七十一 二李",
+   "volume": 159,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十一 二李"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts147",
+   "seq": 160,
+   "title": "列传第七十二 三王鲁辛冯三李曲二卢",
+   "volume": 160,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十二 三王鲁辛冯三李曲二卢"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts148",
+   "seq": 161,
+   "title": "列传第七十三 令狐张康李刘田王牛史",
+   "volume": 161,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十三 令狐张康李刘田王牛史"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts149",
+   "seq": 162,
+   "title": "列传第七十四 刘第五班王李",
+   "volume": 162,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十四 刘第五班王李"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts150",
+   "seq": 163,
+   "title": "列传第七十五 李常赵崔齐卢",
+   "volume": 163,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十五 李常赵崔齐卢"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts151",
+   "seq": 164,
+   "title": "列传第七十六 关董袁赵窦",
+   "volume": 164,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十六 关董袁赵窦"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts152",
+   "seq": 165,
+   "title": "列传第七十七 张姜武李宋",
+   "volume": 165,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十七 张姜武李宋"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts153",
+   "seq": 166,
+   "title": "列传第七十八 段颜",
+   "volume": 166,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十八 段颜"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts154",
+   "seq": 167,
+   "title": "列传第七十九 李晟",
+   "volume": 167,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十九 李晟"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts155",
+   "seq": 168,
+   "title": "列传第八十 马浑",
+   "volume": 168,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十 马浑"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts156",
+   "seq": 169,
+   "title": "列传第八十一 杨戴阳二李韩杜邢",
+   "volume": 169,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十一 杨戴阳二李韩杜邢"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts157",
+   "seq": 170,
+   "title": "列传第八十二 陆贽",
+   "volume": 170,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十二 陆贽"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts158",
+   "seq": 171,
+   "title": "列传第八十三 韦张严韩",
+   "volume": 171,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十三 韦张严韩"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts159",
+   "seq": 172,
+   "title": "列传第八十四 鲍李萧薛樊王吴郑陆卢柳崔",
+   "volume": 172,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十四 鲍李萧薛樊王吴郑陆卢柳崔"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts160",
+   "seq": 173,
+   "title": "列传第八十五 徐吕孟刘杨潘崔韦",
+   "volume": 173,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十五 徐吕孟刘杨潘崔韦"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts161",
+   "seq": 174,
+   "title": "列传第八十六 张赵李郑徐王冯庾",
+   "volume": 174,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十六 张赵李郑徐王冯庾"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts162",
+   "seq": 175,
+   "title": "列传第八十七 姚独孤顾韦段吕许薛李",
+   "volume": 175,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十七 姚独孤顾韦段吕许薛李"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts163",
+   "seq": 176,
+   "title": "列传第八十八 孔穆崔柳杨马",
+   "volume": 176,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十八 孔穆崔柳杨马"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts164",
+   "seq": 177,
+   "title": "列传第八十九 归奚三崔卢二薛卫胡丁二王殷",
+   "volume": 177,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十九 归奚三崔卢二薛卫胡丁二王殷"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts165",
+   "seq": 178,
+   "title": "列传第九十 三郑高权崔",
+   "volume": 178,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十 三郑高权崔"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts166",
+   "seq": 179,
+   "title": "列传第九十一 贾杜令狐",
+   "volume": 179,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十一 贾杜令狐"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts167",
+   "seq": 180,
+   "title": "列传第九十二 白裴崔韦二李皇甫王",
+   "volume": 180,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十二 白裴崔韦二李皇甫王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts168",
+   "seq": 181,
+   "title": "列传第九十三 韦王陆刘柳程",
+   "volume": 181,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十三 韦王陆刘柳程"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts169",
+   "seq": 182,
+   "title": "列传第九十四 杜裴李韦",
+   "volume": 182,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十四 杜裴李韦"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts170",
+   "seq": 183,
+   "title": "列传第九十五 二高伊硃二刘范二王孟赵李任张",
+   "volume": 183,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十五 二高伊硃二刘范二王孟赵李任张"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts171",
+   "seq": 184,
+   "title": "列传第九十六 李乌王杨曹高刘石",
+   "volume": 184,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十六 李乌王杨曹高刘石"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts172",
+   "seq": 185,
+   "title": "列传第九十七 于王二杜范",
+   "volume": 185,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十七 于王二杜范"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts173",
+   "seq": 186,
+   "title": "列传第九十八 裴度",
+   "volume": 186,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十八 裴度"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts174",
+   "seq": 187,
+   "title": "列传第九十九 二李元牛杨",
+   "volume": 187,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十九 二李元牛杨"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts175",
+   "seq": 188,
+   "title": "列传第一百 窦刘二张杨熊柏",
+   "volume": 188,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百 窦刘二张杨熊柏"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts176",
+   "seq": 189,
+   "title": "列传第一百一 韩愈",
+   "volume": 189,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一 韩愈"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts237",
+   "seq": 190,
+   "title": "列传一百二 钱崔二韦二高冯三李卢封郑敬",
+   "volume": 190,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传一百二 钱崔二韦二高"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts177",
+   "seq": 191,
+   "title": "列传第一百三 刘蕡",
+   "volume": 191,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三 刘蕡"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts178",
+   "seq": 192,
+   "title": "列传第一百四 李郑二王贾舒",
+   "volume": 192,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四 李郑二王贾舒"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts179",
+   "seq": 193,
+   "title": "列传第一百五 李德裕",
+   "volume": 193,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百五 李德裕"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts180",
+   "seq": 194,
+   "title": "列传第一百六 陈三李曹刘",
+   "volume": 194,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百六 陈三李曹刘"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts181",
+   "seq": 195,
+   "title": "列传第一百七 二李崔萧二郑二卢韦周二裴刘赵王",
+   "volume": 195,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百七 二李崔萧二郑二卢韦周二裴刘赵王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts182",
+   "seq": 196,
+   "title": "列传第一百八 毕崔刘陆郑硃韩",
+   "volume": 196,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百八 毕崔刘陆郑硃韩"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts183",
+   "seq": 197,
+   "title": "列传第一百九 马杨路卢",
+   "volume": 197,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百九 马杨路卢"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts184",
+   "seq": 198,
+   "title": "列传第一百一十 郑二王韦张",
+   "volume": 198,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一十 郑二王韦张"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts185",
+   "seq": 199,
+   "title": "列传第一百一十一 周王邓陈齐赵二杨顾",
+   "volume": 199,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一十一 周王邓陈齐赵二杨顾"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts186",
+   "seq": 200,
+   "title": "列传第一百一十二 二王诸葛李孟",
+   "volume": 200,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一十二 二王诸葛李孟"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts187",
+   "seq": 201,
+   "title": "列传第一百一十三 杨时硃孙",
+   "volume": 201,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一十三 杨时硃孙"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts238",
+   "seq": 202,
+   "title": "列传一百一十四 高赵田硃",
+   "volume": 202,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传一百一十四 高赵田硃"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts188",
+   "seq": 203,
+   "title": "列传第一百一十五 三刘成杜钟张王",
+   "volume": 203,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一十五 三刘成杜钟张王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts189",
+   "seq": 204,
+   "title": "列传第一百一十六 忠义上",
+   "volume": 204,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一十六 忠义上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts190",
+   "seq": 205,
+   "title": "列传第一百一十七 忠义中",
+   "volume": 205,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一十七 忠义中"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts191",
+   "seq": 206,
+   "title": "列传第一百一十八 忠义下",
+   "volume": 206,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一十八 忠义下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts192",
+   "seq": 207,
+   "title": "列传第一百一十九 卓行",
+   "volume": 207,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百一十九 卓行"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts193",
+   "seq": 208,
+   "title": "列传第一百二十 孝友",
+   "volume": 208,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十 孝友"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts194",
+   "seq": 209,
+   "title": "列传第一百二十一 隐逸",
+   "volume": 209,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十一 隐逸"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts195",
+   "seq": 210,
+   "title": "列传第一百二十二 循吏",
+   "volume": 210,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十二 循吏"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts196",
+   "seq": 211,
+   "title": "列传第一百二十三 儒学上",
+   "volume": 211,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十三 儒学上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts197",
+   "seq": 212,
+   "title": "列传第一百二十四 儒学中",
+   "volume": 212,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十四 儒学中"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts198",
+   "seq": 213,
+   "title": "列传第一百二十五 儒学下",
+   "volume": 213,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十五 儒学下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts199",
+   "seq": 214,
+   "title": "列传第一百二十六 文艺上",
+   "volume": 214,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十六 文艺上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts200",
+   "seq": 215,
+   "title": "列传第一百二十七 文艺中",
+   "volume": 215,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十七 文艺中"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts201",
+   "seq": 216,
+   "title": "列传第一百二十八 文艺下",
+   "volume": 216,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十八 文艺下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts202",
+   "seq": 217,
+   "title": "列传第一百二十九 方技",
+   "volume": 217,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百二十九 方技"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts203",
+   "seq": 218,
+   "title": "列传第一百三十 列女",
+   "volume": 218,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十 列女"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts204",
+   "seq": 219,
+   "title": "列传第一百三十一 外戚",
+   "volume": 219,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十一 外戚"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts205",
+   "seq": 220,
+   "title": "列传第一百三十二 宦者上",
+   "volume": 220,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十二 宦者上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts206",
+   "seq": 221,
+   "title": "列传第一百三十三 宦者下",
+   "volume": 221,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十三 宦者下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts207",
+   "seq": 222,
+   "title": "列传第一百三十四 酷吏",
+   "volume": 222,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十四 酷吏"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts208",
+   "seq": 223,
+   "title": "列传第一百三十五 籓镇魏博",
+   "volume": 223,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十五 籓镇魏博"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts209",
+   "seq": 224,
+   "title": "列传第一百三十六 籓镇镇冀",
+   "volume": 224,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十六 籓镇镇冀"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts210",
+   "seq": 225,
+   "title": "列传第一百三十七 籓镇卢龙",
+   "volume": 225,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十七 籓镇卢龙"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts211",
+   "seq": 226,
+   "title": "列传第一百三十八 籓镇淄青横海",
+   "volume": 226,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十八 籓镇淄青横海"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts212",
+   "seq": 227,
+   "title": "列传第一百三十九 籓镇宣武彰义泽潞",
+   "volume": 227,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百三十九 籓镇宣武彰义泽潞"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts213",
+   "seq": 228,
+   "title": "列传第一百四十 上 突厥上",
+   "volume": 228,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十 上 突厥上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts239",
+   "seq": 229,
+   "title": "列传第一百四十 下 突厥下",
+   "volume": 229,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百四十 下 突厥"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts214",
+   "seq": 230,
+   "title": "列传第一百四十一 上 吐蕃上",
+   "volume": 230,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十一 上 吐蕃上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts240",
+   "seq": 231,
+   "title": "列传第一百四十一 下 吐蕃下",
+   "volume": 231,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百四十一 下 吐"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts241",
+   "seq": 232,
+   "title": "列传第一百四十二 上 回鹘上",
+   "volume": 232,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百四十二 上 回"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts215",
+   "seq": 233,
+   "title": "列传第一百四十二 下 回鹘下",
+   "volume": 233,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十二 下 回鹘下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts216",
+   "seq": 234,
+   "title": "列传第一百四十三 沙陀",
+   "volume": 234,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十三 沙陀"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts217",
+   "seq": 235,
+   "title": "列传第一百四十四 北狄",
+   "volume": 235,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十四 北狄"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts218",
+   "seq": 236,
+   "title": "列传第一百四十五 东夷",
+   "volume": 236,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十五 东夷"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts219",
+   "seq": 237,
+   "title": "列传第一百四十六 上 西域上",
+   "volume": 237,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十六 上 西域上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts242",
+   "seq": 238,
+   "title": "列传第一百四十六 下 西域下",
+   "volume": 238,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百四十六 下 西"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts243",
+   "seq": 239,
+   "title": "列传第一百四十七 上 南蛮上",
+   "volume": 239,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百四十七 上 南"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts244",
+   "seq": 240,
+   "title": "列传第一百四十七 中 南蛮中",
+   "volume": 240,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百四十七 中 南"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts220",
+   "seq": 241,
+   "title": "列传第一百四十七 下 南蛮下",
+   "volume": 241,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十七 下 南蛮下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts221",
+   "seq": 242,
+   "title": "列传第一百四十八 上 奸臣上",
+   "volume": 242,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十八 上 奸臣上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts245",
+   "seq": 243,
+   "title": "列传第一百四十八 下 奸臣下",
+   "volume": 243,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百四十八 下 奸"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts246",
+   "seq": 244,
+   "title": "列传第一百四十九 上 叛臣上",
+   "volume": 244,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百四十九 上 叛"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts222",
+   "seq": 245,
+   "title": "列传第一百四十九 下 叛臣下",
+   "volume": 245,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百四十九 下 叛臣下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts223",
+   "seq": 246,
+   "title": "列传第一百五十 上 逆臣上",
+   "volume": 246,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第一百五十 上 逆臣上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts247",
+   "seq": 247,
+   "title": "列传第一百五十 中 逆臣中",
+   "volume": 247,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百五十 中 逆臣"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "xts248",
+   "seq": 248,
+   "title": "列传第一百五十 下 逆臣下",
+   "volume": 248,
+   "body": "liezhuan",
+   "scope": "唐",
+   "brief": "",
+   "figures": [
+    "列传第一百五十 下 逆臣"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  }
+ ],
+ "stats": {
+  "totalChapters": 248,
+  "totalItems": 248,
+  "zhExtra": 0,
+  "totalVolumes": 248,
+  "byBody": {
+   "benji": 10,
+   "zhi": 56,
+   "biao": 22,
+   "liezhuan": 160
+  },
+  "editions": 2,
+  "annotatorThree": []
+ }
+}

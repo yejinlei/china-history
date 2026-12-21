@@ -1,0 +1,307 @@
+{
+  "datasetId": "shiji-zhonghua-2014",
+  "name": "《史记》时空实体 · 中华书局点校本修订本（2014）",
+  "license": "CC-BY-4.0",
+  "source": {
+    "work": "史记",
+    "edition": "中华书局点校本修订本（2014）",
+    "url": "books/shiji/"
+  },
+  "generatedAt": "2026-12-19",
+  "counts": {
+    "polities": 1,
+    "persons": 1,
+    "places": 2,
+    "events": 2,
+    "relations": 4
+  },
+  "layers": {
+    "polities": [
+      {
+        "id": "sj_pol_qin",
+        "type": "Polity",
+        "label": {
+          "zh": "秦"
+        },
+        "axes": [
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "layer": "L2",
+        "source": "shiji-zhonghua-2014",
+        "provenance": {
+          "dataset": "shiji-zhonghua-2014",
+          "work": "史记",
+          "edition": "中华书局点校本修订本（2014）",
+          "juan": [
+            "卷68"
+          ],
+          "key": "qin"
+        },
+        "confidence": 0.95,
+        "time": {
+          "from": -770,
+          "to": -221
+        },
+        "seat": "雍 → 咸阳",
+        "titles": [
+          "秦伯",
+          "秦王"
+        ],
+        "refs": [
+          {
+            "work": "史记",
+            "juan": [
+              "卷68"
+            ],
+            "edition": "中华书局点校本修订本（2014）",
+            "quote": "孝公既用卫鞅，鞅欲变法，恐天下议己。"
+          }
+        ]
+      }
+    ],
+    "persons": [
+      {
+        "id": "sj_psn_shangyang",
+        "type": "Person",
+        "label": {
+          "zh": "商鞅"
+        },
+        "axes": [
+          "A3",
+          "A5"
+        ],
+        "layer": "L2",
+        "source": "shiji-zhonghua-2014",
+        "provenance": {
+          "dataset": "shiji-zhonghua-2014",
+          "work": "史记",
+          "edition": "中华书局点校本修订本（2014）",
+          "juan": [
+            "卷68"
+          ],
+          "key": "shangyang"
+        },
+        "confidence": 0.95,
+        "names": [
+          "商鞅",
+          "卫鞅",
+          "公孙鞅",
+          "商君"
+        ],
+        "time": {
+          "birth": -390,
+          "death": -338,
+          "precision": "approx"
+        },
+        "courtesy": "—",
+        "refs": [
+          {
+            "work": "史记",
+            "juan": [
+              "卷68"
+            ],
+            "edition": "中华书局点校本修订本（2014）",
+            "quote": "商君者，卫之诸庶孽公子也，名鞅，姓公孙氏，其祖本姬姓也。"
+          }
+        ]
+      }
+    ],
+    "places": [
+      {
+        "id": "sj_geo_xianyang",
+        "type": "Place",
+        "label": {
+          "zh": "咸阳"
+        },
+        "axes": [
+          "A6"
+        ],
+        "layer": "L2",
+        "source": "shiji-zhonghua-2014",
+        "provenance": {
+          "dataset": "shiji-zhonghua-2014",
+          "work": "史记",
+          "edition": "中华书局点校本修订本（2014）",
+          "juan": [
+            "卷68"
+          ],
+          "key": "xianyang"
+        },
+        "confidence": 0.92,
+        "names": [
+          "咸阳",
+          "渭城"
+        ],
+        "coord": [
+          108.701,
+          34.331
+        ],
+        "placeType": "settlement",
+        "modernName": "陕西省咸阳市",
+        "appearYear": -350,
+        "isCapital": true,
+        "refs": [
+          {
+            "work": "史记",
+            "juan": [
+              "卷68"
+            ],
+            "edition": "中华书局点校本修订本（2014）",
+            "quote": "作为筑冀阙宫庭于咸阳，秦自雍徙都之。"
+          }
+        ]
+      },
+      {
+        "id": "sj_geo_anyi",
+        "type": "Place",
+        "label": {
+          "zh": "安邑"
+        },
+        "axes": [
+          "A6"
+        ],
+        "layer": "L2",
+        "source": "shiji-zhonghua-2014",
+        "provenance": {
+          "dataset": "shiji-zhonghua-2014",
+          "work": "史记",
+          "edition": "中华书局点校本修订本（2014）",
+          "juan": [
+            "卷68"
+          ],
+          "key": "anyi"
+        },
+        "confidence": 0.85,
+        "names": [
+          "安邑",
+          "魏都安邑"
+        ],
+        "coord": [
+          111.22,
+          35.02
+        ],
+        "placeType": "settlement",
+        "modernName": "山西省夏县",
+        "appearYear": -562,
+        "refs": [
+          {
+            "work": "史记",
+            "juan": [
+              "卷68"
+            ],
+            "edition": "中华书局点校本修订本（2014）",
+            "quote": "魏惠王兵数破于齐秦，国内空，日以削，乃使使割河西之地献于秦以和。"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "sj_evt_shangyang_reform",
+        "type": "Event",
+        "label": {
+          "zh": "商鞅变法"
+        },
+        "axes": [
+          "A1",
+          "A5",
+          "A6"
+        ],
+        "layer": "L2",
+        "source": "shiji-zhonghua-2014",
+        "provenance": {
+          "dataset": "shiji-zhonghua-2014",
+          "work": "史记",
+          "edition": "中华书局点校本修订本（2014）",
+          "juan": [
+            "卷68"
+          ],
+          "key": "shangyang_reform"
+        },
+        "confidence": 0.95,
+        "time": {
+          "year": -356
+        },
+        "coord": [
+          108.701,
+          34.331
+        ],
+        "refs": [
+          {
+            "work": "史记",
+            "juan": [
+              "卷68"
+            ],
+            "quote": "令民为什伍，而相牧司连坐……"
+          }
+        ],
+        "summary": "秦孝公任用商鞅推行变法：废井田、开阡陌，奖励耕战，行什伍连坐，废世卿世禄。",
+        "kind": "milestone"
+      },
+      {
+        "id": "sj_evt_shangyang_sihai",
+        "type": "Event",
+        "label": {
+          "zh": "商鞅车裂于彤"
+        },
+        "axes": [
+          "A1",
+          "A5",
+          "A6"
+        ],
+        "layer": "L2",
+        "source": "shiji-zhonghua-2014",
+        "provenance": {
+          "dataset": "shiji-zhonghua-2014",
+          "work": "史记",
+          "edition": "中华书局点校本修订本（2014）",
+          "juan": [
+            "卷68"
+          ],
+          "key": "shangyang_sihai"
+        },
+        "confidence": 0.9,
+        "time": {
+          "year": -338
+        },
+        "refs": [
+          {
+            "work": "史记",
+            "juan": [
+              "卷68"
+            ],
+            "quote": "秦惠王车裂商君以徇，曰：莫如商鞅反者！"
+          }
+        ],
+        "kind": "milestone"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "sj_psn_shangyang",
+        "predicate": "activeIn",
+        "object": "sj_pol_qin",
+        "year": -356
+      },
+      {
+        "subject": "sj_evt_shangyang_reform",
+        "predicate": "occursIn",
+        "object": "sj_pol_qin",
+        "year": -356
+      },
+      {
+        "subject": "sj_geo_xianyang",
+        "predicate": "locatedIn",
+        "object": "sj_pol_qin"
+      },
+      {
+        "subject": "sj_evt_shangyang_sihai",
+        "predicate": "foughtAt",
+        "object": "sj_geo_xianyang",
+        "year": -338
+      }
+    ]
+  }
+}

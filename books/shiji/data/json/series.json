@@ -1,0 +1,86 @@
+{
+  "id": "twenty-four-histories",
+  "title": "二十四史深度本体论",
+  "desc": "各正史共用同一套「6 轴 × 7 层」坐标，并以同一 globalKey 作为跨史统一键：同名实体在各史书子站沿用同一键，图谱即自动合并节点。",
+  "keyPrefixes": [
+    {
+      "bookCode": "sj",
+      "book": "史记",
+      "prefix": "sj_",
+      "slots": [
+        "sjp",
+        "sje",
+        "sjb",
+        "sjg",
+        "sjl"
+      ],
+      "order": 1,
+      "era": "西汉",
+      "chapters": 130,
+      "built": true
+    },
+    {
+      "bookCode": "hs",
+      "book": "汉书",
+      "prefix": "hs_",
+      "slots": [
+        "hsp",
+        "hse",
+        "hsb",
+        "hsg",
+        "hsl"
+      ],
+      "order": 2,
+      "era": "东汉",
+      "chapters": 100,
+      "built": false
+    },
+    {
+      "bookCode": "hhs",
+      "book": "后汉书",
+      "prefix": "hhs_",
+      "slots": [
+        "hhsp",
+        "hhse",
+        "hhsb",
+        "hhsg",
+        "hhsl"
+      ],
+      "order": 3,
+      "era": "南朝宋",
+      "chapters": 120,
+      "built": false
+    },
+    {
+      "bookCode": "sgz",
+      "book": "三国志",
+      "prefix": "sgz_",
+      "slots": [
+        "sgzp",
+        "sgze",
+        "sgzb",
+        "sgzg",
+        "sgzl"
+      ],
+      "order": 4,
+      "era": "西晋",
+      "chapters": 65,
+      "built": false
+    }
+  ],
+  "overlap": {
+    "note": "《史记》叙事下限止于汉武帝太初年间，故与《后汉书》《三国志》的人物无时代重叠；可跨史共享的主要是与《汉书》同指的秦末至西汉人物，以及同名地名、制度与事件。",
+    "figureBasis": "秦末·西汉人物（sjp149–sjp245）与《汉书》纪传同指；上古至战国人物《汉书》无纪传，仅《古今人表》等旁及，故不作同人声明。",
+    "asOf": "2026-12-17"
+  },
+  "cnTypes": [
+    "本纪",
+    "表",
+    "书",
+    "世家",
+    "列传"
+  ],
+  "aggregators": {
+    "seriesIndex": "series.html"
+  }
+}

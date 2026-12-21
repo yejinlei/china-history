@@ -1,0 +1,40 @@
+/* 总站统一顶栏（注入到各册版本阅读页）· 自包含，变量跟随子站五套主题 */
+#tn-header{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 18px;border-bottom:1px solid var(--t-line);background:var(--t-header);backdrop-filter:blur(6px);font-family:"Noto Serif SC",serif}
+.tn-brand{display:flex;align-items:baseline;gap:9px;min-width:0;text-decoration:none}
+.tn-seal{font-size:24px;line-height:1;color:var(--t-zhu);letter-spacing:.02em;font-weight:700}
+.tn-sub{font-size:11.5px;color:var(--t-ink-3);letter-spacing:.06em;white-space:nowrap}
+.tn-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.tn-nav>a,.tn-parent{display:inline-flex;align-items:center;padding:5.5px 12px;font-size:12.5px;border-radius:999px;border:1px solid var(--t-line);background:var(--t-panel);color:var(--t-ink-2);text-decoration:none;transition:background .15s,color .15s;cursor:pointer;white-space:nowrap}
+.tn-nav>a:hover,.tn-parent:hover{background:var(--t-panel-2)}
+.tn-nav>a.tn-on,.tn-parent.tn-on{background:var(--t-ink);color:var(--t-on-accent);border-color:var(--t-ink)}
+.tn-drop{position:relative;display:inline-flex}
+.tn-menu{position:absolute;top:calc(100% + 8px);right:0;z-index:200;display:none;grid-template-columns:repeat(4,7.5em);gap:2px;padding:10px;background:var(--t-panel-solid,#fffdf5);border:1px solid var(--t-line);border-radius:10px;box-shadow:0 10px 28px rgba(80,55,20,.18)}
+.tn-drop:hover .tn-menu,.tn-drop:focus-within .tn-menu{display:grid}
+.tn-menu a{display:flex;align-items:center;gap:6px;padding:5px 9px;font-size:12.5px;border:none;border-radius:6px;background:transparent;color:var(--t-ink-2);text-decoration:none;white-space:nowrap}
+.tn-menu a:hover{background:rgba(163,51,51,.10)}
+.tn-menu a.tn-current{color:var(--t-zhu);font-weight:700;background:rgba(163,51,51,.08)}
+.tn-menu a b{font-size:10px;color:var(--t-zhu);font-weight:600;min-width:14px;text-align:right}
+.tn-group{grid-column:1/-1;display:block;margin:4px 0 2px;padding:6px 4px 3px;border-top:1px solid var(--t-line);font-size:11px;letter-spacing:2px;color:var(--t-ink-3)}
+.tn-group:first-child{border-top:none;margin-top:0;padding-top:0}
+.tn-group2{margin-top:6px}
+.tn-special{grid-column:1/-1;font-weight:600;color:var(--t-zhu)}
+.tn-special b{font-size:11px}
+.tn-tag{margin-left:auto;font-size:10px;font-weight:400;color:var(--t-ink-3)}
+@media(max-width:720px){.tn-menu{grid-template-columns:repeat(3,7em);right:-40px;max-height:70vh;overflow-y:auto}.tn-sub{display:none}#tn-header{padding:8px 12px}}
+/* 风格切换器（与总站同款，挂进注入顶栏） */
+.theme-switcher{position:relative;display:inline-flex;align-items:center}
+.theme-toggle{display:inline-flex;align-items:center;gap:6px;padding:5.5px 12px;border-radius:999px;cursor:pointer;font:inherit;font-size:12.5px;line-height:1.2;color:var(--t-ink);background:var(--t-panel);border:1px solid var(--t-line);transition:background .15s,border-color .15s,color .15s}
+.theme-toggle:hover{background:var(--t-panel-2);border-color:var(--t-gold);color:var(--t-zhu)}
+.theme-toggle .theme-ico{font-size:14px;line-height:1}
+.theme-toggle .theme-name{letter-spacing:.04em}
+.theme-panel{display:none;position:absolute;top:calc(100% + 8px);right:0;width:258px;padding:8px;z-index:9999;background:var(--t-panel-solid,#fffdf5);color:var(--t-ink);border:1px solid var(--t-line-strong);border-radius:12px;box-shadow:0 10px 28px rgba(80,55,20,.18)}
+.theme-panel.open{display:block}
+.theme-item{display:flex;align-items:center;gap:10px;width:100%;padding:9px 11px;margin:2px 0;border:1px solid transparent;border-radius:8px;background:transparent;cursor:pointer;color:var(--t-ink);font:inherit;text-align:left;transition:background .15s,border-color .15s}
+.theme-item:hover{background:var(--t-panel-2)}
+.theme-item.active{border-color:var(--t-gold)}
+.ti-ico{width:28px;height:28px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;border-radius:50%;font-size:16px;color:var(--t-on-accent);background:linear-gradient(135deg,var(--t-zhu),var(--t-gold-bright))}
+.ti-main{flex:1;display:flex;flex-direction:column;min-width:0}
+.ti-name{font-size:13.5px;letter-spacing:.04em}
+.ti-desc{font-size:11px;color:var(--t-ink-3);margin-top:1px}
+.ti-swatch{display:flex;gap:3px;flex:0 0 auto}
+.ti-swatch i{width:9px;height:9px;border-radius:50%;display:inline-block;border:1px solid var(--t-line-strong)}

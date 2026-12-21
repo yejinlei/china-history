@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yejinlei.github.io/china-history/ontology/schema/layers-index.schema.json",
+  "title": "中国通史本体论 · 图层包登记表 schema",
+  "version": "1.0.0",
+  "description": "对应 ontology/ONTOLOGY-SPEC.md v1.0 第 15.2 章。站在 ontology/layers/index.json 登记所有图层包。",
+  "type": "object",
+  "required": ["layers"],
+  "properties": {
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["datasetId", "file"],
+        "properties": {
+          "datasetId": { "type": "string" },
+          "file": { "type": "string", "description": "相对 ontology/layers/ 的文件名" },
+          "enabled": { "type": "boolean", "default": true },
+          "name": { "type": "string" },
+          "license": { "type": "string" },
+          "note": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

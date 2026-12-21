@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About · Chinese History Ontology</title>
+<meta name="description" content="Chinese History Ontology: site scope, atlas guide, data sources and notices, attribution.">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tongshi.css">
+<style>
+  .doc { max-width: 860px; }
+  .doc h3 {
+    margin: 26px 0 0;
+    font-family: var(--serif-stack);
+    font-size: 17px;
+    letter-spacing: 1px;
+    color: var(--text-main);
+  }
+  .doc h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px; height: 14px;
+    margin-right: 8px;
+    background: var(--vermilion);
+    vertical-align: -1px;
+  }
+  .doc p, .doc li { font-size: 13.5px; line-height: 1.95; color: var(--text-secondary); }
+  .doc p { margin: 10px 0 0; }
+  .doc ul { margin: 8px 0 0; padding-left: 20px; }
+  .doc li { margin: 3px 0; }
+  .doc b { color: var(--text-main); }
+  .doc code {
+    font-size: 12px;
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid var(--hairline);
+    border-radius: 5px;
+    padding: 0 4px;
+  }
+</style>
+</head>
+<body data-page="about">
+
+<header class="th-header">
+  <div class="th-brand">
+    <a href="../index.html" title="Back to the entrance hall"><span class="th-seal">中国通史</span></a>
+    <span class="th-sub">Ontology · Antiquity → Republic</span>
+  </div>
+  <nav class="th-nav">
+    <a href="../index.html">Hall</a>
+    <a href="../map.html">Atlas</a>
+    <a href="../sites.html">Sources</a>
+    <a href="books/shiji/" target="_blank" rel="noopener">Shiji</a>
+    <a href="https://yejinlei.github.io/history/" target="_blank" rel="noopener">Framework</a>
+    <a href="https://github.com/yejinlei/china-history" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main class="wrap doc">
+
+  <section class="hero" style="padding-bottom:0">
+    <h1 class="hero-t" style="font-size:32px;letter-spacing:3px">About</h1>
+    <p class="hero-s">Scope · Atlas guide · Sources &amp; notices · Attribution</p>
+  </section>
+
+  <section class="block">
+    <h3>What this site is</h3>
+    <p>The Chinese History Ontology opens with the <b>chrono-spatial atlas</b>: from high antiquity down to the Republic, the territories of successive regimes, changes in administrative divisions and the genealogy of ancient place names are presented on a single timeline. The Twenty-Four Histories are served chapter by chapter in the original and in modern Chinese, and each dynastic history may stand as its own ontology subsite.</p>
+    <p>This site is only a <b>hall and an aggregator</b>: it does not copy the text or corpora of the subsites. Sub-sites are self-contained and are linked through a registry and shared global entity IDs; they never depend on this site.</p>
+    <p>Pages only render; the data lives in separate JSON files under <code>data/</code>, so adding sources or subsites never requires touching page code.</p>
+  </section>
+
+  <section class="block">
+    <h3>Using the atlas</h3>
+    <ul>
+      <li>The <b>timeline</b> at the bottom: drag the handle or step period by period; press play to advance at 0.5×–4×, space to pause.</li>
+      <li><b>Territories</b>: drag to a year and the base map switches to that period; the legend lists regimes coexisting at the time, and each legend entry can be isolated.</li>
+      <li><b>Zoom and pan</b>: wheel to zoom, drag to pan; place names thicken as you zoom in.</li>
+      <li><b>Trace a place</b>: click a city name to see its administrative history across dynasties; double-click empty map space for the same.</li>
+      <li><b>Layer switches</b>: territories, administrative divisions, rivers, settlements, strategic passes and person routes, plus a <b>modern provincial boundaries</b> overlay for comparison.</li>
+      <li><b>Search</b>: the top box finds historical figures, ancient and modern place names, prefectures and reign titles, and jumps to the matching year and location.</li>
+      <li><b>Quiz</b>: two rounds — locating an ancient place, and dating a map — each with a shareable result poster.</li>
+      <li><b>Deep links</b>: copy a link carrying year, person or place parameters to open the same view.</li>
+    </ul>
+  </section>
+
+  <section class="block" id="sec-disclaimer">
+    <h3>Sources and notices</h3>
+    <ul>
+      <li><b>Territories and administrative areas</b>: regime outlines are <b>schematic approximations</b>, geometrically simplified. They are not surveyed boundaries, must not be used as a basis for any delimitation, and imply no contemporary position.</li>
+      <li><b>Terrain shading</b>: generated from public elevation data (SRTM, GMTED2010).</li>
+      <li><b>Place-name genealogy</b>: ancient and modern names and their changes of affiliation were compiled by cross-checking multiple sources; cases of same name in different places and multiple names for one place have been separated as far as possible, and disagreements may remain.</li>
+      <li><b>Dates</b>: given in the Common Era; BCE years are negative. Where sources disagree on the start or end of a regime, the generally accepted year is used.</li>
+      <li><b>Coverage</b>: territory snapshots cover 17 periods from the Warring States to the Republic; the five earliest periods (Five Emperors, Xia, Shang, Western Zhou, Spring and Autumn) have no snapshot and are shown by period and settlement only.</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <h3>Attribution</h3>
+    <p>The atlas engine, styles and territory base map are <b>copied from the open-source project "Jiangshan Atlas"</b> (by Dean Chen, repository <a href="https://github.com/DeanChensj/jiangshan-map" target="_blank" rel="noopener">DeanChensj/jiangshan-map</a>) and are republished under <b>GPL-3.0</b>: the interactive scripts, stylesheet and terrain tiles are used as-is, with the branding and site links pointed at this site.</p>
+    <p>Redistributions of those parts must keep the upstream attribution and remain under GPL-3.0. The pages, styles and data files original to this site are unrelated to the upstream project; see <code>ATTRIBUTION.md</code> in the repository.</p>
+    <p>[<a href="../index.html">Entrance hall</a>]　[<a href="../map.html">Open the atlas</a>]　[<a href="../sites.html">Browse sources</a>]</p>
+  </section>
+
+</main>
+
+<footer class="th-foot">
+  Chinese History Ontology · About<br>
+  Atlas engine and base maps copied from <a href="https://github.com/DeanChensj/jiangshan-map" target="_blank" rel="noopener">Jiangshan Atlas</a> (GPL-3.0).
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+{
+  "dataset": "jiangshan-atlas/legacy",
+  "archivedAt": "2026-12-19",
+  "source": {
+    "work": "江山时序 Jiangshan Atlas",
+    "url": "https://github.com/DeanChensj/jiangshan-map",
+    "license": "GPL-3.0",
+    "note": "疆域与政区为示意性近似，非测绘边界；老数据指本项目照搬的上游内嵌数据集"
+  },
+  "purpose": "老数据不可变快照：地图当前渲染源，保留作新旧对照与兜底",
+  "counterpart": "ontology/layers/jiangshan-atlas.layer.json（同一数据的本体化重排）",
+  "files": [
+    {
+      "file": "atlas_genealogy.js",
+      "bytes": 112137,
+      "sha256": "ae969788ce3956cbfbf53d42da88b4a46044076044a4509ae6d3b4fa8dac4ae9"
+    },
+    {
+      "file": "atlas_person.js",
+      "bytes": 157659,
+      "sha256": "1d7b9c2601499a7a313c42e3ce44213a492428e30a36e7b2c70aa8117a49aa64"
+    },
+    {
+      "file": "atlas_snapshots.js",
+      "bytes": 2718863,
+      "sha256": "41592b5342dc115546028fcc4419aa4c146664e68857c2cc670066c5bd5dba99"
+    },
+    {
+      "file": "china_geo_data.js",
+      "bytes": 103457,
+      "sha256": "aa50363b6283aee1f91a56512d31a71b27c935de4520925c62bcb689839d43e6"
+    },
+    {
+      "file": "event_pinyin.js",
+      "bytes": 285403,
+      "sha256": "5a4cf3541ad240cefabed63bc04f16c2baffae700cf93779a985c386307a5401"
+    },
+    {
+      "file": "lore_core.js",
+      "bytes": 103193,
+      "sha256": "5f248d560aff750ab5aa809501567e4d3bee9d0fd5718d88b7702c357ae43ff5"
+    },
+    {
+      "file": "lore_detail.js",
+      "bytes": 949447,
+      "sha256": "310a75b7389c7152582bd8a24dab987524973673f2f8e644c0b783bf32446e8d"
+    },
+    {
+      "file": "map_data.js",
+      "bytes": 353765,
+      "sha256": "a8d4fa62f40d1bf5c77facf25905f3f48483380f8827211020bbe3e00b5f329a"
+    },
+    {
+      "file": "milestone_sources.js",
+      "bytes": 34514,
+      "sha256": "2f48828075a24a0614ace4baade1f7051887186dbf90dc3a08cfce0086ec26ba"
+    },
+    {
+      "file": "snapshots/beisong.js",
+      "bytes": 217463,
+      "sha256": "d125455acf6c6147e67133b614e0ad8a4acdc32a7668054c5c65dc0eefd3c491"
+    },
+    {
+      "file": "snapshots/donghan.js",
+      "bytes": 155275,
+      "sha256": "5e91e8f92249667302a235509f93f6168f7c06ac9cb127cce9c13e306574be06"
+    },
+    {
+      "file": "snapshots/dongjin.js",
+      "bytes": 176599,
+      "sha256": "bdd5dcc1ea2afb153a440c147dd7982b3ce7eee660b3def01f293c78fbedb03c"
+    },
+    {
+      "file": "snapshots/ming.js",
+      "bytes": 212390,
+      "sha256": "b8677fb82451a754a5a8392556947fbec6daa901143239edb73908c6dcae47c0"
+    },
+    {
+      "file": "snapshots/nanbei.js",
+      "bytes": 184616,
+      "sha256": "2d6163c1f77445b335bba70aae99aba40b5835f46b90b70c2f98529986a2556c"
+    },
+    {
+      "file": "snapshots/nansong.js",
+      "bytes": 244886,
+      "sha256": "a61cf5d5e584b0fa40cb7947ffb92c17502ca84b056ecd65158e39dd33bccf3f"
+    },
+    {
+      "file": "snapshots/qin.js",
+      "bytes": 108509,
+      "sha256": "3cf7f0841b1f0cacc268fb4a24626226710ee34d96fa70f233a0e2aceb7833d3"
+    },
+    {
+      "file": "snapshots/qing.js",
+      "bytes": 420618,
+      "sha256": "f8784995468e3af9ad0228be9b6a9647c17b86b698ca381506c048a575ed9cc9"
+    },
+    {
+      "file": "snapshots/roc.js",
+      "bytes": 236738,
+      "sha256": "04f09d7607aab6582c89a46e9c543bd2088d1547abb1a3c0cb430f97223d879f"
+    },
+    {
+      "file": "snapshots/sanguo.js",
+      "bytes": 69350,
+      "sha256": "8b73ccc03d569e29c8c2552f54cec98871f5312b4b0fdbb99d09c7f169021abf"
+    },
+    {
+      "file": "snapshots/sui.js",
+      "bytes": 117460,
+      "sha256": "c62a125418cba2f8bac724b54e26983472b86905fad10d618e4df8d6f1048f77"
+    },
+    {
+      "file": "snapshots/tang.js",
+      "bytes": 308364,
+      "sha256": "ccdee14da4614c8f52a3d42992aa01a2107881e912c0f6f53f5ef23086885922"
+    },
+    {
+      "file": "snapshots/wudai.js",
+      "bytes": 206852,
+      "sha256": "fcb9f8bbd0129cafa9143802c6b26e065114afc27b4c00feea8590a14e0194df"
+    },
+    {
+      "file": "snapshots/xihan.js",
+      "bytes": 174469,
+      "sha256": "da0c6690c4f6f5308e7729c3b4af9fa282e7a00fa9be3711e9b74bf6759400aa"
+    },
+    {
+      "file": "snapshots/xijin.js",
+      "bytes": 74152,
+      "sha256": "8cc3fe3a3b7a5dffd4ecabee1c5772b9ac789c3afe2a69bd3a32691871dba6ab"
+    },
+    {
+      "file": "snapshots/yuan.js",
+      "bytes": 151733,
+      "sha256": "20c03237e62658dc0f8ba1cf05c5cd799d1d577e9c1276d1cdc7dbbf07ea125f"
+    },
+    {
+      "file": "snapshots/zhanguo.js",
+      "bytes": 80013,
+      "sha256": "0386dd55c91d241a2ae3d15931a671f755ce098020c00affee808f7c1f3104ea"
+    }
+  ],
+  "totalBytes": 7957925,
+  "fileCount": 26,
+  "packages": [
+    {
+      "file": "jiangshan-legacy-dataset.zip",
+      "bytes": 2746734,
+      "sha256": "51a091ef5f68c763561110d518a47b21c5ffce879a00351caccbcba9af0b20c1",
+      "entries": 28,
+      "note": "legacy/ 老数据文件压缩包（不含本清单与 README），供整体下载与校验"
+    }
+  ],
+  "note": "老数据（上游内嵌数据集）冻结快照清单：逐个文件 sha256 + 打包压缩包。"
+}

@@ -1,0 +1,59 @@
+{
+  "datasetId": "demo-min",
+  "name": "最小示例 · 演示用",
+  "license": "CC-BY-4.0",
+  "source": { "work": "示例", "edition": "—", "url": "" },
+  "generatedAt": "2026-12-19",
+  "counts": { "periods": 1, "places": 1, "events": 1, "relations": 1 },
+  "layers": {
+    "periods": [
+      {
+        "id": "ch_per_demo",
+        "type": "Period",
+        "label": { "zh": "示例期" },
+        "axes": ["A2", "A5"],
+        "layer": "L2",
+        "source": "demo-min",
+        "provenance": { "dataset": "demo-min", "file": "demo", "key": "p1" },
+        "confidence": 1,
+        "time": { "from": -221, "to": -207, "focus": -221 }
+      }
+    ],
+    "places": [
+      {
+        "id": "ch_geo_demo_xianyang",
+        "type": "Place",
+        "label": { "zh": "咸阳" },
+        "axes": ["A6"],
+        "layer": "L2",
+        "source": "demo-min",
+        "provenance": { "dataset": "demo-min", "file": "demo", "key": "g1" },
+        "confidence": 1,
+        "placeType": "settlement",
+        "coord": [108.701, 34.331],
+        "appearYear": -350,
+        "names": ["咸阳"],
+        "isCapital": true
+      }
+    ],
+    "events": [
+      {
+        "id": "ch_evt_demo_unify",
+        "type": "Event",
+        "label": { "zh": "秦灭六国，统一天下" },
+        "axes": ["A1", "A5", "A6"],
+        "layer": "L2",
+        "source": "demo-min",
+        "provenance": { "dataset": "demo-min", "file": "demo", "key": "e1" },
+        "confidence": 1,
+        "time": { "year": -221 },
+        "coord": [108.94, 34.34],
+        "kind": "milestone",
+        "refs": [ { "work": "史记", "juan": ["卷6"] } ]
+      }
+    ],
+    "relations": [
+      { "subject": "ch_evt_demo_unify", "predicate": "occursIn", "object": "ch_per_demo", "year": -221 }
+    ]
+  }
+}

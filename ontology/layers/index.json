@@ -1,0 +1,26 @@
+{
+  "layers": [
+    {
+      "datasetId": "jiangshan-atlas",
+      "file": "jiangshan-atlas.layer.json",
+      "enabled": true,
+      "name": "中国通史本体论 · 时空本体库 · 图层包",
+      "license": "GPL-3.0"
+    },
+    {
+      "datasetId": "demo-min",
+      "file": "demo-min.layer.json",
+      "enabled": false,
+      "name": "最小示例 · 演示用",
+      "license": "CC-BY-4.0",
+      "note": "规范附录 A 示例，演示路径 B"
+    },
+    {
+      "datasetId": "shiji-zhonghua-2014",
+      "file": "shiji-zhonghua-2014.layer.json",
+      "enabled": true,
+      "name": "《史记》时空实体 · 中华书局点校本修订本（2014）· Agent 抽取示例",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

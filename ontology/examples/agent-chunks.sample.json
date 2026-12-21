@@ -1,0 +1,92 @@
+{
+  "_comment": "Agent 抽取分片示例（《史记·商君列传》节选）。Agent 只填语义字段；ID、轴层、去重、校验由 tools/ingest_extraction.js 完成。",
+  "dataset": "shiji-zhonghua-2014",
+  "prefix": "sj",
+  "name": "《史记》时空实体 · 中华书局点校本修订本（2014）",
+  "license": "CC-BY-4.0",
+  "source": {
+    "work": "史记",
+    "edition": "中华书局点校本修订本（2014）",
+    "url": "books/shiji/"
+  },
+  "chunks": [
+    {
+      "work": "史记",
+      "juan": "卷68",
+      "title": "商君列传第八",
+      "entities": [
+        {
+          "type": "Person",
+          "key": "shangyang",
+          "label": "商鞅",
+          "names": ["商鞅", "卫鞅", "公孙鞅", "商君"],
+          "courtesy": "—",
+          "time": { "birth": -390, "death": -338, "precision": "approx" },
+          "quote": "商君者，卫之诸庶孽公子也，名鞅，姓公孙氏，其祖本姬姓也。",
+          "confidence": 0.95
+        },
+        {
+          "type": "Polity",
+          "key": "qin",
+          "label": "秦",
+          "time": { "from": -770, "to": -221 },
+          "seat": "雍 → 咸阳",
+          "titles": ["秦伯", "秦王"],
+          "quote": "孝公既用卫鞅，鞅欲变法，恐天下议己。",
+          "confidence": 0.95
+        },
+        {
+          "type": "Place",
+          "key": "xianyang",
+          "label": "咸阳",
+          "names": ["咸阳", "渭城"],
+          "placeType": "settlement",
+          "modernName": "陕西省咸阳市",
+          "coord": [108.701, 34.331],
+          "isCapital": true,
+          "appearYear": -350,
+          "quote": "作为筑冀阙宫庭于咸阳，秦自雍徙都之。",
+          "confidence": 0.92
+        },
+        {
+          "type": "Place",
+          "key": "anyi",
+          "label": "安邑",
+          "names": ["安邑", "魏都安邑"],
+          "placeType": "settlement",
+          "modernName": "山西省夏县",
+          "coord": [111.22, 35.02],
+          "appearYear": -562,
+          "quote": "魏惠王兵数破于齐秦，国内空，日以削，乃使使割河西之地献于秦以和。",
+          "confidence": 0.85
+        },
+        {
+          "type": "Event",
+          "key": "shangyang_reform",
+          "label": "商鞅变法",
+          "kind": "milestone",
+          "time": { "year": -356 },
+          "coord": [108.701, 34.331],
+          "refs": [{ "work": "史记", "juan": ["卷68"], "quote": "令民为什伍，而相牧司连坐……" }],
+          "summary": "秦孝公任用商鞅推行变法：废井田、开阡陌，奖励耕战，行什伍连坐，废世卿世禄。",
+          "confidence": 0.95
+        },
+        {
+          "type": "Event",
+          "key": "shangyang_sihai",
+          "label": "商鞅车裂于彤",
+          "kind": "milestone",
+          "time": { "year": -338 },
+          "refs": [{ "work": "史记", "juan": ["卷68"], "quote": "秦惠王车裂商君以徇，曰：莫如商鞅反者！" }],
+          "confidence": 0.9
+        }
+      ],
+      "relations": [
+        { "subject": "shangyang", "predicate": "activeIn", "object": "qin", "year": -356 },
+        { "subject": "shangyang_reform", "predicate": "occursIn", "object": "qin", "year": -356 },
+        { "subject": "xianyang", "predicate": "locatedIn", "object": "qin" },
+        { "subject": "shangyang_sihai", "predicate": "foughtAt", "object": "xianyang", "year": -338 }
+      ]
+    }
+  ]
+}

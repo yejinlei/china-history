@@ -1,0 +1,3619 @@
+{
+ "editions": [],
+ "bodies": [
+  {
+   "id": "benji",
+   "label": "本纪",
+   "count": 47,
+   "volumeRange": "共 47",
+   "desc": "帝王传记，以年统事、纲纪天下。"
+  },
+  {
+   "id": "zhi",
+   "label": "志",
+   "count": 58,
+   "volumeRange": "共 58",
+   "desc": "典章制度分门记述，为一代政法之总汇。"
+  },
+  {
+   "id": "biao",
+   "label": "表",
+   "count": 8,
+   "volumeRange": "共 8",
+   "desc": "世系、封爵与年表，纬以谱牒。"
+  },
+  {
+   "id": "liezhuan",
+   "label": "列传",
+   "count": 97,
+   "volumeRange": "共 97",
+   "desc": ""
+  }
+ ],
+ "chapters": [
+  {
+   "id": "yuan001",
+   "seq": 1,
+   "title": "本纪第一 太祖",
+   "volume": 1,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第一 太祖"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan002",
+   "seq": 2,
+   "title": "本纪第二 太宗",
+   "volume": 2,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二 太宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan003",
+   "seq": 3,
+   "title": "本纪第三 宪宗",
+   "volume": 3,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三 宪宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan004",
+   "seq": 4,
+   "title": "本纪第四 世祖一",
+   "volume": 4,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第四 世祖一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan005",
+   "seq": 5,
+   "title": "本纪第五 世祖二",
+   "volume": 5,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第五 世祖二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan006",
+   "seq": 6,
+   "title": "本纪第六 世祖三",
+   "volume": 6,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第六 世祖三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan007",
+   "seq": 7,
+   "title": "本纪第七 世祖四",
+   "volume": 7,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第七 世祖四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan008",
+   "seq": 8,
+   "title": "本纪第八 世祖五",
+   "volume": 8,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第八 世祖五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan009",
+   "seq": 9,
+   "title": "本纪第九 世祖六",
+   "volume": 9,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第九 世祖六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan010",
+   "seq": 10,
+   "title": "本纪第十 世祖七",
+   "volume": 10,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十 世祖七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan011",
+   "seq": 11,
+   "title": "本纪第十一 世祖八",
+   "volume": 11,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十一 世祖八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan012",
+   "seq": 12,
+   "title": "本纪第十二 世祖九",
+   "volume": 12,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十二 世祖九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan013",
+   "seq": 13,
+   "title": "本纪第十三 世祖十",
+   "volume": 13,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十三 世祖十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan014",
+   "seq": 14,
+   "title": "本纪第十四 世祖十一",
+   "volume": 14,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十四 世祖十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan015",
+   "seq": 15,
+   "title": "本纪第十五 世祖十二",
+   "volume": 15,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十五 世祖十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan016",
+   "seq": 16,
+   "title": "本纪第十六 世祖十三",
+   "volume": 16,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十六 世祖十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan017",
+   "seq": 17,
+   "title": "本纪第十七 世祖十四",
+   "volume": 17,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十七 世祖十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan018",
+   "seq": 18,
+   "title": "本纪第十八 成宗一",
+   "volume": 18,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十八 成宗一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan019",
+   "seq": 19,
+   "title": "本纪第十九 成宗二",
+   "volume": 19,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第十九 成宗二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan020",
+   "seq": 20,
+   "title": "本纪第二十 成宗三",
+   "volume": 20,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十 成宗三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan021",
+   "seq": 21,
+   "title": "本纪第二十一 成宗四",
+   "volume": 21,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十一 成宗四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan022",
+   "seq": 22,
+   "title": "本纪第二十二 武宗一",
+   "volume": 22,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十二 武宗一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan023",
+   "seq": 23,
+   "title": "本纪第二十三 武宗二",
+   "volume": 23,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十三 武宗二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan024",
+   "seq": 24,
+   "title": "本纪第二十四 仁宗一",
+   "volume": 24,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十四 仁宗一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan025",
+   "seq": 25,
+   "title": "本纪第二十五 仁宗二",
+   "volume": 25,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十五 仁宗二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan026",
+   "seq": 26,
+   "title": "本纪第二十六 仁宗三",
+   "volume": 26,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十六 仁宗三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan027",
+   "seq": 27,
+   "title": "本纪第二十七 英宗一",
+   "volume": 27,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十七 英宗一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan028",
+   "seq": 28,
+   "title": "本纪第二十八 英宗二",
+   "volume": 28,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十八 英宗二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan029",
+   "seq": 29,
+   "title": "本纪第二十九 泰定帝一",
+   "volume": 29,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第二十九 泰定帝一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan030",
+   "seq": 30,
+   "title": "本纪第三十 泰定帝二",
+   "volume": 30,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十 泰定帝二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan031",
+   "seq": 31,
+   "title": "本纪第三十一 明宗",
+   "volume": 31,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十一 明宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan032",
+   "seq": 32,
+   "title": "本纪第三十二 文宗一",
+   "volume": 32,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十二 文宗一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan033",
+   "seq": 33,
+   "title": "本纪第三十三 文宗二",
+   "volume": 33,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十三 文宗二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan034",
+   "seq": 34,
+   "title": "本纪第三十四 文宗三",
+   "volume": 34,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十四 文宗三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan035",
+   "seq": 35,
+   "title": "本纪第三十五 文宗四",
+   "volume": 35,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十五 文宗四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan036",
+   "seq": 36,
+   "title": "本纪第三十六 文宗五",
+   "volume": 36,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十六 文宗五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan037",
+   "seq": 37,
+   "title": "本纪第三十七 宁宗",
+   "volume": 37,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十七 宁宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan038",
+   "seq": 38,
+   "title": "本纪第三十八 顺帝一",
+   "volume": 38,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十八 顺帝一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan039",
+   "seq": 39,
+   "title": "本纪第三十九 顺帝二",
+   "volume": 39,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第三十九 顺帝二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan040",
+   "seq": 40,
+   "title": "本纪第四十 顺帝三",
+   "volume": 40,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第四十 顺帝三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan041",
+   "seq": 41,
+   "title": "本纪第四十一 顺帝四",
+   "volume": 41,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第四十一 顺帝四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan042",
+   "seq": 42,
+   "title": "本纪第四十二 顺帝五",
+   "volume": 42,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第四十二 顺帝五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan043",
+   "seq": 43,
+   "title": "本纪第四十三 顺帝六",
+   "volume": 43,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第四十三 顺帝六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan044",
+   "seq": 44,
+   "title": "本纪第四十四 顺帝七",
+   "volume": 44,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第四十四 顺帝七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan045",
+   "seq": 45,
+   "title": "本纪第四十五 顺帝八",
+   "volume": 45,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第四十五 顺帝八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan046",
+   "seq": 46,
+   "title": "本纪第四十六 顺帝九",
+   "volume": 46,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第四十六 顺帝九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan047",
+   "seq": 47,
+   "title": "本纪第四十七 顺帝十",
+   "volume": 47,
+   "body": "benji",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "本纪第四十七 顺帝十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "yuan056",
+   "seq": 48,
+   "title": "志第一 天文一",
+   "volume": 48,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第一 天文一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan057",
+   "seq": 49,
+   "title": "志第二 天文二",
+   "volume": 49,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二 天文二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan058",
+   "seq": 50,
+   "title": "志第三 上 五行一",
+   "volume": 50,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三 上 五行一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan204",
+   "seq": 51,
+   "title": "志第三 下 五行二",
+   "volume": 51,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三 下 五行二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan059",
+   "seq": 52,
+   "title": "志第四 历一",
+   "volume": 52,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四 历一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan060",
+   "seq": 53,
+   "title": "志第五 历二",
+   "volume": 53,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第五 历二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan061",
+   "seq": 54,
+   "title": "志第六 历三",
+   "volume": 54,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第六 历三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan062",
+   "seq": 55,
+   "title": "志第七 历四",
+   "volume": 55,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第七 历四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan063",
+   "seq": 56,
+   "title": "志第八 历五",
+   "volume": 56,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第八 历五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan064",
+   "seq": 57,
+   "title": "志第九 历六",
+   "volume": 57,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第九 历六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan065",
+   "seq": 58,
+   "title": "志第十 地理一",
+   "volume": 58,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十 地理一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan066",
+   "seq": 59,
+   "title": "志第十一 地理二",
+   "volume": 59,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十一 地理二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan067",
+   "seq": 60,
+   "title": "志第十二 地理三",
+   "volume": 60,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十二 地理三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan068",
+   "seq": 61,
+   "title": "志第十三 地理四",
+   "volume": 61,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十三 地理四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan069",
+   "seq": 62,
+   "title": "志第十四 地理五",
+   "volume": 62,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十四 地理五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan070",
+   "seq": 63,
+   "title": "志第十五 地理六",
+   "volume": 63,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十五 地理六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan071",
+   "seq": 64,
+   "title": "志第十六 河渠一",
+   "volume": 64,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十六 河渠一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan072",
+   "seq": 65,
+   "title": "志第十七 上 河渠二",
+   "volume": 65,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十七 上 河渠二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan207",
+   "seq": 66,
+   "title": "志第十七 下 河渠三",
+   "volume": 66,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十七 下 河渠三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan073",
+   "seq": 67,
+   "title": "志第十八 礼乐一",
+   "volume": 67,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十八 礼乐一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan074",
+   "seq": 68,
+   "title": "志第十九 礼乐二",
+   "volume": 68,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第十九 礼乐二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan075",
+   "seq": 69,
+   "title": "志第二十 礼乐三",
+   "volume": 69,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十 礼乐三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan076",
+   "seq": 70,
+   "title": "志第二十一 礼乐四",
+   "volume": 70,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十一 礼乐四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan077",
+   "seq": 71,
+   "title": "志第二十二 礼乐五",
+   "volume": 71,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十二 礼乐五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan078",
+   "seq": 72,
+   "title": "志第二十三 祭祀一",
+   "volume": 72,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十三 祭祀一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan079",
+   "seq": 73,
+   "title": "志第二十四 祭祀二",
+   "volume": 73,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十四 祭祀二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan080",
+   "seq": 74,
+   "title": "志第二十五 祭祀三",
+   "volume": 74,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十五 祭祀三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan081",
+   "seq": 75,
+   "title": "志第二十六 祭祀四",
+   "volume": 75,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十六 祭祀四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan082",
+   "seq": 76,
+   "title": "志第二十七 祭祀五",
+   "volume": 76,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十七 祭祀五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan208",
+   "seq": 77,
+   "title": "志第二十七 下 祭祀六",
+   "volume": 77,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十七 下 祭祀六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan083",
+   "seq": 78,
+   "title": "志第二十八 舆服一",
+   "volume": 78,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十八 舆服一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan084",
+   "seq": 79,
+   "title": "志第二十九 舆服二",
+   "volume": 79,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第二十九 舆服二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan085",
+   "seq": 80,
+   "title": "志第三十 舆服三",
+   "volume": 80,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十 舆服三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan086",
+   "seq": 81,
+   "title": "志第三十一 选举一",
+   "volume": 81,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十一 选举一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan087",
+   "seq": 82,
+   "title": "志第三十二 选举二",
+   "volume": 82,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十二 选举二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan088",
+   "seq": 83,
+   "title": "志第三十三 选举三",
+   "volume": 83,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十三 选举三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan089",
+   "seq": 84,
+   "title": "志第三十四 选举四",
+   "volume": 84,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十四 选举四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan090",
+   "seq": 85,
+   "title": "志第三十五 百官一",
+   "volume": 85,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十五 百官一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan091",
+   "seq": 86,
+   "title": "志第三十六 百官二",
+   "volume": 86,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十六 百官二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan092",
+   "seq": 87,
+   "title": "志第三十七 百官三",
+   "volume": 87,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十七 百官三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan093",
+   "seq": 88,
+   "title": "志第三十八 百官四",
+   "volume": 88,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十八 百官四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan094",
+   "seq": 89,
+   "title": "志第三十九 百官五",
+   "volume": 89,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第三十九 百官五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan095",
+   "seq": 90,
+   "title": "志第四十 百官六",
+   "volume": 90,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十 百官六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan209",
+   "seq": 91,
+   "title": "志第四十一 上 百官七",
+   "volume": 91,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十一 上 百官七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan096",
+   "seq": 92,
+   "title": "志第四十一 下 百官八",
+   "volume": 92,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十一 下 百官八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan097",
+   "seq": 93,
+   "title": "志第四十二 食货一",
+   "volume": 93,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十二 食货一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan098",
+   "seq": 94,
+   "title": "志第四十三 食货二",
+   "volume": 94,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十三 食货二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan099",
+   "seq": 95,
+   "title": "志第四十四 食货三",
+   "volume": 95,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十四 食货三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan100",
+   "seq": 96,
+   "title": "志第四十五 上 食货四",
+   "volume": 96,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十五 上 食货四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan210",
+   "seq": 97,
+   "title": "志第四十五 下 食货五",
+   "volume": 97,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十五 下 食货五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan101",
+   "seq": 98,
+   "title": "志第四十六 兵一",
+   "volume": 98,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十六 兵一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan102",
+   "seq": 99,
+   "title": "志第四十七 兵二",
+   "volume": 99,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十七 兵二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan103",
+   "seq": 100,
+   "title": "志第四十八 兵三",
+   "volume": 100,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十八 兵三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan104",
+   "seq": 101,
+   "title": "志第四十九 兵四",
+   "volume": 101,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第四十九 兵四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan105",
+   "seq": 102,
+   "title": "志第五十 刑法一",
+   "volume": 102,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第五十 刑法一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan106",
+   "seq": 103,
+   "title": "志第五十一 刑法二",
+   "volume": 103,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第五十一 刑法二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan107",
+   "seq": 104,
+   "title": "志第五十二 刑法三",
+   "volume": 104,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第五十二 刑法三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan108",
+   "seq": 105,
+   "title": "志第五十三 刑法四",
+   "volume": 105,
+   "body": "zhi",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "志第五十三 刑法四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan048",
+   "seq": 106,
+   "title": "表第一 后妃表",
+   "volume": 106,
+   "body": "biao",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "表第一 后妃表"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan109",
+   "seq": 107,
+   "title": "表第二 宗室世系表",
+   "volume": 107,
+   "body": "biao",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "表第二 宗室世系表"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan110",
+   "seq": 108,
+   "title": "表第三 诸王表",
+   "volume": 108,
+   "body": "biao",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "表第三 诸王表"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan111",
+   "seq": 109,
+   "title": "表第四 诸公主表",
+   "volume": 109,
+   "body": "biao",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "表第四 诸公主表"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan112",
+   "seq": 110,
+   "title": "表第五 上 三公表",
+   "volume": 110,
+   "body": "biao",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "表第五 上 三公表"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan205",
+   "seq": 111,
+   "title": "表第五 下 三公表二",
+   "volume": 111,
+   "body": "biao",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "表第五 下 三公表二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan113",
+   "seq": 112,
+   "title": "表第六 上 宰相年表",
+   "volume": 112,
+   "body": "biao",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "表第六 上 宰相年表"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan206",
+   "seq": 113,
+   "title": "表第六 下 宰相年表二",
+   "volume": 113,
+   "body": "biao",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "表第六 下 宰相年表二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan049",
+   "seq": 114,
+   "title": "列传第一 后妃一",
+   "volume": 114,
+   "body": "liezhuan",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "列传第一 后妃一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan050",
+   "seq": 115,
+   "title": "列传第二 睿宗",
+   "volume": 115,
+   "body": "liezhuan",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "列传第二 睿宗"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan051",
+   "seq": 116,
+   "title": "列传第三 后妃二",
+   "volume": 116,
+   "body": "liezhuan",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "列传第三 后妃二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan052",
+   "seq": 117,
+   "title": "列传第四",
+   "volume": 117,
+   "body": "liezhuan",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "列传第四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan053",
+   "seq": 118,
+   "title": "列传第五",
+   "volume": 118,
+   "body": "liezhuan",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "列传第五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan054",
+   "seq": 119,
+   "title": "列传第六",
+   "volume": 119,
+   "body": "liezhuan",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "列传第六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan055",
+   "seq": 120,
+   "title": "列传第七",
+   "volume": 120,
+   "body": "liezhuan",
+   "scope": "元",
+   "brief": "",
+   "figures": [
+    "列传第七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan114",
+   "seq": 121,
+   "title": "列传第八",
+   "volume": 121,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan115",
+   "seq": 122,
+   "title": "列传第九",
+   "volume": 122,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan116",
+   "seq": 123,
+   "title": "列传第十",
+   "volume": 123,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan117",
+   "seq": 124,
+   "title": "列传第十一",
+   "volume": 124,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan118",
+   "seq": 125,
+   "title": "列传第十二",
+   "volume": 125,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan119",
+   "seq": 126,
+   "title": "列传第十三",
+   "volume": 126,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan120",
+   "seq": 127,
+   "title": "列传第十四",
+   "volume": 127,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan121",
+   "seq": 128,
+   "title": "列传第十五",
+   "volume": 128,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan122",
+   "seq": 129,
+   "title": "列传第十六",
+   "volume": 129,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan123",
+   "seq": 130,
+   "title": "列传第十七",
+   "volume": 130,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan124",
+   "seq": 131,
+   "title": "列传第十八",
+   "volume": 131,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan125",
+   "seq": 132,
+   "title": "列传第十九",
+   "volume": 132,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan126",
+   "seq": 133,
+   "title": "列传第二十",
+   "volume": 133,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan127",
+   "seq": 134,
+   "title": "列传第二十一",
+   "volume": 134,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan128",
+   "seq": 135,
+   "title": "列传第二十二",
+   "volume": 135,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan129",
+   "seq": 136,
+   "title": "列传第二十三",
+   "volume": 136,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan130",
+   "seq": 137,
+   "title": "列传第二十四",
+   "volume": 137,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan131",
+   "seq": 138,
+   "title": "列传第二十五",
+   "volume": 138,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan132",
+   "seq": 139,
+   "title": "列传第二十六",
+   "volume": 139,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan133",
+   "seq": 140,
+   "title": "列传第二十七",
+   "volume": 140,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan134",
+   "seq": 141,
+   "title": "列传第二十八",
+   "volume": 141,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan135",
+   "seq": 142,
+   "title": "列传第二十九",
+   "volume": 142,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan136",
+   "seq": 143,
+   "title": "列传第三十",
+   "volume": 143,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan137",
+   "seq": 144,
+   "title": "列传第三十一",
+   "volume": 144,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan138",
+   "seq": 145,
+   "title": "列传第三十二",
+   "volume": 145,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan139",
+   "seq": 146,
+   "title": "列传第三十三",
+   "volume": 146,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan140",
+   "seq": 147,
+   "title": "列传第三十四",
+   "volume": 147,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan141",
+   "seq": 148,
+   "title": "列传第三十五",
+   "volume": 148,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan142",
+   "seq": 149,
+   "title": "列传第三十六",
+   "volume": 149,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan143",
+   "seq": 150,
+   "title": "列传第三十七",
+   "volume": 150,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan144",
+   "seq": 151,
+   "title": "列传第三十八",
+   "volume": 151,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan145",
+   "seq": 152,
+   "title": "列传第三十九",
+   "volume": 152,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan146",
+   "seq": 153,
+   "title": "列传第四十",
+   "volume": 153,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan147",
+   "seq": 154,
+   "title": "列传第四十一",
+   "volume": 154,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan148",
+   "seq": 155,
+   "title": "列传第四十二",
+   "volume": 155,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan149",
+   "seq": 156,
+   "title": "列传第四十三",
+   "volume": 156,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan150",
+   "seq": 157,
+   "title": "列传第四十四",
+   "volume": 157,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan151",
+   "seq": 158,
+   "title": "列传第四十五",
+   "volume": 158,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan152",
+   "seq": 159,
+   "title": "列传第四十六",
+   "volume": 159,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan153",
+   "seq": 160,
+   "title": "列传第四十七",
+   "volume": 160,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan154",
+   "seq": 161,
+   "title": "列传第四十八",
+   "volume": 161,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan155",
+   "seq": 162,
+   "title": "列传第四十九",
+   "volume": 162,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan156",
+   "seq": 163,
+   "title": "列传第五十",
+   "volume": 163,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan157",
+   "seq": 164,
+   "title": "列传第五十一",
+   "volume": 164,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan158",
+   "seq": 165,
+   "title": "列传第五十二",
+   "volume": 165,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan159",
+   "seq": 166,
+   "title": "列传第五十三",
+   "volume": 166,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan160",
+   "seq": 167,
+   "title": "列传第五十四",
+   "volume": 167,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan161",
+   "seq": 168,
+   "title": "列传第五十五",
+   "volume": 168,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan162",
+   "seq": 169,
+   "title": "列传第五十六",
+   "volume": 169,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan163",
+   "seq": 170,
+   "title": "列传第五十七",
+   "volume": 170,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan164",
+   "seq": 171,
+   "title": "列传第五十八",
+   "volume": 171,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan165",
+   "seq": 172,
+   "title": "列传第五十九",
+   "volume": 172,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan166",
+   "seq": 173,
+   "title": "列传第六十",
+   "volume": 173,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan167",
+   "seq": 174,
+   "title": "列传第六十一",
+   "volume": 174,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan168",
+   "seq": 175,
+   "title": "列传第六十二",
+   "volume": 175,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan169",
+   "seq": 176,
+   "title": "列传第六十三",
+   "volume": 176,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan170",
+   "seq": 177,
+   "title": "列传第六十四",
+   "volume": 177,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan171",
+   "seq": 178,
+   "title": "列传第六十五",
+   "volume": 178,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan172",
+   "seq": 179,
+   "title": "列传第六十六",
+   "volume": 179,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan173",
+   "seq": 180,
+   "title": "列传第六十七",
+   "volume": 180,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan174",
+   "seq": 181,
+   "title": "列传第六十八",
+   "volume": 181,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan175",
+   "seq": 182,
+   "title": "列传第六十九",
+   "volume": 182,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan176",
+   "seq": 183,
+   "title": "列传第七十",
+   "volume": 183,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan177",
+   "seq": 184,
+   "title": "列传第七十一",
+   "volume": 184,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan178",
+   "seq": 185,
+   "title": "列传第七十二",
+   "volume": 185,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan179",
+   "seq": 186,
+   "title": "列传第七十三",
+   "volume": 186,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan180",
+   "seq": 187,
+   "title": "列传第七十四",
+   "volume": 187,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan181",
+   "seq": 188,
+   "title": "列传第七十五",
+   "volume": 188,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan182",
+   "seq": 189,
+   "title": "列传第七十六 儒学一",
+   "volume": 189,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十六 儒学一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan183",
+   "seq": 190,
+   "title": "列传第七十七 儒学二",
+   "volume": 190,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十七 儒学二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan184",
+   "seq": 191,
+   "title": "列传第七十八 良吏一",
+   "volume": 191,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十八 良吏一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan185",
+   "seq": 192,
+   "title": "列传第七十九 良吏二",
+   "volume": 192,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十九 良吏二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan186",
+   "seq": 193,
+   "title": "列传第八十 忠义一",
+   "volume": 193,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十 忠义一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan187",
+   "seq": 194,
+   "title": "列传第八十一 忠义二",
+   "volume": 194,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十一 忠义二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan188",
+   "seq": 195,
+   "title": "列传第八十二 忠义三",
+   "volume": 195,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十二 忠义三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan189",
+   "seq": 196,
+   "title": "列传第八十三 忠义四",
+   "volume": 196,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十三 忠义四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan190",
+   "seq": 197,
+   "title": "列传第八十四 孝友一",
+   "volume": 197,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十四 孝友一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan191",
+   "seq": 198,
+   "title": "列传第八十五 孝友二",
+   "volume": 198,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十五 孝友二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan192",
+   "seq": 199,
+   "title": "列传第八十六 隐逸",
+   "volume": 199,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十六 隐逸"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan193",
+   "seq": 200,
+   "title": "列传第八十七 列女一",
+   "volume": 200,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十七 列女一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan194",
+   "seq": 201,
+   "title": "列传第八十八 列女二",
+   "volume": 201,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十八 列女二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan195",
+   "seq": 202,
+   "title": "列传第八十九 释老",
+   "volume": 202,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十九 释老"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan196",
+   "seq": 203,
+   "title": "列传第九十 方技（工艺附）",
+   "volume": 203,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十 方技（工艺附）"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan197",
+   "seq": 204,
+   "title": "列传第九十一 宦者",
+   "volume": 204,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十一 宦者"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan198",
+   "seq": 205,
+   "title": "列传第九十二 奸臣",
+   "volume": 205,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十二 奸臣"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan199",
+   "seq": 206,
+   "title": "列传第九十三 叛臣",
+   "volume": 206,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十三 叛臣"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan200",
+   "seq": 207,
+   "title": "列传第九十四 逆臣",
+   "volume": 207,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十四 逆臣"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan201",
+   "seq": 208,
+   "title": "列传第九十五 外夷一",
+   "volume": 208,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十五 外夷一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan202",
+   "seq": 209,
+   "title": "列传第九十六 外夷二",
+   "volume": 209,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十六 外夷二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "yuan203",
+   "seq": 210,
+   "title": "列传第九十七 外夷三",
+   "volume": 210,
+   "body": "liezhuan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九十七 外夷三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  }
+ ],
+ "stats": {
+  "totalChapters": 210,
+  "totalItems": 210,
+  "zhExtra": 0,
+  "totalVolumes": 210,
+  "byBody": {
+   "benji": 47,
+   "zhi": 58,
+   "biao": 8,
+   "liezhuan": 97
+  },
+  "editions": 2,
+  "annotatorThree": []
+ }
+}

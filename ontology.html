@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<script src="./js/theme-init.js?v=21cc7cbd"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国通史本体论 · 本体库</title>
+<meta name="description" content="从时空舆图提取的通史时空本体：朝代、政权、人物、地点、事件、纪年、行迹、廊道，六轴七层，数据与渲染分离。">
+<link rel="icon" href="./assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/tongshi.css?v=21cc7cbd">
+<link rel="stylesheet" href="./css/theme.css?v=21cc7cbd">
+<style>
+  .onto-stats { display:grid; grid-template-columns:repeat(auto-fill,minmax(120px,1fr)); gap:8px; margin-top:12px; }
+  .stat { padding:11px 12px; border:1px solid var(--hairline); border-radius:10px; background:rgba(255,255,255,.6); cursor:pointer; transition:.15s; }
+  .stat:hover { background:#fff; box-shadow:var(--card-shadow); }
+  .stat.on { border-color:var(--vermilion); background:#fff; }
+  .stat .n { font-family:var(--serif-stack); font-size:22px; font-weight:700; color:var(--vermilion); line-height:1.1; }
+  .stat .t { font-size:12px; color:var(--text-secondary); margin-top:3px; }
+  .onto-bar { position:sticky; top:56px; z-index:20; display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+    padding:10px 0; margin-top:16px; background:rgba(245,239,224,.92); backdrop-filter:blur(6px); }
+  .onto-bar input { flex:1 1 260px; min-width:200px; font:inherit; font-size:13px; padding:8px 14px; border-radius:999px;
+    border:1px solid var(--hairline); background:rgba(255,255,255,.75); color:var(--text-main); }
+  .onto-bar input:focus { outline:2px solid rgba(163,51,51,.35); outline-offset:1px; }
+  .onto-bar .cnt { font-size:12.5px; color:var(--text-secondary); white-space:nowrap; }
+  .onto-list { margin-top:14px; display:flex; flex-direction:column; gap:7px; }
+  .onto-item { padding:11px 15px; border:1px solid var(--hairline); border-radius:10px; background:rgba(255,255,255,.6); cursor:pointer; }
+  .onto-item:hover { background:#fff; box-shadow:var(--card-shadow); }
+  .oi-head { display:flex; align-items:baseline; gap:9px; flex-wrap:wrap; }
+  .oi-name { font-family:var(--serif-stack); font-size:15.5px; font-weight:600; }
+  .oi-type { font-size:10.5px; color:var(--amber-gold); border:1px solid rgba(198,149,43,.45); border-radius:8px; padding:0 7px; }
+  .oi-year { font-size:12px; color:var(--text-secondary); }
+  .oi-id { font-size:11px; color:var(--text-muted); font-family:ui-monospace,Menlo,monospace; margin-left:auto; }
+  .oi-desc { margin:5px 0 0; font-size:12.5px; color:var(--text-secondary); line-height:1.7;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .oi-detail { display:none; margin-top:10px; padding-top:10px; border-top:1px dashed var(--hairline); font-size:12.5px; color:var(--text-secondary); }
+  .onto-item.open .oi-detail { display:block; }
+  .onto-item.open .oi-desc { -webkit-line-clamp:unset; }
+  .oi-detail .kv { margin:3px 0; }
+  .oi-detail b { color:var(--text-main); font-weight:600; }
+  .oi-detail .mono { font-family:ui-monospace,Menlo,monospace; font-size:11.5px; color:var(--text-muted); }
+  .tag { display:inline-block; font-size:10.5px; padding:0 7px; margin:0 4px 3px 0; border-radius:9px;
+    border:1px solid var(--hairline); background:rgba(255,255,255,.7); color:var(--text-secondary); }
+  .ax-tag { color:var(--vermilion); border-color:rgba(163,51,51,.4); }
+  .works { margin-top:8px; display:flex; flex-wrap:wrap; gap:5px; }
+  .pager { display:flex; gap:8px; justify-content:center; margin:20px 0 8px; }
+  .pager button { font:inherit; font-size:13px; padding:6px 16px; border-radius:999px; border:1px solid var(--hairline);
+    background:rgba(255,255,255,.7); cursor:pointer; }
+  .pager button:disabled { opacity:.4; cursor:default; }
+</style>
+</head>
+<body data-page="ontology">
+
+<header class="th-header">
+  <div class="th-brand">
+    <a href="./index.html" title="回到门厅"><span class="th-seal">中国通史</span></a>
+    <span class="th-sub">本体论 · 时空实体库</span>
+  </div>
+  <nav class="th-nav">
+    <a data-nav="home" href="./index.html">门厅</a>
+    <a data-nav="map" href="./map.html">时空舆图</a>
+    <a data-nav="ontology" href="./ontology.html">本体库</a>
+    <a data-nav="sites" href="./sites.html">文献目录</a>
+    <div class="th-nav-drop">
+      <a class="th-nav-parent" href="./history.html" aria-haspopup="true">正史·通鉴 ▾</a>
+      <div class="th-nav-menu">
+        <span class="th-nav-group">二十四史 · 纪传体</span>
+        <a href="books/shiji/" target="_blank" rel="noopener"><b>1</b>史记</a>
+        <a href="books/hanshu/" target="_blank" rel="noopener"><b>2</b>汉书</a>
+        <a href="books/houhanshu/" target="_blank" rel="noopener"><b>3</b>后汉书</a>
+        <a href="books/sanguozhi/" target="_blank" rel="noopener"><b>4</b>三国志</a>
+        <a href="books/jinshu/" target="_blank" rel="noopener"><b>5</b>晋书</a>
+        <a href="books/songshu/" target="_blank" rel="noopener"><b>6</b>宋书</a>
+        <a href="books/nanqishu/" target="_blank" rel="noopener"><b>7</b>南齐书</a>
+        <a href="books/liangshu/" target="_blank" rel="noopener"><b>8</b>梁书</a>
+        <a href="books/chenshu/" target="_blank" rel="noopener"><b>9</b>陈书</a>
+        <a href="books/weishu/" target="_blank" rel="noopener"><b>10</b>魏书</a>
+        <a href="books/beiqishu/" target="_blank" rel="noopener"><b>11</b>北齐书</a>
+        <a href="books/zhoushu/" target="_blank" rel="noopener"><b>12</b>周书</a>
+        <a href="books/suishu/" target="_blank" rel="noopener"><b>13</b>隋书</a>
+        <a href="books/nanshi/" target="_blank" rel="noopener"><b>14</b>南史</a>
+        <a href="books/beishi/" target="_blank" rel="noopener"><b>15</b>北史</a>
+        <a href="books/jiutangshu/" target="_blank" rel="noopener"><b>16</b>旧唐书</a>
+        <a href="books/xintangshu/" target="_blank" rel="noopener"><b>17</b>新唐书</a>
+        <a href="books/jiuwudaishi/" target="_blank" rel="noopener"><b>18</b>旧五代史</a>
+        <a href="books/xinwudaishi/" target="_blank" rel="noopener"><b>19</b>新五代史</a>
+        <a href="books/songshi/" target="_blank" rel="noopener"><b>20</b>宋史</a>
+        <a href="books/liaoshi/" target="_blank" rel="noopener"><b>21</b>辽史</a>
+        <a href="books/jinshi/" target="_blank" rel="noopener"><b>22</b>金史</a>
+        <a href="books/yuanshi/" target="_blank" rel="noopener"><b>23</b>元史</a>
+        <a href="books/mingshi/" target="_blank" rel="noopener"><b>24</b>明史</a>
+        <span class="th-nav-group th-nav-group2">编年通史</span>
+        <a href="https://yejinlei.github.io/history/pages/zizhitongjian.html" target="_blank" rel="noopener" class="th-nav-special"><b>鑑</b>资治通鉴<span class="th-nav-tag">胡三省注</span></a>
+      </div>
+    </div>
+    <a href="https://github.com/yejinlei/china-history" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero" style="padding-top:34px">
+    <h1 class="hero-t" style="font-size:32px;letter-spacing:6px;text-indent:6px">时空本体库</h1>
+    <p class="hero-s" id="onto-span">载入中…</p>
+    <p class="hero-d" id="onto-meta">从时空舆图前端数据抽取的结构化实体，沿用「六轴 × 七层」架构，数据与渲染分离，存放于 <code>ontology/*.jsonl</code>。每条实体带稳定 ID、出处（provenance）、置信度与正史卷次，供后续从更多史书持续增补。</p>
+  </section>
+
+  <section class="block">
+    <h2 class="ink-title">实体分布</h2>
+    <div class="onto-stats" id="onto-stats"></div>
+    <div class="works" id="onto-works"></div>
+  </section>
+
+  <div class="onto-bar">
+    <input id="q" type="search" placeholder="搜索名称、别名、古地名、史源……（如 商鞅 / 咸阳 / 函谷关 / 宋史）">
+    <span class="cnt" id="cnt"></span>
+  </div>
+
+  <section class="onto-list" id="list"></section>
+  <div class="pager">
+    <button id="prev">上一页</button>
+    <button id="next">下一页</button>
+  </div>
+</main>
+
+<footer class="th-foot">
+  中国通史本体论 · 时空本体库　|　生成器 <code>tools/extract_ontology.js</code>，模式见 <code>ontology/schema.md</code><br>
+  实体母库取自 <a href="https://github.com/DeanChensj/jiangshan-map" target="_blank" rel="noopener">江山时序 Jiangshan Atlas</a>（GPL-3.0）的结构化再编排；疆域为政区示意，非测绘边界。
+</footer>
+
+<script>
+(function () {
+  var FILES = [
+    ['periods.jsonl', '朝代'], ['phases.jsonl', '分期'], ['polities.jsonl', '政权'],
+    ['persons.jsonl', '人物'], ['places.jsonl', '地点'], ['events.jsonl', '事件'],
+    ['reigns.jsonl', '纪年'], ['journeys.jsonl', '行迹'], ['corridors.jsonl', '廊道'], ['works.jsonl', '典籍']
+  ];
+  var TYPE_CN = { Period: '朝代', Phase: '分期', Polity: '政权', Person: '人物', Place: '地点',
+    Event: '事件', Reign: '纪年', Journey: '行迹', Corridor: '廊道', Work: '典籍' };
+  var PAGE = 60, page = 0, filterType = '', q = '';
+  var ALL = [], INDEX = null;
+
+  function parseJsonl(txt) {
+    return txt.split('\n').filter(Boolean).map(JSON.parse);
+  }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function name(e) { var l = e.label || {}; return l.zh || l.en || e.id; }
+  function yr(e) {
+    var t = e.time || {};
+    function f(y) { return y == null ? '?' : (y < 0 ? '前' + (-y) : y); }
+    if (t.year != null) return f(t.year) + ' 年';
+    if (t.from != null || t.to != null) return f(t.from) + ' — ' + f(t.to);
+    if (t.birth != null || t.death != null) return f(t.birth) + ' — ' + f(t.death) + ' 年';
+    return '';
+  }
+  function desc(e) {
+    return e.summary || e.history || e.remark || e.chokepoint || e.tag ||
+      (e.overview ? e.overview : (e.seat ? '都 ' + e.seat : '')) || '';
+  }
+  function blob(e) {
+    return JSON.stringify(e);
+  }
+
+  var KEYS = ['periods', 'phases', 'polities', 'persons', 'places', 'events', 'reigns', 'journeys', 'corridors', 'works'];
+  function sortAll() {
+    ALL.sort(function (a, b) {
+      var ya = (a.time || {}).from != null ? a.time.from : (a.time || {}).year != null ? a.time.year : 9999;
+      var yb = (b.time || {}).from != null ? b.time.from : (b.time || {}).year != null ? b.time.year : 9999;
+      return ya - yb;
+    });
+  }
+  function boot() {
+    document.getElementById('onto-span').textContent = '正在载入 3600+ 实体…';
+    sortAll();
+    document.getElementById('onto-span').textContent =
+      ALL.length + ' 个实体 · ' + (INDEX.counts['relations.jsonl'] || 0) +
+      ' 条关系 · 引用典籍 ' + INDEX.citedWorks.length + ' 部';
+    renderStats();
+    renderWorks();
+    bind();
+    render();
+  }
+  // 优先加载单个 bundle（线上冷加载快）；失败再回退为逐文件加载 JSONL。
+  fetch('ontology/bundle.json')
+    .then(function (r) { if (!r.ok) throw new Error('bundle ' + r.status); return r.json(); })
+    .then(function (b) {
+      INDEX = { counts: b.counts, citedWorks: b.citedWorks };
+      KEYS.forEach(function (k) { ALL = ALL.concat(b[k] || []); });
+      boot();
+    })
+    .catch(function () {
+      return Promise.all([
+        fetch('ontology/index.json').then(function (r) { return r.json(); }),
+        Promise.all(FILES.map(function (f) {
+          return fetch('ontology/' + f[0]).then(function (r) { return r.text(); }).then(parseJsonl);
+        }))
+      ]).then(function (res) {
+        INDEX = res[0];
+        res[1].forEach(function (arr) { ALL = ALL.concat(arr); });
+        boot();
+      });
+    })
+    .catch(function (err) {
+      document.getElementById('onto-span').textContent = '本体数据载入失败：' + err.message;
+    });
+
+  function renderStats() {
+    var box = document.getElementById('onto-stats');
+    var rows = FILES.map(function (f) {
+      return { key: f[0], cn: f[1], n: INDEX.counts[f[0]] || 0 };
+    });
+    box.innerHTML = '<div class="stat' + (filterType === '' ? ' on' : '') + '" data-t=""><div class="n">' +
+      ALL.length + '</div><div class="t">全部</div></div>' +
+      rows.map(function (r) {
+        return '<div class="stat' + (filterType === r.key ? ' on' : '') + '" data-t="' + r.key + '">' +
+          '<div class="n">' + r.n + '</div><div class="t">' + r.cn + '</div></div>';
+      }).join('');
+    box.querySelectorAll('.stat').forEach(function (el) {
+      el.onclick = function () { filterType = el.getAttribute('data-t'); page = 0; renderStats(); render(); };
+    });
+  }
+  function renderWorks() {
+    var box = document.getElementById('onto-works');
+    box.innerHTML = '<span class="note" style="margin-right:6px">史源：</span>' +
+      INDEX.citedWorks.map(function (w) { return '<span class="tag">' + esc(w) + '</span>'; }).join('');
+  }
+  function bind() {
+    var input = document.getElementById('q');
+    input.addEventListener('input', function () { q = input.value.trim(); page = 0; render(); });
+    document.getElementById('prev').onclick = function () { if (page > 0) { page--; render(); window.scrollTo(0, 320); } };
+    document.getElementById('next').onclick = function () { page++; render(); window.scrollTo(0, 320); };
+  }
+
+  function detailHtml(e) {
+    var rows = [];
+    function kv(k, v) { if (v != null && v !== '' && (!Array.isArray(v) || v.length)) rows.push('<div class="kv"><b>' + k + '：</b>' + v + '</div>'); }
+    kv('ID', '<span class="mono">' + esc(e.id) + '</span>');
+    kv('类型', TYPE_CN[e.type] || e.type);
+    kv('轴', (e.axes || []).map(function (a) { return '<span class="tag ax-tag">' + a + '</span>'; }).join(''));
+    if (e.aliases && e.aliases.length) kv('别名', e.aliases.map(esc).join('、'));
+    if (e.courtesy) kv('字号', esc(e.courtesy));
+    if (e.modernName) kv('今名/今地', esc(e.modernName));
+    if (e.coord) kv('坐标', e.coord.join(', '));
+    if (e.placeType) kv('地点类别', e.placeType);
+    if (e.titles && e.titles.length) kv('称号', e.titles.map(esc).join('、'));
+    if (e.rulers) kv('世系', esc(e.rulers));
+    if (e.seat) kv('都城', esc(e.seat));
+    if (e.capitalPeriods && e.capitalPeriods.length) kv('建都时段', e.capitalPeriods.map(function (p) {
+      return (p[0] < 0 ? '前' + -p[0] : p[0]) + '–' + (p[1] < 0 ? '前' + -p[1] : p[1]); }).join('；'));
+    if (e.monarch) kv('帝王', esc(e.monarch));
+    if (e.places && e.places.length) kv('涉及地点', e.places.map(esc).join('、'));
+    if (e.eventCount != null) kv('关联事件数', e.eventCount);
+    if (e.span) kv('纪年跨度', esc(e.span));
+    if (e.snapshot) kv('疆域快照', '<span class="mono">' + esc(e.snapshot) + '</span>');
+    if (e.refs && e.refs.length) kv('史源', e.refs.map(function (r) {
+      return esc(r.work) + (r.juan && r.juan.length ? '（' + r.juan.map(esc).join('、') + '）' : ''); }).join('；'));
+    if (e.stops && e.stops.length) kv('途经', e.stops.map(function (s) { return esc(s.name || s.modern); }).join(' → '));
+    if (e.nodes && e.nodes.length) kv('节点', e.nodes.map(function (s) { return esc(s.name); }).join(' → '));
+    kv('置信度', e.confidence);
+    kv('出处', '<span class="mono">' + esc((e.provenance || {}).file || '') + ' · ' + esc((e.provenance || {}).key || '') + '</span>');
+    return rows.join('');
+  }
+
+  function render() {
+    var typeFile = filterType;
+    var items = ALL.filter(function (e) {
+      if (typeFile && INDEX && INDEX.counts) {
+        var want = FILES.find(function (f) { return f[0] === typeFile; })[1];
+        // 用 type 中文名反推不稳定，直接按 type 英文集合过滤
+      }
+      if (typeFile) {
+        var types = { 'periods.jsonl': 'Period', 'phases.jsonl': 'Phase', 'polities.jsonl': 'Polity',
+          'persons.jsonl': 'Person', 'places.jsonl': 'Place', 'events.jsonl': 'Event',
+          'reigns.jsonl': 'Reign', 'journeys.jsonl': 'Journey', 'corridors.jsonl': 'Corridor',
+          'works.jsonl': 'Work' };
+        if (e.type !== types[typeFile]) return false;
+      }
+      if (q && blob(e).toLowerCase().indexOf(q.toLowerCase()) === -1) return false;
+      return true;
+    });
+    document.getElementById('cnt').textContent = '命中 ' + items.length + ' 条';
+    var slice = items.slice(page * PAGE, (page + 1) * PAGE);
+    var list = document.getElementById('list');
+    list.innerHTML = slice.map(function (e) {
+      return '<div class="onto-item"><div class="oi-head"><span class="oi-name">' + esc(name(e)) +
+        '</span><span class="oi-type">' + (TYPE_CN[e.type] || e.type) + '</span>' +
+        '<span class="oi-year">' + esc(yr(e)) + '</span>' +
+        '<span class="oi-id">' + esc(e.id) + '</span></div>' +
+        (desc(e) ? '<p class="oi-desc">' + esc(desc(e)) + '</p>' : '') +
+        '<div class="oi-detail">' + detailHtml(e) + '</div></div>';
+    }).join('');
+    list.querySelectorAll('.onto-item').forEach(function (el, i) {
+      el.onclick = function () { el.classList.toggle('open'); };
+    });
+    document.getElementById('prev').disabled = page === 0;
+    document.getElementById('next').disabled = (page + 1) * PAGE >= items.length;
+  }
+})();
+</script>
+<script src="./js/theme-switch.js?v=21cc7cbd"></script>
+</body>
+</html>

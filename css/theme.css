@@ -1,0 +1,254 @@
+/* ================================================================
+   中国通史本体论 · 多主题风格表（theme.css）
+   五套风格：star 星象罗盘 / bronze 青铜吉金 / bamboo 竹简汉简 /
+             ink 水墨山水 / paper 宣纸古籍（默认）
+   由 <html data-theme="…"> 驱动；theme-init.js 在 <head> 首帧设好，
+   tongshi.css 与舆图引擎 style.css 的色彩令牌都指向这里的 --t-*。
+   ================================================================ */
+
+/* ---------- 设计令牌（默认＝宣纸古籍，即本站现观感） ---------- */
+:root {
+  --t-scheme: light;
+  --t-bg: #f5efe0;
+  --t-bg-img: radial-gradient(1200px 600px at 20% -10%, rgba(255, 250, 240, .9), transparent 60%),
+              radial-gradient(900px 500px at 110% 110%, rgba(214, 224, 222, .6), transparent 60%);
+  --t-panel: rgba(255, 255, 255, .62);
+  --t-panel-solid: #ffffff;
+  --t-panel-2: rgba(255, 255, 255, .78);
+  --t-header: rgba(245, 239, 224, .92);
+  --t-line: rgba(43, 38, 34, .12);
+  --t-line-strong: rgba(198, 149, 43, .45);
+  --t-ink: #3a2e1f;
+  --t-ink-2: #4a3f2c;
+  --t-ink-3: #7a6a4f;
+  --t-zhu: #a33333;
+  --t-zhu-deep: #7a3030;
+  --t-zhu-soft: #c45a4e;
+  --t-gold: #c6952b;
+  --t-gold-bright: #a87f3a;
+  --t-on-accent: #ffffff;
+  --t-shadow: 0 10px 30px rgba(43, 38, 34, .14), 0 1px 2px rgba(43, 38, 34, .08);
+  --t-province: #efe8da;
+  --t-water: #d6e0de;
+
+  /* 兼容既有令牌名：tongshi.css / 舆图 style.css 旧名一律指向新令牌 */
+  --bg-parchment: var(--t-bg);
+  --province-fill: var(--t-province);
+  --water-fill: var(--t-water);
+  --text-main: var(--t-ink);
+  --text-secondary: var(--t-ink-2);
+  --text-muted: var(--t-ink-3);
+  --vermilion: var(--t-zhu);
+  --amber-gold: var(--t-gold);
+  --hairline: var(--t-line);
+  --card-shadow: var(--t-shadow);
+}
+
+/* 版面底色：所有主题统一由令牌接管（覆盖 tongshi.css 的 body 背景） */
+html[data-theme] body {
+  background-color: var(--t-bg);
+  background-image: var(--t-bg-img);
+  color-scheme: var(--t-scheme);
+}
+
+/* ============================ 一、宣纸古籍（默认） ============================ */
+html[data-theme="paper"] {
+  --t-scheme: light;
+  --t-bg: #f5efe0;
+  --t-panel: rgba(255, 255, 255, .62);
+  --t-panel-solid: #ffffff;
+  --t-panel-2: rgba(255, 255, 255, .78);
+  --t-header: rgba(245, 239, 224, .92);
+  --t-line: rgba(43, 38, 34, .12);
+  --t-line-strong: rgba(198, 149, 43, .45);
+  --t-ink: #3a2e1f;
+  --t-ink-2: #4a3f2c;
+  --t-ink-3: #7a6a4f;
+  --t-zhu: #a33333;
+  --t-zhu-deep: #7a3030;
+  --t-zhu-soft: #c45a4e;
+  --t-gold: #c6952b;
+  --t-gold-bright: #a87f3a;
+  --t-on-accent: #ffffff;
+  --t-shadow: 0 10px 30px rgba(43, 38, 34, .14), 0 1px 2px rgba(43, 38, 34, .08);
+  --t-province: #efe8da;
+  --t-water: #d6e0de;
+}
+
+/* ============================ 二、水墨山水（素白淡墨） ============================ */
+html[data-theme="ink"] {
+  --t-scheme: light;
+  --t-bg: #f5f2ea;
+  --t-bg-img: radial-gradient(ellipse 1400px 500px at 30% 100%, rgba(80, 80, 90, .10), transparent 60%),
+              radial-gradient(ellipse 1000px 400px at 80% 85%, rgba(80, 80, 90, .08), transparent 60%),
+              radial-gradient(1200px 600px at 20% -10%, rgba(255, 255, 255, .75), transparent 60%);
+  --t-panel: rgba(255, 253, 248, .92);
+  --t-panel-solid: #ffffff;
+  --t-panel-2: rgba(250, 248, 242, .95);
+  --t-header: rgba(245, 242, 234, .9);
+  --t-line: rgba(40, 40, 35, .12);
+  --t-line-strong: rgba(40, 40, 35, .24);
+  --t-ink: #22201c;
+  --t-ink-2: #4a4640;
+  --t-ink-3: #7a7468;
+  --t-zhu: #b53030;
+  --t-zhu-deep: #8e1e1e;
+  --t-zhu-soft: #d45050;
+  --t-gold: #8a6d3b;
+  --t-gold-bright: #5c4a2a;
+  --t-on-accent: #ffffff;
+  --t-shadow: 0 8px 32px rgba(0, 0, 0, .1);
+  --t-province: #f2f0e8;
+  --t-water: #e2e6e2;
+}
+
+/* ============================ 三、星象罗盘（深空蓝金） ============================ */
+html[data-theme="star"] {
+  --t-scheme: dark;
+  --t-bg: #0a1628;
+  --t-bg-img: radial-gradient(ellipse 1100px 700px at 70% 18%, rgba(60, 100, 170, .22), transparent 62%),
+              radial-gradient(ellipse 900px 600px at 18% 88%, rgba(120, 90, 40, .16), transparent 62%);
+  --t-panel: rgba(18, 34, 64, .78);
+  --t-panel-solid: #132544;
+  --t-panel-2: rgba(15, 31, 58, .9);
+  --t-header: rgba(8, 18, 34, .86);
+  --t-line: rgba(180, 200, 230, .18);
+  --t-line-strong: rgba(200, 215, 240, .35);
+  --t-ink: #e8edf5;
+  --t-ink-2: #c8d3e5;
+  --t-ink-3: #8a97ae;
+  --t-zhu: #d94a4a;
+  --t-zhu-deep: #b53232;
+  --t-zhu-soft: #e87b72;
+  --t-gold: #d4b079;
+  --t-gold-bright: #efd5a4;
+  --t-on-accent: #ffffff;
+  --t-shadow: 0 4px 24px rgba(0, 0, 0, .45);
+  --t-province: #1b2c48;
+  --t-water: #16304e;
+}
+
+/* ============================ 四、青铜吉金（玄黑铜金） ============================ */
+html[data-theme="bronze"] {
+  --t-scheme: dark;
+  --t-bg: #0a0a08;
+  --t-bg-img: radial-gradient(ellipse 1000px 700px at 70% 30%, rgba(120, 80, 20, .22), transparent 55%),
+              radial-gradient(ellipse 800px 600px at 25% 80%, rgba(80, 120, 80, .12), transparent 55%);
+  --t-panel: rgba(28, 26, 18, .82);
+  --t-panel-solid: #1c1a12;
+  --t-panel-2: rgba(31, 30, 24, .9);
+  --t-header: rgba(10, 10, 8, .86);
+  --t-line: rgba(180, 150, 80, .18);
+  --t-line-strong: rgba(200, 170, 90, .35);
+  --t-ink: #e8dfc5;
+  --t-ink-2: #c8bd98;
+  --t-ink-3: #8a805e;
+  --t-zhu: #b87333;
+  --t-zhu-deep: #8b5422;
+  --t-zhu-soft: #c9904d;
+  --t-gold: #c9a15a;
+  --t-gold-bright: #e6c789;
+  --t-on-accent: #ffffff;
+  --t-shadow: 0 4px 24px rgba(0, 0, 0, .6);
+  --t-province: #232016;
+  --t-water: #1d201a;
+}
+
+/* ============================ 五、竹简汉简（青竹墨） ============================ */
+html[data-theme="bamboo"] {
+  --t-scheme: dark;
+  --t-bg: #1f2a1e;
+  --t-bg-img: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0) 0 62px, rgba(0, 0, 0, .08) 63px, rgba(0, 0, 0, 0) 64px),
+              radial-gradient(ellipse 900px 700px at 30% 30%, rgba(80, 120, 60, .22), transparent 55%),
+              radial-gradient(ellipse 700px 600px at 80% 75%, rgba(180, 140, 60, .15), transparent 55%);
+  --t-panel: rgba(48, 62, 44, .85);
+  --t-panel-solid: #364a32;
+  --t-panel-2: rgba(58, 74, 53, .9);
+  --t-header: rgba(28, 38, 26, .86);
+  --t-line: rgba(200, 210, 170, .18);
+  --t-line-strong: rgba(210, 220, 170, .32);
+  --t-ink: #f0ecd8;
+  --t-ink-2: #d5d0b0;
+  --t-ink-3: #9aa27c;
+  --t-zhu: #a83030;
+  --t-zhu-deep: #842020;
+  --t-zhu-soft: #c85045;
+  --t-gold: #d9c878;
+  --t-gold-bright: #f0e2a0;
+  --t-on-accent: #ffffff;
+  --t-shadow: 0 4px 24px rgba(0, 20, 0, .35);
+  --t-province: #3c4a37;
+  --t-water: #314b3a;
+}
+
+/* ==================== 顶栏／外壳在深色主题下的适配 ==================== */
+html[data-theme="star"] .th-header,
+html[data-theme="bronze"] .th-header,
+html[data-theme="bamboo"] .th-header { background: var(--t-header); }
+html[data-theme="star"] .th-nav a,
+html[data-theme="bronze"] .th-nav a,
+html[data-theme="bamboo"] .th-nav a { color: var(--t-ink-2); }
+html[data-theme="star"] .th-nav a.on,
+html[data-theme="bronze"] .th-nav a.on,
+html[data-theme="bamboo"] .th-nav a.on { background: var(--t-zhu); border-color: var(--t-zhu); color: var(--t-on-accent); }
+html[data-theme="ink"] .th-nav a.on { background: var(--t-ink); color: var(--t-on-accent); }
+
+/* ==================== 主题切换器（按钮 + 面板） ==================== */
+.theme-switcher { position: relative; display: inline-flex; align-items: center; }
+.theme-toggle {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5.5px 12px; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 12.5px; line-height: 1.2;
+  color: var(--t-ink); background: var(--t-panel);
+  border: 1px solid var(--t-line);
+  transition: background .15s, border-color .15s, color .15s;
+}
+.theme-toggle:hover { background: var(--t-panel-solid); border-color: var(--t-gold); color: var(--t-zhu); }
+.theme-toggle .theme-ico { font-size: 14px; line-height: 1; }
+.theme-toggle .theme-name { letter-spacing: .04em; }
+.theme-panel {
+  display: none; position: absolute; top: calc(100% + 8px); right: 0;
+  width: 258px; padding: 8px; z-index: 9999;
+  background: var(--t-panel-solid); color: var(--t-ink);
+  border: 1px solid var(--t-line-strong); border-radius: 12px;
+  box-shadow: var(--t-shadow);
+}
+.theme-panel.open { display: block; }
+.theme-item {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  padding: 9px 11px; margin: 2px 0;
+  border: 1px solid transparent; border-radius: 8px;
+  background: transparent; cursor: pointer; color: var(--t-ink);
+  font: inherit; text-align: left; transition: background .15s, border-color .15s;
+}
+.theme-item:hover { background: var(--t-panel-2); }
+.theme-item.active { border-color: var(--t-gold); }
+.ti-ico {
+  width: 28px; height: 28px; flex: 0 0 auto;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; font-size: 16px; color: var(--t-on-accent);
+  background: linear-gradient(135deg, var(--t-zhu), var(--t-gold-bright));
+}
+.ti-main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.ti-name { font-size: 13.5px; letter-spacing: .04em; }
+.ti-desc { font-size: 11px; color: var(--t-ink-3); margin-top: 1px; }
+.ti-swatch { display: flex; gap: 3px; flex: 0 0 auto; }
+.ti-swatch i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; border: 1px solid var(--t-line-strong); }
+
+/* 顶栏放不下时的悬浮兜底位（极少触发） */
+.theme-switcher-floating { position: fixed; right: 14px; bottom: 14px; z-index: 9998; }
+
+/* 深色主题下的地图页外壳 */
+html[data-theme="star"] #nav-bar,
+html[data-theme="bronze"] #nav-bar,
+html[data-theme="bamboo"] #nav-bar { background: var(--t-header); }
+
+/* ================================================================
+   舆图引擎（style.css）专用表面令牌
+   仅在「水墨 / 星象 / 青铜 / 竹简」四套主题下定义；
+   默认的「宣纸古籍」不定义，引擎自动回退到各自原有色，故默认观感与改造前一致。
+   ================================================================ */
+html[data-theme="ink"]    { --t-surface: rgba(255, 253, 248, .92); --t-surface-strong: #ffffff; }
+html[data-theme="star"]   { --t-surface: rgba(18, 34, 64, .82);    --t-surface-strong: #132544; }
+html[data-theme="bronze"] { --t-surface: rgba(28, 26, 18, .85);    --t-surface-strong: #1c1a12; }
+html[data-theme="bamboo"] { --t-surface: rgba(48, 62, 44, .86);    --t-surface-strong: #364a32; }

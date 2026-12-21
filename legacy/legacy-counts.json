@@ -1,0 +1,58 @@
+{
+  "note": "老数据（上游内嵌数据集）统计，口径与 ontology/*.jsonl 一致，供新旧对照",
+  "source": {
+    "work": "江山时序 Jiangshan Atlas",
+    "url": "https://github.com/DeanChensj/jiangshan-map",
+    "license": "GPL-3.0",
+    "note": "疆域与政区为示意性近似，非测绘边界；老数据指本项目照搬的上游内嵌数据集"
+  },
+  "countedAt": "2026-12-19",
+  "dynasty": {
+    "periods": 18,
+    "phases": 230,
+    "milestones": 588,
+    "settlements": 1730,
+    "keys": [
+      "zhanguo",
+      "qin",
+      "xihan",
+      "donghan",
+      "sanguo",
+      "xijin",
+      "dongjin",
+      "nanbei",
+      "sui",
+      "tang",
+      "wudai",
+      "beisong",
+      "nansong",
+      "yuan",
+      "ming",
+      "qing",
+      "roc",
+      "prc"
+    ]
+  },
+  "lore": {
+    "eraSpans": 351,
+    "monarchNames": 232,
+    "regionalEraTracks": 14,
+    "polityProfiles": 131,
+    "passes": 20,
+    "personProfiles": 226,
+    "personDetails": 226,
+    "guqinTracks": 5
+  },
+  "detail": {
+    "placeGazetteer": 202,
+    "cityLore": 92,
+    "landmarkEvents": 919,
+    "journeys": 10,
+    "corridorNodes": 5
+  },
+  "sources": {
+    "milestoneSources": 399,
+    "personSources": 218,
+    "eventPinyin": 2
+  }
+}

@@ -1,0 +1,27 @@
+{
+ "note": "基础底图索引（现代省界·水系·历代聚落·编年大事·周边与通道）。",
+ "source": {
+  "project": "江山时序 Jiangshan Atlas",
+  "repo": "https://github.com/DeanChensj/jiangshan-map",
+  "license": "GPL-3.0",
+  "excluded": "郡/州/府级边界（CHGIS）仅限学术非商业、不得再分发，本站未收录"
+ },
+ "crs": "EPSG:4326 (lon, lat)",
+ "coverage": "-403 至 1948（此后年份与现代省界未导出）",
+ "layerNote": "polity 政权疆域轮廓；region 一级政区（刺史部/道/路/省）",
+ "tolerance": 0.008,
+ "layers": {
+  "corridors": "corridors.geojson",
+  "settlements": "settlements.geojson",
+  "milestones": "milestones.geojson",
+  "neighbors": "neighbors.geojson",
+  "rivers": "modern/rivers.geojson",
+  "lakes": "modern/lakes.geojson",
+  "hydroLabels": "modern/hydro_labels.geojson",
+  "coastline": "base/coastline.geojson",
+  "land": "base/land.geojson",
+  "baseRivers": "base/rivers.geojson",
+  "baseLakes": "base/lakes.geojson"
+ },
+ "dynasties": []
+}

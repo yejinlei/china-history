@@ -1,0 +1,172 @@
+/* 史书库 · 画廊页（青史如镜）
+   视觉复刻自根站「秘密花园」历史区（夜景星空 + 宣纸卡片），
+   所有类名统一加 hg- 前缀，仅作用于 history.html，不影响总站其余页面。 */
+
+.hg-stage {
+  position: relative;
+  margin: 24px -18px 0;
+  padding: 64px clamp(18px, 4vw, 56px) 72px;
+  overflow: hidden;
+  border-radius: 18px;
+  color: #e6dfc8;
+  background: linear-gradient(180deg, #0e1830 0%, #16244a 55%, #20325e 100%);
+  background-attachment: fixed;
+  font-family: 'Ma Shan Zheng', 'KaiTi', 'STKaiti', '楷体', var(--serif-stack);
+}
+
+/* 夜景舞台（wrap 左右各 18px padding，负边距铺满内容宽度） */
+main.wrap .hg-stage { margin-top: 24px; }
+
+/* ── 星空三层 ───────────────────────────────────────── */
+.hg-stars { position: absolute; inset: 0; pointer-events: none; background-repeat: repeat; }
+.hg-stars-far {
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgba(255,250,230,.85), transparent),
+    radial-gradient(1px 1px at 60px 90px, rgba(255,250,230,.55), transparent),
+    radial-gradient(1px 1px at 110px 40px, rgba(255,250,230,.75), transparent),
+    radial-gradient(1px 1px at 150px 120px, rgba(201,164,76,.8), transparent),
+    radial-gradient(1px 1px at 190px 70px, rgba(255,250,230,.5), transparent),
+    radial-gradient(1px 1px at 90px 160px, rgba(245,232,196,.7), transparent),
+    radial-gradient(1px 1px at 30px 190px, rgba(255,250,230,.65), transparent),
+    radial-gradient(1px 1px at 170px 20px, rgba(255,250,230,.4), transparent);
+  background-size: 220px 220px;
+  animation: hg-drift 260s linear infinite, hg-twinkle 5s ease-in-out infinite;
+}
+.hg-stars-mid {
+  background-image:
+    radial-gradient(1.5px 1.5px at 40px 60px, rgba(255,250,230,.95), transparent),
+    radial-gradient(1.5px 1.5px at 140px 180px, rgba(201,164,76,.85), transparent),
+    radial-gradient(1.5px 1.5px at 240px 100px, rgba(255,250,230,.7), transparent),
+    radial-gradient(1.5px 1.5px at 320px 220px, rgba(245,232,196,.85), transparent),
+    radial-gradient(1.5px 1.5px at 200px 30px, rgba(255,250,230,.6), transparent),
+    radial-gradient(1.5px 1.5px at 360px 150px, rgba(255,250,230,.5), transparent);
+  background-size: 420px 420px;
+  animation: hg-drift 170s linear infinite, hg-twinkle 4s ease-in-out infinite 1s;
+}
+.hg-stars-near {
+  background-image:
+    radial-gradient(2px 2px at 80px 100px, rgba(255,252,240,.95), transparent),
+    radial-gradient(2px 2px at 300px 260px, rgba(201,164,76,.9), transparent),
+    radial-gradient(2.5px 2.5px at 520px 80px, rgba(255,252,240,.9), transparent),
+    radial-gradient(2px 2px at 200px 400px, rgba(245,232,196,.9), transparent),
+    radial-gradient(2px 2px at 640px 320px, rgba(255,252,240,.85), transparent),
+    radial-gradient(2px 2px at 420px 520px, rgba(201,164,76,.8), transparent);
+  background-size: 700px 700px;
+  animation: hg-drift 110s linear infinite, hg-twinkle 3.5s ease-in-out infinite 2s;
+}
+@keyframes hg-drift { from { background-position: 0 0; } to { background-position: 1000px 500px; } }
+@keyframes hg-twinkle { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+
+/* 明月 */
+.hg-moon {
+  position: absolute; top: 7%; right: 9%;
+  width: 116px; height: 116px; border-radius: 50%;
+  background: radial-gradient(circle at 38% 35%, #fffaf0 0%, #f5e8c4 55%, #e3d0a2 100%);
+  box-shadow: 0 0 50px 16px rgba(245,232,196,.30), 0 0 120px 60px rgba(245,232,196,.12);
+  pointer-events: none;
+}
+.hg-moon::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: radial-gradient(circle at 62% 30%, rgba(180,160,110,.18) 0 14%, transparent 15%),
+              radial-gradient(circle at 40% 62%, rgba(180,160,110,.14) 0 10%, transparent 11%);
+}
+
+.hg-inner { position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; }
+
+/* 分区标题 */
+.hg-section-title {
+  display: flex; align-items: center; gap: 24px;
+  font-size: clamp(22px, 4vw, 30px);
+  letter-spacing: 6px; margin: 0 0 40px;
+}
+.hg-section-title::before, .hg-section-title::after {
+  content: ""; flex: 1; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201,164,76,.55), transparent);
+}
+.hg-section-title span {
+  flex-shrink: 0; padding: 8px 30px; color: #f5e8c4;
+  border: 1px solid rgba(201,164,76,.55);
+  background: rgba(201,164,76,.08);
+  box-shadow: inset 0 0 18px rgba(201,164,76,.1);
+}
+.hg-sub { text-align: center; color: #a39b83; font-size: 14px; letter-spacing: 2px; margin: -22px 0 38px; }
+
+/* ── 卡片（宣纸） ───────────────────────────────────── */
+.hg-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.hg-card {
+  position: relative; display: flex; flex-direction: column;
+  border: 1px solid #e9e0c8; border-radius: 4px;
+  background:
+    repeating-linear-gradient(0deg, rgba(44,52,64,.015) 0 2px, transparent 2px 4px),
+    #f5efe0;
+  color: #2c3440; overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,.35);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+a.hg-card:hover {
+  transform: translateY(-5px);
+  border-color: #b03a2e; color: #2c3440;
+  box-shadow: 0 14px 34px rgba(0,0,0,.5), 0 0 0 1px #b03a2e;
+}
+
+.hg-seal {
+  position: absolute; top: 14px; right: 14px; z-index: 2;
+  writing-mode: vertical-rl;
+  padding: 8px 5px; font-size: 13px; letter-spacing: 5px;
+  color: #fff; background: #b03a2e; border-radius: 3px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.4);
+}
+.hg-seal-jade { background: #4a7c59; }
+
+.hg-cover { position: relative; aspect-ratio: 16/9; overflow: hidden; border-bottom: 1px solid #e9e0c8; }
+.hg-cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s ease; }
+a.hg-card:hover .hg-cover img { transform: scale(1.05); }
+
+.hg-body { padding: 18px 20px 20px; }
+.hg-body h3 { font-size: 21px; letter-spacing: 3px; margin: 0 0 10px; color: #2c3440; }
+.hg-body h3::after {
+  content: ""; display: block; width: 34px; height: 2px; margin-top: 8px;
+  background: #b03a2e; opacity: .75;
+}
+.hg-body p { font-size: 14px; line-height: 1.9; letter-spacing: 1px; color: #6a7180; margin: 0 0 14px; }
+.hg-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.hg-tags span {
+  font-size: 12px; letter-spacing: 2px; padding: 3px 12px; color: #4a7c59;
+  border: 1px solid rgba(74,124,89,.55); border-radius: 3px; background: rgba(74,124,89,.07);
+}
+
+/* 待建占位卡 */
+.hg-card-pending { opacity: .72; border-style: dashed; }
+.hg-card-pending:hover { transform: none; border-color: #e9e0c8; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+.hg-card-pending .hg-seal { background: #8a8167; }
+
+/* ── 24 史网格 ───────────────────────────────────────── */
+.hg-entries {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 18px; margin-top: 56px;
+}
+.hg-entries .hg-body { padding: 14px 16px 16px; }
+.hg-entries .hg-body h3 { font-size: 17px; letter-spacing: 2px; margin-bottom: 8px; }
+.hg-entries .hg-body h3::after { width: 26px; margin-top: 6px; }
+.hg-entries .hg-body p { font-size: 12.5px; line-height: 1.75; letter-spacing: .5px; margin-bottom: 10px; }
+.hg-entries .hg-tags span { font-size: 11px; padding: 2px 10px; letter-spacing: 1px; }
+
+.hg-foot-note { text-align: center; color: #a39b83; font-size: 13px; letter-spacing: 1.5px; margin-top: 44px; }
+
+@media (max-width: 1000px) {
+  .hg-cards { grid-template-columns: repeat(2, 1fr); }
+  .hg-entries { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .hg-cards { grid-template-columns: 1fr; }
+  .hg-entries { grid-template-columns: 1fr; }
+  .hg-moon { width: 80px; height: 80px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hg-stars-far, .hg-stars-mid, .hg-stars-near { animation: none; }
+}

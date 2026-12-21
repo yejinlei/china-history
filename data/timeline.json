@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "asOf": "2026-12-19",
+    "span": "上古 — 民国（约前 2900 — 公元 1948）",
+    "note": "疆域快照覆盖前 403 — 1948 共 17 期；此前五个上古分期无疆域快照，仅以分期与聚落呈现。",
+    "totalEras": 22,
+    "snapshotEras": 17,
+    "source": "江山时序 Jiangshan Atlas（GPL-3.0）"
+  },
+  "eras": [
+    { "key": "wudi", "title": "五帝", "from": -2900, "to": -2071, "dynasty": null, "snapshot": false, "blurb": "传说时代，见于《史记·五帝本纪》；本阶段尚无疆域快照。" },
+    { "key": "xia", "title": "夏", "from": -2070, "to": -1601, "dynasty": null, "snapshot": false, "blurb": "夏后氏立国，都邑屡迁；本阶段尚无疆域快照。" },
+    { "key": "shang", "title": "商", "from": -1600, "to": -1047, "dynasty": null, "snapshot": false, "blurb": "殷商卜辞可征，王畿与方国并存；本阶段尚无疆域快照。" },
+    { "key": "xizhou", "title": "西周", "from": -1046, "to": -772, "dynasty": null, "snapshot": false, "blurb": "封建宗法，营洛邑、封诸侯；本阶段尚无疆域快照。" },
+    { "key": "chunqiu", "title": "春秋", "from": -771, "to": -404, "dynasty": null, "snapshot": false, "blurb": "王室衰微，五霸迭兴；本阶段尚无疆域快照。" },
+    { "key": "zhanguo", "title": "战国", "from": -403, "to": -222, "dynasty": "zhanguo", "snapshot": true, "blurb": "三家分晋至七雄并立，郡制随置郡年份渐次浮现。" },
+    { "key": "qin", "title": "秦", "from": -221, "to": -203, "dynasty": "qin", "snapshot": true, "blurb": "并天下为三十六郡，北逐匈奴、南略岭南，盛期四十余郡。" },
+    { "key": "xihan", "title": "西汉", "from": -202, "to": 24, "dynasty": "xihan", "snapshot": true, "blurb": "郡国并行，武帝拓边置河西四郡、通西域。" },
+    { "key": "donghan", "title": "东汉", "from": 25, "to": 219, "dynasty": "donghan", "snapshot": true, "blurb": "都洛阳，十三州部；末季州牧割据、版图裂变。" },
+    { "key": "sanguo", "title": "三国", "from": 220, "to": 279, "dynasty": "sanguo", "snapshot": true, "blurb": "魏蜀吴鼎立，各据州郡、疆界屡有推移。" },
+    { "key": "xijin", "title": "西晋", "from": 280, "to": 316, "dynasty": "xijin", "snapshot": true, "blurb": "灭吴统一，十九州；八王之乱后迅速崩解。" },
+    { "key": "dongjin", "title": "东晋十六国", "from": 317, "to": 419, "dynasty": "dongjin", "snapshot": true, "blurb": "衣冠南渡，江左偏安；北方诸国林立，更迭频繁。" },
+    { "key": "nanbei", "title": "南北朝", "from": 420, "to": 580, "dynasty": "nanbei", "snapshot": true, "blurb": "南朝宋齐梁陈相禅，北朝魏齐周递嬗，对峙百六十年。" },
+    { "key": "sui", "title": "隋", "from": 581, "to": 617, "dynasty": "sui", "snapshot": true, "blurb": "统一南北，复置郡县、开运河，疆域东西万里。" },
+    { "key": "tang", "title": "唐", "from": 618, "to": 906, "dynasty": "tang", "snapshot": true, "blurb": "十道至十五道，都护府羁縻四夷；安史乱后藩镇割据。" },
+    { "key": "wudai", "title": "五代十国", "from": 907, "to": 959, "dynasty": "wudai", "snapshot": true, "blurb": "中原五朝更替，十国分据南北；疆界变动极速。" },
+    { "key": "beisong", "title": "北宋", "from": 960, "to": 1126, "dynasty": "beisong", "snapshot": true, "blurb": "路府州县四级，与辽、西夏、吐蕃并峙。" },
+    { "key": "nansong", "title": "南宋", "from": 1127, "to": 1278, "dynasty": "nansong", "snapshot": true, "blurb": "偏安江左，与金、西夏、蒙古对峙；疆界屡有进退。" },
+    { "key": "yuan", "title": "元", "from": 1279, "to": 1367, "dynasty": "yuan", "snapshot": true, "blurb": "行省制行全国，疆域为历代最广。" },
+    { "key": "ming", "title": "明", "from": 1368, "to": 1643, "dynasty": "ming", "snapshot": true, "blurb": "两京十三布政使司，北筑长城、南置卫所。" },
+    { "key": "qing", "title": "清", "from": 1644, "to": 1911, "dynasty": "qing", "snapshot": true, "blurb": "内地十八省，藩部与将军辖区并存，奠定今疆雏形。" },
+    { "key": "roc", "title": "中华民国", "from": 1912, "to": 1948, "dynasty": "roc", "snapshot": true, "blurb": "废府存县，省道县三级；疆域快照止于 1948 年。" }
+  ]
+}

@@ -1,0 +1,10097 @@
+{
+ "editions": [],
+ "bodies": [
+  {
+   "id": "juan",
+   "label": "卷",
+   "count": 99,
+   "volumeRange": "共 99",
+   "desc": "按卷编次（含本纪、列传等）。"
+  },
+  {
+   "id": "zh_extra",
+   "label": "白话附编",
+   "count": 493,
+   "volumeRange": "共 493",
+   "desc": ""
+  }
+ ],
+ "chapters": [
+  {
+   "id": "bs494",
+   "seq": 1,
+   "title": "魏本纪第一",
+   "volume": 1,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "魏本纪第一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs495",
+   "seq": 2,
+   "title": "魏本纪第二",
+   "volume": 2,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "魏本纪第二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs496",
+   "seq": 3,
+   "title": "魏本纪第三",
+   "volume": 3,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "魏本纪第三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs497",
+   "seq": 4,
+   "title": "魏本纪第四",
+   "volume": 4,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "魏本纪第四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs498",
+   "seq": 5,
+   "title": "魏本纪第五",
+   "volume": 5,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "魏本纪第五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs092",
+   "seq": 6,
+   "title": "齐本纪上第六",
+   "volume": 6,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "齐本纪上第六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs093",
+   "seq": 7,
+   "title": "齐本纪中第七",
+   "volume": 7,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "齐本纪中第七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs094",
+   "seq": 8,
+   "title": "齐本纪下第八",
+   "volume": 8,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "齐本纪下第八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs095",
+   "seq": 9,
+   "title": "周本纪上第九",
+   "volume": 9,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "周本纪上第九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs096",
+   "seq": 10,
+   "title": "周本纪下第十",
+   "volume": 10,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "周本纪下第十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs097",
+   "seq": 11,
+   "title": "隋本纪上第十一",
+   "volume": 11,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "隋本纪上第十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs098",
+   "seq": 12,
+   "title": "隋本纪下第十二",
+   "volume": 12,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "隋本纪下第十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs499",
+   "seq": 13,
+   "title": "列传第一 后妃上",
+   "volume": 13,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "列传第一 后妃上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs500",
+   "seq": 14,
+   "title": "列传第二 后妃下",
+   "volume": 14,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "列传第二 后妃下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs501",
+   "seq": 15,
+   "title": "列传第三 魏诸宗室",
+   "volume": 15,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "列传第三 魏诸宗室"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs502",
+   "seq": 16,
+   "title": "列传第四 道武七王  明元六王  太武五王",
+   "volume": 16,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "列传第四 道武七王  明元六王  太武五王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs503",
+   "seq": 17,
+   "title": "列传第五 景穆十二王上",
+   "volume": 17,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "列传第五 景穆十二王上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs504",
+   "seq": 18,
+   "title": "列传第六 景穆十二王下",
+   "volume": 18,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "列传第六 景穆十二王下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs505",
+   "seq": 19,
+   "title": "列传第七 文成五王  献文六王  孝文六王",
+   "volume": 19,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "列传第七 文成五王  献文六王  孝文六王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs506",
+   "seq": 20,
+   "title": "列传第八",
+   "volume": 20,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs507",
+   "seq": 21,
+   "title": "列传第九",
+   "volume": 21,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs508",
+   "seq": 22,
+   "title": "列传第十",
+   "volume": 22,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs509",
+   "seq": 23,
+   "title": "列传第十一",
+   "volume": 23,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs510",
+   "seq": 24,
+   "title": "列传第十二",
+   "volume": 24,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs511",
+   "seq": 25,
+   "title": "列传第十三",
+   "volume": 25,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs512",
+   "seq": 26,
+   "title": "列传第十四",
+   "volume": 26,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs513",
+   "seq": 27,
+   "title": "列传第十五",
+   "volume": 27,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs514",
+   "seq": 28,
+   "title": "列传第十六",
+   "volume": 28,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs515",
+   "seq": 29,
+   "title": "列传第十七",
+   "volume": 29,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs516",
+   "seq": 30,
+   "title": "列传第十八",
+   "volume": 30,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs517",
+   "seq": 31,
+   "title": "列传第十九",
+   "volume": 31,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第十九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs518",
+   "seq": 32,
+   "title": "列传第二十",
+   "volume": 32,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs519",
+   "seq": 33,
+   "title": "列传第二十一",
+   "volume": 33,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs520",
+   "seq": 34,
+   "title": "列传第二十二",
+   "volume": 34,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs521",
+   "seq": 35,
+   "title": "列传第二十三",
+   "volume": 35,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs522",
+   "seq": 36,
+   "title": "列传第二十四",
+   "volume": 36,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs523",
+   "seq": 37,
+   "title": "列传第二十五",
+   "volume": 37,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs524",
+   "seq": 38,
+   "title": "列传第二十六",
+   "volume": 38,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs525",
+   "seq": 39,
+   "title": "列传第二十七",
+   "volume": 39,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs526",
+   "seq": 40,
+   "title": "列传第二十八",
+   "volume": 40,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs527",
+   "seq": 41,
+   "title": "列传第二十九",
+   "volume": 41,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第二十九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs528",
+   "seq": 42,
+   "title": "列传第三十",
+   "volume": 42,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs099",
+   "seq": 43,
+   "title": "列传三十一",
+   "volume": 43,
+   "body": "juan",
+   "scope": "北朝",
+   "brief": "",
+   "figures": [
+    "列传三十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs529",
+   "seq": 44,
+   "title": "列传第三十二",
+   "volume": 44,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs530",
+   "seq": 45,
+   "title": "列传第三十三",
+   "volume": 45,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs531",
+   "seq": 46,
+   "title": "列传第三十四",
+   "volume": 46,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs532",
+   "seq": 47,
+   "title": "列传第三十五",
+   "volume": 47,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs533",
+   "seq": 48,
+   "title": "列传第三十六",
+   "volume": 48,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs534",
+   "seq": 49,
+   "title": "列传第三十七",
+   "volume": 49,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs535",
+   "seq": 50,
+   "title": "列传第三十八",
+   "volume": 50,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs536",
+   "seq": 51,
+   "title": "列传第三十九 齐宗室诸王上",
+   "volume": 51,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第三十九 齐宗室诸王上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs537",
+   "seq": 52,
+   "title": "列传第四十 齐宗室诸王下",
+   "volume": 52,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十 齐宗室诸王下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs538",
+   "seq": 53,
+   "title": "列传第四十一",
+   "volume": 53,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs539",
+   "seq": 54,
+   "title": "列传第四十二",
+   "volume": 54,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs540",
+   "seq": 55,
+   "title": "列传第四十三",
+   "volume": 55,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs541",
+   "seq": 56,
+   "title": "列传第四十四",
+   "volume": 56,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs542",
+   "seq": 57,
+   "title": "列传第四十五 周宗室",
+   "volume": 57,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十五 周宗室"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs543",
+   "seq": 58,
+   "title": "列传第四十六 周室诸王",
+   "volume": 58,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十六 周室诸王"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs544",
+   "seq": 59,
+   "title": "列传第四十七",
+   "volume": 59,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs545",
+   "seq": 60,
+   "title": "列传第四十八",
+   "volume": 60,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs546",
+   "seq": 61,
+   "title": "列传第四十九",
+   "volume": 61,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第四十九"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs547",
+   "seq": 62,
+   "title": "列传第五十",
+   "volume": 62,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs548",
+   "seq": 63,
+   "title": "列传第五十一",
+   "volume": 63,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs549",
+   "seq": 64,
+   "title": "列传第五十二",
+   "volume": 64,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs550",
+   "seq": 65,
+   "title": "列传第五十三",
+   "volume": 65,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs551",
+   "seq": 66,
+   "title": "列传第五十四",
+   "volume": 66,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs552",
+   "seq": 67,
+   "title": "列传第五十五",
+   "volume": 67,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs553",
+   "seq": 68,
+   "title": "列传第五十六",
+   "volume": 68,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs554",
+   "seq": 69,
+   "title": "列传第五十七",
+   "volume": 69,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs555",
+   "seq": 70,
+   "title": "列传第五十八",
+   "volume": 70,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第五十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs556",
+   "seq": 71,
+   "title": "列传第六十",
+   "volume": 71,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs557",
+   "seq": 72,
+   "title": "列传第六十一",
+   "volume": 72,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十一"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs558",
+   "seq": 73,
+   "title": "列传第六十二",
+   "volume": 73,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs559",
+   "seq": 74,
+   "title": "列传第六十三",
+   "volume": 74,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs560",
+   "seq": 75,
+   "title": "列传第六十四",
+   "volume": 75,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs561",
+   "seq": 76,
+   "title": "列传第六十五",
+   "volume": 76,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十五"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs562",
+   "seq": 77,
+   "title": "列传第六十六",
+   "volume": 77,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十六"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs563",
+   "seq": 78,
+   "title": "列传第六十七",
+   "volume": 78,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十七"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs564",
+   "seq": 79,
+   "title": "列传第六十八 外戚",
+   "volume": 79,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十八 外戚"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs565",
+   "seq": 80,
+   "title": "列传第六十九 儒林上",
+   "volume": 80,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第六十九 儒林上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs566",
+   "seq": 81,
+   "title": "列传第七十 儒林下",
+   "volume": 81,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十 儒林下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs567",
+   "seq": 82,
+   "title": "列传第七十一 文苑",
+   "volume": 82,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十一 文苑"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs568",
+   "seq": 83,
+   "title": "列传第七十二 孝行",
+   "volume": 83,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十二 孝行"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs569",
+   "seq": 84,
+   "title": "列传第七十三 节义",
+   "volume": 84,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十三 节义"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs570",
+   "seq": 85,
+   "title": "列传第七十四 循吏",
+   "volume": 85,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十四 循吏"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs571",
+   "seq": 86,
+   "title": "列传第七十五 酷吏",
+   "volume": 86,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十五 酷吏"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs572",
+   "seq": 87,
+   "title": "列传第七十六 隐逸",
+   "volume": 87,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十六 隐逸"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs573",
+   "seq": 88,
+   "title": "列传第七十七 艺术上",
+   "volume": 88,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十七 艺术上"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs574",
+   "seq": 89,
+   "title": "列传第七十八 艺术下",
+   "volume": 89,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十八 艺术下"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs575",
+   "seq": 90,
+   "title": "列传第七十九 列女",
+   "volume": 90,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第七十九 列女"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs576",
+   "seq": 91,
+   "title": "列传第八十 恩幸",
+   "volume": 91,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十 恩幸"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs577",
+   "seq": 92,
+   "title": "列传第八十一 僭伪附庸",
+   "volume": 92,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十一 僭伪附庸"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs578",
+   "seq": 93,
+   "title": "列传第八十二",
+   "volume": 93,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十二"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs579",
+   "seq": 94,
+   "title": "列传第八十三",
+   "volume": 94,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十三"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs580",
+   "seq": 95,
+   "title": "列传第八十四",
+   "volume": 95,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十四"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs581",
+   "seq": 96,
+   "title": "列传第八十五 西域",
+   "volume": 96,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十五 西域"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs582",
+   "seq": 97,
+   "title": "列传第八十六 蠕蠕  匈奴宇文莫槐  徒何段就六眷  高车",
+   "volume": 97,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十六 蠕蠕  匈奴宇文莫槐  徒何段就六眷  高车"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs583",
+   "seq": 98,
+   "title": "列传第八十七 突厥  铁勒",
+   "volume": 98,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "列传第八十七 突厥  铁勒"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs584",
+   "seq": 99,
+   "title": "序传第八十八",
+   "volume": 99,
+   "body": "juan",
+   "scope": "",
+   "brief": "",
+   "figures": [
+    "序传第八十八"
+   ],
+   "avail": {
+    "fan": true,
+    "cn": true,
+    "zh": false
+   }
+  },
+  {
+   "id": "bs001",
+   "seq": 92,
+   "volume": null,
+   "title": "《北史》简介",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "《北史》简介"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs002",
+   "seq": 93,
+   "volume": null,
+   "title": "上党王元天穆传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "上党王元天穆传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs003",
+   "seq": 94,
+   "volume": null,
+   "title": "上党王高涣传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "上党王高涣传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs004",
+   "seq": 95,
+   "volume": null,
+   "title": "世宗文襄帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "世宗文襄帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs005",
+   "seq": 96,
+   "volume": null,
+   "title": "世祖太武帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "世祖太武帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs006",
+   "seq": 97,
+   "volume": null,
+   "title": "东平公宇文神举传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "东平公宇文神举传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs007",
+   "seq": 98,
+   "volume": null,
+   "title": "东平王元匡传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "东平王元匡传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs008",
+   "seq": 99,
+   "volume": null,
+   "title": "东平王元略传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "东平王元略传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs009",
+   "seq": 100,
+   "volume": null,
+   "title": "东阳王元丕传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "东阳王元丕传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs010",
+   "seq": 101,
+   "volume": null,
+   "title": "东魏孝静帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "东魏孝静帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs011",
+   "seq": 102,
+   "volume": null,
+   "title": "中山王元英传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "中山王元英传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs012",
+   "seq": 103,
+   "volume": null,
+   "title": "义宁公元晖传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "义宁公元晖传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs013",
+   "seq": 104,
+   "volume": null,
+   "title": "乐平王拓跋丕传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "乐平王拓跋丕传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs014",
+   "seq": 105,
+   "volume": null,
+   "title": "乐陵王高百年传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "乐陵王高百年传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs015",
+   "seq": 106,
+   "volume": null,
+   "title": "于忠传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "于忠传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs016",
+   "seq": 107,
+   "volume": null,
+   "title": "于栗瞡传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "于栗瞡传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs017",
+   "seq": 108,
+   "volume": null,
+   "title": "于洛侯传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "于洛侯传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs018",
+   "seq": 109,
+   "volume": null,
+   "title": "于烈传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "于烈传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs019",
+   "seq": 110,
+   "volume": null,
+   "title": "于谨传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "于谨传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs020",
+   "seq": 111,
+   "volume": null,
+   "title": "京兆王元愉传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "京兆王元愉传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs021",
+   "seq": 112,
+   "volume": null,
+   "title": "仇洛齐传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "仇洛齐传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs022",
+   "seq": 113,
+   "volume": null,
+   "title": "任城王拓跋云传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "任城王拓跋云传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs023",
+   "seq": 114,
+   "volume": null,
+   "title": "任城王高蔆传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "任城王高蔆传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs024",
+   "seq": 115,
+   "volume": null,
+   "title": "何妥传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "何妥传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs025",
+   "seq": 116,
+   "volume": null,
+   "title": "何稠传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "何稠传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs026",
+   "seq": 117,
+   "volume": null,
+   "title": "侯深传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "侯深传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs027",
+   "seq": 118,
+   "volume": null,
+   "title": "侯莫陈崇传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "侯莫陈崇传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs028",
+   "seq": 119,
+   "volume": null,
+   "title": "侯莫陈悦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "侯莫陈悦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs029",
+   "seq": 120,
+   "volume": null,
+   "title": "信都芳传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "信都芳传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs030",
+   "seq": 121,
+   "volume": null,
+   "title": "傅伏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "傅伏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs031",
+   "seq": 122,
+   "volume": null,
+   "title": "傅永传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "傅永传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs032",
+   "seq": 123,
+   "volume": null,
+   "title": "傅竖眼传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "傅竖眼传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs033",
+   "seq": 124,
+   "volume": null,
+   "title": "儒林传序",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "儒林传序"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs034",
+   "seq": 125,
+   "volume": null,
+   "title": "元亨传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元亨传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs035",
+   "seq": 126,
+   "volume": null,
+   "title": "元仲景传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元仲景传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs036",
+   "seq": 127,
+   "volume": null,
+   "title": "元修义传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元修义传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs037",
+   "seq": 128,
+   "volume": null,
+   "title": "元叉传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元叉传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs038",
+   "seq": 129,
+   "volume": null,
+   "title": "元和、元鉴传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元和、元鉴传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs039",
+   "seq": 130,
+   "volume": null,
+   "title": "元善传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元善传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs040",
+   "seq": 131,
+   "volume": null,
+   "title": "元坦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元坦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs041",
+   "seq": 132,
+   "volume": null,
+   "title": "元子华传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元子华传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs042",
+   "seq": 133,
+   "volume": null,
+   "title": "元孚传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元孚传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs043",
+   "seq": 134,
+   "volume": null,
+   "title": "元寿兴传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元寿兴传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs044",
+   "seq": 135,
+   "volume": null,
+   "title": "元岩传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元岩传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs045",
+   "seq": 136,
+   "volume": null,
+   "title": "元嵩传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元嵩传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs046",
+   "seq": 137,
+   "volume": null,
+   "title": "元延明传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元延明传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs047",
+   "seq": 138,
+   "volume": null,
+   "title": "元弼、元晖业传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元弼、元晖业传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs048",
+   "seq": 139,
+   "volume": null,
+   "title": "元徽传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元徽传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs049",
+   "seq": 140,
+   "volume": null,
+   "title": "元志传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元志传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs050",
+   "seq": 141,
+   "volume": null,
+   "title": "元文遥传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元文遥传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs051",
+   "seq": 142,
+   "volume": null,
+   "title": "元文都传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元文都传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs052",
+   "seq": 143,
+   "volume": null,
+   "title": "元晖传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元晖传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs053",
+   "seq": 144,
+   "volume": null,
+   "title": "元景安传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元景安传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs054",
+   "seq": 145,
+   "volume": null,
+   "title": "元景山传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元景山传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs055",
+   "seq": 146,
+   "volume": null,
+   "title": "元暹传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元暹传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs056",
+   "seq": 147,
+   "volume": null,
+   "title": "元法僧传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元法僧传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs057",
+   "seq": 148,
+   "volume": null,
+   "title": "元淑传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元淑传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs058",
+   "seq": 149,
+   "volume": null,
+   "title": "元澄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元澄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs059",
+   "seq": 150,
+   "volume": null,
+   "title": "元熙传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元熙传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs060",
+   "seq": 151,
+   "volume": null,
+   "title": "元琛传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元琛传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs061",
+   "seq": 152,
+   "volume": null,
+   "title": "元祯传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元祯传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs062",
+   "seq": 153,
+   "volume": null,
+   "title": "元胄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元胄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs063",
+   "seq": 154,
+   "volume": null,
+   "title": "元苌传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元苌传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs064",
+   "seq": 155,
+   "volume": null,
+   "title": "元褒传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元褒传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs065",
+   "seq": 156,
+   "volume": null,
+   "title": "元诞传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元诞传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs066",
+   "seq": 157,
+   "volume": null,
+   "title": "元谌传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元谌传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs067",
+   "seq": 158,
+   "volume": null,
+   "title": "元谧传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元谧传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs068",
+   "seq": 159,
+   "volume": null,
+   "title": "元赞传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元赞传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs069",
+   "seq": 160,
+   "volume": null,
+   "title": "元遥传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元遥传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs070",
+   "seq": 161,
+   "volume": null,
+   "title": "元霄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元霄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs071",
+   "seq": 162,
+   "volume": null,
+   "title": "元韶传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元韶传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs072",
+   "seq": 163,
+   "volume": null,
+   "title": "元顺传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元顺传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs073",
+   "seq": 164,
+   "volume": null,
+   "title": "元颢传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "元颢传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs074",
+   "seq": 165,
+   "volume": null,
+   "title": "公孙表传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "公孙表传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs075",
+   "seq": 166,
+   "volume": null,
+   "title": "公孙轨传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "公孙轨传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs076",
+   "seq": 167,
+   "volume": null,
+   "title": "兰陵王高长恭传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "兰陵王高长恭传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs077",
+   "seq": 168,
+   "volume": null,
+   "title": "冯亮传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "冯亮传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs078",
+   "seq": 169,
+   "volume": null,
+   "title": "冯元兴、曹昂传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "冯元兴、曹昂传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs079",
+   "seq": 170,
+   "volume": null,
+   "title": "冯子琮传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "冯子琮传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs080",
+   "seq": 171,
+   "volume": null,
+   "title": "冯慈明传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "冯慈明传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs081",
+   "seq": 172,
+   "volume": null,
+   "title": "冯淑妃传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "冯淑妃传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs082",
+   "seq": 173,
+   "volume": null,
+   "title": "冯熙传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "冯熙传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs083",
+   "seq": 174,
+   "volume": null,
+   "title": "冯翊太妃郑氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "冯翊太妃郑氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs084",
+   "seq": 175,
+   "volume": null,
+   "title": "冯翊王高润传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "冯翊王高润传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs085",
+   "seq": 176,
+   "volume": null,
+   "title": "刘尼传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘尼传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs086",
+   "seq": 177,
+   "volume": null,
+   "title": "刘库仁传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘库仁传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs087",
+   "seq": 178,
+   "volume": null,
+   "title": "刘延明传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘延明传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs088",
+   "seq": 179,
+   "volume": null,
+   "title": "刘方传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘方传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs089",
+   "seq": 180,
+   "volume": null,
+   "title": "刘昶女传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘昶女传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs090",
+   "seq": 181,
+   "volume": null,
+   "title": "刘洁传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘洁传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs091",
+   "seq": 182,
+   "volume": null,
+   "title": "刘炫传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘炫传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs092",
+   "seq": 183,
+   "volume": null,
+   "title": "刘窻传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘窻传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs093",
+   "seq": 184,
+   "volume": null,
+   "title": "刘腾传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘腾传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs094",
+   "seq": 185,
+   "volume": null,
+   "title": "刘芳传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘芳传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs095",
+   "seq": 186,
+   "volume": null,
+   "title": "刘行本传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘行本传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs096",
+   "seq": 187,
+   "volume": null,
+   "title": "刘逖传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "刘逖传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs097",
+   "seq": 188,
+   "volume": null,
+   "title": "北海王元详传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "北海王元详传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs098",
+   "seq": 189,
+   "volume": null,
+   "title": "华山王元鸷传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "华山王元鸷传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs099",
+   "seq": 190,
+   "volume": null,
+   "title": "南安王元桢传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "南安王元桢传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs100",
+   "seq": 191,
+   "volume": null,
+   "title": "南平王元浑传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "南平王元浑传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs101",
+   "seq": 192,
+   "volume": null,
+   "title": "南阳王高绰传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "南阳王高绰传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs102",
+   "seq": 193,
+   "volume": null,
+   "title": "卢伯源传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "卢伯源传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs103",
+   "seq": 194,
+   "volume": null,
+   "title": "卢勇传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "卢勇传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs104",
+   "seq": 195,
+   "volume": null,
+   "title": "卢叔彪传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "卢叔彪传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs105",
+   "seq": 196,
+   "volume": null,
+   "title": "卢同传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "卢同传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs106",
+   "seq": 197,
+   "volume": null,
+   "title": "卢思道传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "卢思道传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs107",
+   "seq": 198,
+   "volume": null,
+   "title": "卫剌王宇文直传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "卫剌王宇文直传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs108",
+   "seq": 199,
+   "volume": null,
+   "title": "卫玄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "卫玄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs109",
+   "seq": 200,
+   "volume": null,
+   "title": "卫王拓跋仪传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "卫王拓跋仪传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs110",
+   "seq": 201,
+   "volume": null,
+   "title": "厍狄伏连传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "厍狄伏连传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs111",
+   "seq": 202,
+   "volume": null,
+   "title": "厍狄士文传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "厍狄士文传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs112",
+   "seq": 203,
+   "volume": null,
+   "title": "厍狄干传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "厍狄干传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs113",
+   "seq": 204,
+   "volume": null,
+   "title": "叔孙俊传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "叔孙俊传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs114",
+   "seq": 205,
+   "volume": null,
+   "title": "叔孙建传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "叔孙建传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs115",
+   "seq": 206,
+   "volume": null,
+   "title": "古弼传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "古弼传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs116",
+   "seq": 207,
+   "volume": null,
+   "title": "史万岁传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "史万岁传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs117",
+   "seq": 208,
+   "volume": null,
+   "title": "司马子如传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "司马子如传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs118",
+   "seq": 209,
+   "volume": null,
+   "title": "司马悦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "司马悦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs119",
+   "seq": 210,
+   "volume": null,
+   "title": "司马楚之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "司马楚之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs120",
+   "seq": 211,
+   "volume": null,
+   "title": "司马消难传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "司马消难传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs121",
+   "seq": 212,
+   "volume": null,
+   "title": "司马膺之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "司马膺之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs122",
+   "seq": 213,
+   "volume": null,
+   "title": "后主皇后穆氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "后主皇后穆氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs123",
+   "seq": 214,
+   "volume": null,
+   "title": "后主纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "后主纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs124",
+   "seq": 215,
+   "volume": null,
+   "title": "后秦姚苌传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "后秦姚苌传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs125",
+   "seq": 216,
+   "volume": null,
+   "title": "吐谷浑传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "吐谷浑传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs126",
+   "seq": 217,
+   "volume": null,
+   "title": "吴遵世传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "吴遵世传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs127",
+   "seq": 218,
+   "volume": null,
+   "title": "周太祖文帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "周太祖文帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs128",
+   "seq": 219,
+   "volume": null,
+   "title": "周宣皇后杨氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "周宣皇后杨氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs129",
+   "seq": 220,
+   "volume": null,
+   "title": "周豳国公宇文广传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "周豳国公宇文广传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs130",
+   "seq": 221,
+   "volume": null,
+   "title": "和跋传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "和跋传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs131",
+   "seq": 222,
+   "volume": null,
+   "title": "咸阳王元禧传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "咸阳王元禧传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs132",
+   "seq": 223,
+   "volume": null,
+   "title": "唐瑾传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "唐瑾传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs133",
+   "seq": 224,
+   "volume": null,
+   "title": "唐邕传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "唐邕传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs134",
+   "seq": 225,
+   "volume": null,
+   "title": "夏侯道迁传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "夏侯道迁传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs135",
+   "seq": 226,
+   "volume": null,
+   "title": "太宗明元帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "太宗明元帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs136",
+   "seq": 227,
+   "volume": null,
+   "title": "太祖道武帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "太祖道武帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs137",
+   "seq": 228,
+   "volume": null,
+   "title": "契丹传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "契丹传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs138",
+   "seq": 229,
+   "volume": null,
+   "title": "奚斤传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "奚斤传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs139",
+   "seq": 230,
+   "volume": null,
+   "title": "姚僧垣传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "姚僧垣传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs140",
+   "seq": 231,
+   "volume": null,
+   "title": "孙惠蔚传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "孙惠蔚传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs141",
+   "seq": 232,
+   "volume": null,
+   "title": "孙搴传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "孙搴传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs142",
+   "seq": 233,
+   "volume": null,
+   "title": "孙腾传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "孙腾传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs143",
+   "seq": 234,
+   "volume": null,
+   "title": "孝文幽皇后冯氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "孝文幽皇后冯氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs144",
+   "seq": 235,
+   "volume": null,
+   "title": "孝昭帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "孝昭帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs145",
+   "seq": 236,
+   "volume": null,
+   "title": "孝武帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "孝武帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs146",
+   "seq": 237,
+   "volume": null,
+   "title": "孝行传序",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "孝行传序"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs147",
+   "seq": 238,
+   "volume": null,
+   "title": "孟业传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "孟业传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs148",
+   "seq": 239,
+   "volume": null,
+   "title": "宇文化及传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文化及传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs149",
+   "seq": 240,
+   "volume": null,
+   "title": "宇文孝伯传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文孝伯传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs150",
+   "seq": 241,
+   "volume": null,
+   "title": "宇文庆传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文庆传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs151",
+   "seq": 242,
+   "volume": null,
+   "title": "宇文忠之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文忠之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs152",
+   "seq": 243,
+   "volume": null,
+   "title": "宇文忻传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文忻传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs153",
+   "seq": 244,
+   "volume": null,
+   "title": "宇文护传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文护传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs154",
+   "seq": 245,
+   "volume": null,
+   "title": "宇文深传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文深传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs155",
+   "seq": 246,
+   "volume": null,
+   "title": "宇文瞖传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文瞖传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs156",
+   "seq": 247,
+   "volume": null,
+   "title": "宇文贵传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文贵传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs157",
+   "seq": 248,
+   "volume": null,
+   "title": "宇文述传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宇文述传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs158",
+   "seq": 249,
+   "volume": null,
+   "title": "安同传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "安同传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs159",
+   "seq": 250,
+   "volume": null,
+   "title": "安定王拓跋休传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "安定王拓跋休传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs160",
+   "seq": 251,
+   "volume": null,
+   "title": "安德王高延宗传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "安德王高延宗传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs161",
+   "seq": 252,
+   "volume": null,
+   "title": "安颉传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "安颉传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs162",
+   "seq": 253,
+   "volume": null,
+   "title": "宗懔传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宗懔传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs163",
+   "seq": 254,
+   "volume": null,
+   "title": "宣华夫人陈氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宣华夫人陈氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs164",
+   "seq": 255,
+   "volume": null,
+   "title": "宣帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宣帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs165",
+   "seq": 256,
+   "volume": null,
+   "title": "宣武灵皇后胡氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "宣武灵皇后胡氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs166",
+   "seq": 257,
+   "volume": null,
+   "title": "寇俊传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "寇俊传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs167",
+   "seq": 258,
+   "volume": null,
+   "title": "寇瞦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "寇瞦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs168",
+   "seq": 259,
+   "volume": null,
+   "title": "尉景传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "尉景传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs169",
+   "seq": 260,
+   "volume": null,
+   "title": "尉迟迥传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "尉迟迥传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs170",
+   "seq": 261,
+   "volume": null,
+   "title": "尧君素传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "尧君素传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs171",
+   "seq": 262,
+   "volume": null,
+   "title": "尧暄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "尧暄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs172",
+   "seq": 263,
+   "volume": null,
+   "title": "尧雄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "尧雄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs173",
+   "seq": 264,
+   "volume": null,
+   "title": "山伟传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "山伟传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs174",
+   "seq": 265,
+   "volume": null,
+   "title": "崔亮传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "崔亮传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs175",
+   "seq": 266,
+   "volume": null,
+   "title": "崔仲方传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "崔仲方传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs176",
+   "seq": 267,
+   "volume": null,
+   "title": "崔伯谦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "崔伯谦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs177",
+   "seq": 268,
+   "volume": null,
+   "title": "崔光传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "崔光传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs178",
+   "seq": 269,
+   "volume": null,
+   "title": "崔光韶传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "崔光韶传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs179",
+   "seq": 270,
+   "volume": null,
+   "title": "崔宏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "崔宏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs180",
+   "seq": 271,
+   "volume": null,
+   "title": "崔廓传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "崔廓传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs181",
+   "seq": 272,
+   "volume": null,
+   "title": "崔鉴传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "崔鉴传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs182",
+   "seq": 273,
+   "volume": null,
+   "title": "常景传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "常景传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs183",
+   "seq": 274,
+   "volume": null,
+   "title": "平秦王高归彦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "平秦王高归彦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs184",
+   "seq": 275,
+   "volume": null,
+   "title": "幼主纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "幼主纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs185",
+   "seq": 276,
+   "volume": null,
+   "title": "广宁王高孝珩传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "广宁王高孝珩传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs186",
+   "seq": 277,
+   "volume": null,
+   "title": "广川公宇文测传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "广川公宇文测传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs187",
+   "seq": 278,
+   "volume": null,
+   "title": "广陵王元羽传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "广陵王元羽传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs188",
+   "seq": 279,
+   "volume": null,
+   "title": "废太子元恂传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "废太子元恂传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs189",
+   "seq": 280,
+   "volume": null,
+   "title": "废帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "废帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs190",
+   "seq": 281,
+   "volume": null,
+   "title": "庾业延传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "庾业延传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs191",
+   "seq": 282,
+   "volume": null,
+   "title": "庾信传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "庾信传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs192",
+   "seq": 283,
+   "volume": null,
+   "title": "庾季才传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "庾季才传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs193",
+   "seq": 284,
+   "volume": null,
+   "title": "张元传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张元传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs194",
+   "seq": 285,
+   "volume": null,
+   "title": "张彝传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张彝传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs195",
+   "seq": 286,
+   "volume": null,
+   "title": "张普惠传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张普惠传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs196",
+   "seq": 287,
+   "volume": null,
+   "title": "张曜传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张曜传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs197",
+   "seq": 288,
+   "volume": null,
+   "title": "张深传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张深传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs198",
+   "seq": 289,
+   "volume": null,
+   "title": "张烈传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张烈传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs199",
+   "seq": 290,
+   "volume": null,
+   "title": "张胄玄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张胄玄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs200",
+   "seq": 291,
+   "volume": null,
+   "title": "张衡传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张衡传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs201",
+   "seq": 292,
+   "volume": null,
+   "title": "张谠传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张谠传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs202",
+   "seq": 293,
+   "volume": null,
+   "title": "张轨传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张轨传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs203",
+   "seq": 294,
+   "volume": null,
+   "title": "张须瞓传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "张须瞓传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs204",
+   "seq": 295,
+   "volume": null,
+   "title": "彭乐传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "彭乐传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs205",
+   "seq": 296,
+   "volume": null,
+   "title": "彭城太妃尔朱氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "彭城太妃尔朱氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs206",
+   "seq": 297,
+   "volume": null,
+   "title": "彭城王元勰传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "彭城王元勰传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs207",
+   "seq": 298,
+   "volume": null,
+   "title": "彭城王高氵攸传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "彭城王高氵攸传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs208",
+   "seq": 299,
+   "volume": null,
+   "title": "徐则传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "徐则传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs209",
+   "seq": 300,
+   "volume": null,
+   "title": "徐謇传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "徐謇传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs210",
+   "seq": 301,
+   "volume": null,
+   "title": "徐遵明传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "徐遵明传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs211",
+   "seq": 302,
+   "volume": null,
+   "title": "慕容俨传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "慕容俨传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs212",
+   "seq": 303,
+   "volume": null,
+   "title": "慕容白曜传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "慕容白曜传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs213",
+   "seq": 304,
+   "volume": null,
+   "title": "慕容绍宗传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "慕容绍宗传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs214",
+   "seq": 305,
+   "volume": null,
+   "title": "成淹传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "成淹传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs215",
+   "seq": 306,
+   "volume": null,
+   "title": "房彦谦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "房彦谦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs216",
+   "seq": 307,
+   "volume": null,
+   "title": "房谟传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "房谟传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs217",
+   "seq": 308,
+   "volume": null,
+   "title": "房豹传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "房豹传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs218",
+   "seq": 309,
+   "volume": null,
+   "title": "房陵王杨勇传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "房陵王杨勇传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs219",
+   "seq": 310,
+   "volume": null,
+   "title": "抱嶷传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "抱嶷传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs220",
+   "seq": 311,
+   "volume": null,
+   "title": "拓跋屈传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "拓跋屈传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs221",
+   "seq": 312,
+   "volume": null,
+   "title": "拓跋崇传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "拓跋崇传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs222",
+   "seq": 313,
+   "volume": null,
+   "title": "拓跋瞜君传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "拓跋瞜君传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs223",
+   "seq": 314,
+   "volume": null,
+   "title": "拓跋瞝传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "拓跋瞝传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs224",
+   "seq": 315,
+   "volume": null,
+   "title": "拓跋窟咄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "拓跋窟咄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs225",
+   "seq": 316,
+   "volume": null,
+   "title": "文宣皇后李氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "文宣皇后李氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs226",
+   "seq": 317,
+   "volume": null,
+   "title": "文成文明皇后冯氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "文成文明皇后冯氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs227",
+   "seq": 318,
+   "volume": null,
+   "title": "文苑传序",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "文苑传序"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs228",
+   "seq": 319,
+   "volume": null,
+   "title": "斛律光传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "斛律光传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs229",
+   "seq": 320,
+   "volume": null,
+   "title": "斛律羡传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "斛律羡传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs230",
+   "seq": 321,
+   "volume": null,
+   "title": "斛律金传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "斛律金传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs231",
+   "seq": 322,
+   "volume": null,
+   "title": "斛斯征传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "斛斯征传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs232",
+   "seq": 323,
+   "volume": null,
+   "title": "斛斯椿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "斛斯椿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs233",
+   "seq": 324,
+   "volume": null,
+   "title": "显祖文宣帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "显祖文宣帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs234",
+   "seq": 325,
+   "volume": null,
+   "title": "朱世隆传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "朱世隆传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs235",
+   "seq": 326,
+   "volume": null,
+   "title": "朱仲远传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "朱仲远传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs236",
+   "seq": 327,
+   "volume": null,
+   "title": "朱兆传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "朱兆传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs237",
+   "seq": 328,
+   "volume": null,
+   "title": "朱天光传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "朱天光传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs238",
+   "seq": 329,
+   "volume": null,
+   "title": "朱彦伯传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "朱彦伯传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs239",
+   "seq": 330,
+   "volume": null,
+   "title": "朱提王拓跋悦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "朱提王拓跋悦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs240",
+   "seq": 331,
+   "volume": null,
+   "title": "朱文略传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "朱文略传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs241",
+   "seq": 332,
+   "volume": null,
+   "title": "朱荣传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "朱荣传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs242",
+   "seq": 333,
+   "volume": null,
+   "title": "权会传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "权会传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs243",
+   "seq": 334,
+   "volume": null,
+   "title": "权景宣传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "权景宣传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs244",
+   "seq": 335,
+   "volume": null,
+   "title": "李业兴传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李业兴传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs245",
+   "seq": 336,
+   "volume": null,
+   "title": "李元护传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李元护传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs246",
+   "seq": 337,
+   "volume": null,
+   "title": "李先传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李先传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs247",
+   "seq": 338,
+   "volume": null,
+   "title": "李圆通传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李圆通传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs248",
+   "seq": 339,
+   "volume": null,
+   "title": "李子雄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李子雄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs249",
+   "seq": 340,
+   "volume": null,
+   "title": "李安传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李安传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs250",
+   "seq": 341,
+   "volume": null,
+   "title": "李密传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李密传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs251",
+   "seq": 342,
+   "volume": null,
+   "title": "李崇传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李崇传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs252",
+   "seq": 343,
+   "volume": null,
+   "title": "李平传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李平传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs253",
+   "seq": 344,
+   "volume": null,
+   "title": "李庶传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李庶传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs254",
+   "seq": 345,
+   "volume": null,
+   "title": "李弼传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李弼传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs255",
+   "seq": 346,
+   "volume": null,
+   "title": "李彦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李彦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs256",
+   "seq": 347,
+   "volume": null,
+   "title": "李彪传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李彪传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs257",
+   "seq": 348,
+   "volume": null,
+   "title": "李德林传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李德林传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs258",
+   "seq": 349,
+   "volume": null,
+   "title": "李敏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李敏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs259",
+   "seq": 350,
+   "volume": null,
+   "title": "李洪之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李洪之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs260",
+   "seq": 351,
+   "volume": null,
+   "title": "李瞣传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李瞣传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs261",
+   "seq": 352,
+   "volume": null,
+   "title": "李穆传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李穆传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs262",
+   "seq": 353,
+   "volume": null,
+   "title": "李绘传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李绘传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs263",
+   "seq": 354,
+   "volume": null,
+   "title": "李谐传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李谐传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs264",
+   "seq": 355,
+   "volume": null,
+   "title": "李谔传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李谔传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs265",
+   "seq": 356,
+   "volume": null,
+   "title": "李贤传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李贤传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs266",
+   "seq": 357,
+   "volume": null,
+   "title": "李远传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李远传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs267",
+   "seq": 358,
+   "volume": null,
+   "title": "李顺兴传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "李顺兴传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs268",
+   "seq": 359,
+   "volume": null,
+   "title": "杜弼传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杜弼传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs269",
+   "seq": 360,
+   "volume": null,
+   "title": "杜杲传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杜杲传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs270",
+   "seq": 361,
+   "volume": null,
+   "title": "来大干传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "来大干传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs271",
+   "seq": 362,
+   "volume": null,
+   "title": "来护儿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "来护儿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs272",
+   "seq": 363,
+   "volume": null,
+   "title": "杨义臣传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨义臣传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs273",
+   "seq": 364,
+   "volume": null,
+   "title": "杨伯丑传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨伯丑传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs274",
+   "seq": 365,
+   "volume": null,
+   "title": "杨侃传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨侃传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs275",
+   "seq": 366,
+   "volume": null,
+   "title": "杨大眼传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨大眼传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs276",
+   "seq": 367,
+   "volume": null,
+   "title": "杨宽传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨宽传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs277",
+   "seq": 368,
+   "volume": null,
+   "title": "杨机传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨机传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs278",
+   "seq": 369,
+   "volume": null,
+   "title": "杨椿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨椿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs279",
+   "seq": 370,
+   "volume": null,
+   "title": "杨津传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨津传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs280",
+   "seq": 371,
+   "volume": null,
+   "title": "杨玄感传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨玄感传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs281",
+   "seq": 372,
+   "volume": null,
+   "title": "杨素传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨素传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs282",
+   "seq": 373,
+   "volume": null,
+   "title": "杨约传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨约传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs283",
+   "seq": 374,
+   "volume": null,
+   "title": "杨逸传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "杨逸传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs284",
+   "seq": 375,
+   "volume": null,
+   "title": "柳崇传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "柳崇传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs285",
+   "seq": 376,
+   "volume": null,
+   "title": "柳遐传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "柳遐传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs286",
+   "seq": 377,
+   "volume": null,
+   "title": "梁睿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "梁睿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs287",
+   "seq": 378,
+   "volume": null,
+   "title": "楼宝传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "楼宝传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs288",
+   "seq": 379,
+   "volume": null,
+   "title": "樊叔略传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "樊叔略传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs289",
+   "seq": 380,
+   "volume": null,
+   "title": "樊子盖传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "樊子盖传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs290",
+   "seq": 381,
+   "volume": null,
+   "title": "樊子鹄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "樊子鹄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs291",
+   "seq": 382,
+   "volume": null,
+   "title": "武成皇后胡氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "武成皇后胡氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs292",
+   "seq": 383,
+   "volume": null,
+   "title": "段孝言传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "段孝言传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs293",
+   "seq": 384,
+   "volume": null,
+   "title": "段韶传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "段韶传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs294",
+   "seq": 385,
+   "volume": null,
+   "title": "毕义云传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "毕义云传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs295",
+   "seq": 386,
+   "volume": null,
+   "title": "毗陵王拓跋顺传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "毗陵王拓跋顺传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs296",
+   "seq": 387,
+   "volume": null,
+   "title": "毛修之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "毛修之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs297",
+   "seq": 388,
+   "volume": null,
+   "title": "毛鸿宾传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "毛鸿宾传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs298",
+   "seq": 389,
+   "volume": null,
+   "title": "氐传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "氐传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs299",
+   "seq": 390,
+   "volume": null,
+   "title": "永安王高浚传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "永安王高浚传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs300",
+   "seq": 391,
+   "volume": null,
+   "title": "汝南王元悦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "汝南王元悦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs301",
+   "seq": 392,
+   "volume": null,
+   "title": "江文遥传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "江文遥传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs302",
+   "seq": 393,
+   "volume": null,
+   "title": "江阳王元继传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "江阳王元继传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs303",
+   "seq": 394,
+   "volume": null,
+   "title": "河南王高孝瑜传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "河南王高孝瑜传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs304",
+   "seq": 395,
+   "volume": null,
+   "title": "河间公拓跋齐传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "河间公拓跋齐传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs305",
+   "seq": 396,
+   "volume": null,
+   "title": "河间王高孝琬传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "河间王高孝琬传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs306",
+   "seq": 397,
+   "volume": null,
+   "title": "流求传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "流求传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs307",
+   "seq": 398,
+   "volume": null,
+   "title": "清河王元怿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "清河王元怿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs308",
+   "seq": 399,
+   "volume": null,
+   "title": "清河王拓跋绍传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "清河王拓跋绍传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs309",
+   "seq": 400,
+   "volume": null,
+   "title": "清河王高岳传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "清河王高岳传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs310",
+   "seq": 401,
+   "volume": null,
+   "title": "渔阳王高绍信传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "渔阳王高绍信传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs311",
+   "seq": 402,
+   "volume": null,
+   "title": "温子传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "温子传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs312",
+   "seq": 403,
+   "volume": null,
+   "title": "源子邕传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "源子邕传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs313",
+   "seq": 404,
+   "volume": null,
+   "title": "源师传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "源师传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs314",
+   "seq": 405,
+   "volume": null,
+   "title": "源彪传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "源彪传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs315",
+   "seq": 406,
+   "volume": null,
+   "title": "源贺传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "源贺传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs316",
+   "seq": 407,
+   "volume": null,
+   "title": "源雄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "源雄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs317",
+   "seq": 408,
+   "volume": null,
+   "title": "潘乐传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "潘乐传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs318",
+   "seq": 409,
+   "volume": null,
+   "title": "炀帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "炀帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs319",
+   "seq": 410,
+   "volume": null,
+   "title": "炀愍皇后萧氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "炀愍皇后萧氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs320",
+   "seq": 411,
+   "volume": null,
+   "title": "熊安生传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "熊安生传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs321",
+   "seq": 412,
+   "volume": null,
+   "title": "燕凤传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "燕凤传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs322",
+   "seq": 413,
+   "volume": null,
+   "title": "牛弘传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "牛弘传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs323",
+   "seq": 414,
+   "volume": null,
+   "title": "独孤信传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "独孤信传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs324",
+   "seq": 415,
+   "volume": null,
+   "title": "独孤永业传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "独孤永业传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs325",
+   "seq": 416,
+   "volume": null,
+   "title": "王世充传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王世充传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs326",
+   "seq": 417,
+   "volume": null,
+   "title": "王劭传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王劭传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs327",
+   "seq": 418,
+   "volume": null,
+   "title": "王建传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王建传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs328",
+   "seq": 419,
+   "volume": null,
+   "title": "王思政传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王思政传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs329",
+   "seq": 420,
+   "volume": null,
+   "title": "王悦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王悦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs330",
+   "seq": 421,
+   "volume": null,
+   "title": "王昕传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王昕传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs331",
+   "seq": 422,
+   "volume": null,
+   "title": "王洛儿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王洛儿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs332",
+   "seq": 423,
+   "volume": null,
+   "title": "王睿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王睿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs333",
+   "seq": 424,
+   "volume": null,
+   "title": "王瞺传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王瞺传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs334",
+   "seq": 425,
+   "volume": null,
+   "title": "王罴传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王罴传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs335",
+   "seq": 426,
+   "volume": null,
+   "title": "王肃传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王肃传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs336",
+   "seq": 427,
+   "volume": null,
+   "title": "王褒传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王褒传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs337",
+   "seq": 428,
+   "volume": null,
+   "title": "王谊传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王谊传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs338",
+   "seq": 429,
+   "volume": null,
+   "title": "王谦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王谦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs339",
+   "seq": 430,
+   "volume": null,
+   "title": "王轨传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王轨传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs340",
+   "seq": 431,
+   "volume": null,
+   "title": "王颁传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "王颁传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs341",
+   "seq": 432,
+   "volume": null,
+   "title": "琅邪王高俨传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "琅邪王高俨传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs342",
+   "seq": 433,
+   "volume": null,
+   "title": "甄琛传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "甄琛传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs343",
+   "seq": 434,
+   "volume": null,
+   "title": "田式传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "田式传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs344",
+   "seq": 435,
+   "volume": null,
+   "title": "皇甫玉传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "皇甫玉传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs345",
+   "seq": 436,
+   "volume": null,
+   "title": "皮景和传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "皮景和传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs346",
+   "seq": 437,
+   "volume": null,
+   "title": "眭夸传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "眭夸传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs347",
+   "seq": 438,
+   "volume": null,
+   "title": "祖[王廷]传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "祖[王廷]传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs348",
+   "seq": 439,
+   "volume": null,
+   "title": "祖莹传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "祖莹传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs349",
+   "seq": 440,
+   "volume": null,
+   "title": "神元帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "神元帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs350",
+   "seq": 441,
+   "volume": null,
+   "title": "秦王杨俊传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "秦王杨俊传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs351",
+   "seq": 442,
+   "volume": null,
+   "title": "程骏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "程骏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs352",
+   "seq": 443,
+   "volume": null,
+   "title": "穆亮传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "穆亮传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs353",
+   "seq": 444,
+   "volume": null,
+   "title": "穆寿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "穆寿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs354",
+   "seq": 445,
+   "volume": null,
+   "title": "穆崇传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "穆崇传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs355",
+   "seq": 446,
+   "volume": null,
+   "title": "穆绍传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "穆绍传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs356",
+   "seq": 447,
+   "volume": null,
+   "title": "突厥传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "突厥传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs357",
+   "seq": 448,
+   "volume": null,
+   "title": "窦泰传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "窦泰传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs358",
+   "seq": 449,
+   "volume": null,
+   "title": "窦炽传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "窦炽传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs359",
+   "seq": 450,
+   "volume": null,
+   "title": "窦瑗传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "窦瑗传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs360",
+   "seq": 451,
+   "volume": null,
+   "title": "窦瑾传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "窦瑾传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs361",
+   "seq": 452,
+   "volume": null,
+   "title": "綦连猛传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "綦连猛传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs362",
+   "seq": 453,
+   "volume": null,
+   "title": "羊祉传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "羊祉传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs363",
+   "seq": 454,
+   "volume": null,
+   "title": "耿豪传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "耿豪传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs364",
+   "seq": 455,
+   "volume": null,
+   "title": "胡国珍传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "胡国珍传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs365",
+   "seq": 456,
+   "volume": null,
+   "title": "节义传序",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "节义传序"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs366",
+   "seq": 457,
+   "volume": null,
+   "title": "苏威传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "苏威传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs367",
+   "seq": 458,
+   "volume": null,
+   "title": "苏琼传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "苏琼传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs368",
+   "seq": 459,
+   "volume": null,
+   "title": "苏绰传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "苏绰传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs369",
+   "seq": 460,
+   "volume": null,
+   "title": "范阳王高绍义传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "范阳王高绍义传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs370",
+   "seq": 461,
+   "volume": null,
+   "title": "萧吉传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "萧吉传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs371",
+   "seq": 462,
+   "volume": null,
+   "title": "萧宝夤传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "萧宝夤传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs372",
+   "seq": 463,
+   "volume": null,
+   "title": "萧赞传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "萧赞传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs373",
+   "seq": 464,
+   "volume": null,
+   "title": "董绍传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "董绍传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs374",
+   "seq": 465,
+   "volume": null,
+   "title": "薛修义传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "薛修义传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs375",
+   "seq": 466,
+   "volume": null,
+   "title": "薛孤延传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "薛孤延传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs376",
+   "seq": 467,
+   "volume": null,
+   "title": "薛瞮传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "薛瞮传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs377",
+   "seq": 468,
+   "volume": null,
+   "title": "薛聪传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "薛聪传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs378",
+   "seq": 469,
+   "volume": null,
+   "title": "薛胄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "薛胄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs379",
+   "seq": 470,
+   "volume": null,
+   "title": "薛道衡传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "薛道衡传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs380",
+   "seq": 471,
+   "volume": null,
+   "title": "虞世基传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "虞世基传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs381",
+   "seq": 472,
+   "volume": null,
+   "title": "虞庆则传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "虞庆则传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs382",
+   "seq": 473,
+   "volume": null,
+   "title": "蠕蠕传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "蠕蠕传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs383",
+   "seq": 474,
+   "volume": null,
+   "title": "蠕蠕公主郁久闾氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "蠕蠕公主郁久闾氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs384",
+   "seq": 475,
+   "volume": null,
+   "title": "袁充传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "袁充传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs385",
+   "seq": 476,
+   "volume": null,
+   "title": "袁翻传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "袁翻传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs386",
+   "seq": 477,
+   "volume": null,
+   "title": "袁聿修传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "袁聿修传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs387",
+   "seq": 478,
+   "volume": null,
+   "title": "裴伯茂传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴伯茂传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs388",
+   "seq": 479,
+   "volume": null,
+   "title": "裴佗传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴佗传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs389",
+   "seq": 480,
+   "volume": null,
+   "title": "裴侠传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴侠传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs390",
+   "seq": 481,
+   "volume": null,
+   "title": "裴叔业传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴叔业传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs391",
+   "seq": 482,
+   "volume": null,
+   "title": "裴安祖传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴安祖传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs392",
+   "seq": 483,
+   "volume": null,
+   "title": "裴政传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴政传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs393",
+   "seq": 484,
+   "volume": null,
+   "title": "裴文举传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴文举传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs394",
+   "seq": 485,
+   "volume": null,
+   "title": "裴植传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴植传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs395",
+   "seq": 486,
+   "volume": null,
+   "title": "裴矩传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴矩传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs396",
+   "seq": 487,
+   "volume": null,
+   "title": "裴粲传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴粲传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs397",
+   "seq": 488,
+   "volume": null,
+   "title": "裴肃传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴肃传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs398",
+   "seq": 489,
+   "volume": null,
+   "title": "裴蕴传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴蕴传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs399",
+   "seq": 490,
+   "volume": null,
+   "title": "裴让之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴让之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs400",
+   "seq": 491,
+   "volume": null,
+   "title": "裴诹之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "裴诹之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs401",
+   "seq": 492,
+   "volume": null,
+   "title": "西域传序",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "西域传序"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs402",
+   "seq": 493,
+   "volume": null,
+   "title": "西魏文帝文皇后乙弗氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "西魏文帝文皇后乙弗氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs403",
+   "seq": 494,
+   "volume": null,
+   "title": "西魏文帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "西魏文帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs404",
+   "seq": 495,
+   "volume": null,
+   "title": "许善心传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "许善心传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs405",
+   "seq": 496,
+   "volume": null,
+   "title": "许智藏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "许智藏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs406",
+   "seq": 497,
+   "volume": null,
+   "title": "谯国夫人洗氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "谯国夫人洗氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs407",
+   "seq": 498,
+   "volume": null,
+   "title": "费穆传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "费穆传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs408",
+   "seq": 499,
+   "volume": null,
+   "title": "贺兰祥传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "贺兰祥传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs409",
+   "seq": 500,
+   "volume": null,
+   "title": "贺拔岳传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "贺拔岳传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs410",
+   "seq": 501,
+   "volume": null,
+   "title": "贺拔胜传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "贺拔胜传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs411",
+   "seq": 502,
+   "volume": null,
+   "title": "贺若弼传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "贺若弼传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs412",
+   "seq": 503,
+   "volume": null,
+   "title": "贾思伯传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "贾思伯传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs413",
+   "seq": 504,
+   "volume": null,
+   "title": "贾思同传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "贾思同传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs414",
+   "seq": 505,
+   "volume": null,
+   "title": "赵刚传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "赵刚传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs415",
+   "seq": 506,
+   "volume": null,
+   "title": "赵彦深传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "赵彦深传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs416",
+   "seq": 507,
+   "volume": null,
+   "title": "赵绰传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "赵绰传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs417",
+   "seq": 508,
+   "volume": null,
+   "title": "赵贵传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "赵贵传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs418",
+   "seq": 509,
+   "volume": null,
+   "title": "赵郡王元干传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "赵郡王元干传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs419",
+   "seq": 510,
+   "volume": null,
+   "title": "越王杨侗传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "越王杨侗传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs420",
+   "seq": 511,
+   "volume": null,
+   "title": "辛庆之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "辛庆之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs421",
+   "seq": 512,
+   "volume": null,
+   "title": "辛昂传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "辛昂传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs422",
+   "seq": 513,
+   "volume": null,
+   "title": "辛术传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "辛术传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs423",
+   "seq": 514,
+   "volume": null,
+   "title": "辛琛传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "辛琛传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs424",
+   "seq": 515,
+   "volume": null,
+   "title": "辛雄传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "辛雄传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs425",
+   "seq": 516,
+   "volume": null,
+   "title": "达奚武传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "达奚武传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs426",
+   "seq": 517,
+   "volume": null,
+   "title": "达奚长儒传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "达奚长儒传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs427",
+   "seq": 518,
+   "volume": null,
+   "title": "邢峦传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "邢峦传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs428",
+   "seq": 519,
+   "volume": null,
+   "title": "邢邵传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "邢邵传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs429",
+   "seq": 520,
+   "volume": null,
+   "title": "郑道邕传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "郑道邕传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs430",
+   "seq": 521,
+   "volume": null,
+   "title": "郦道元传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "郦道元传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs431",
+   "seq": 522,
+   "volume": null,
+   "title": "郭祚传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "郭祚传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs432",
+   "seq": 523,
+   "volume": null,
+   "title": "郭衍传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "郭衍传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs433",
+   "seq": 524,
+   "volume": null,
+   "title": "酷吏传序",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "酷吏传序"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs434",
+   "seq": 525,
+   "volume": null,
+   "title": "长孙嵩传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "长孙嵩传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs435",
+   "seq": 526,
+   "volume": null,
+   "title": "阎毗传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "阎毗传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs436",
+   "seq": 527,
+   "volume": null,
+   "title": "阳休之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "阳休之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs437",
+   "seq": 528,
+   "volume": null,
+   "title": "阳固传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "阳固传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs438",
+   "seq": 529,
+   "volume": null,
+   "title": "阳尼传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "阳尼传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs439",
+   "seq": 530,
+   "volume": null,
+   "title": "阳州公高永乐传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "阳州公高永乐传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs440",
+   "seq": 531,
+   "volume": null,
+   "title": "陆丽传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陆丽传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs441",
+   "seq": 532,
+   "volume": null,
+   "title": "陆俟传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陆俟传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs442",
+   "seq": 533,
+   "volume": null,
+   "title": "陆子彰传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陆子彰传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs443",
+   "seq": 534,
+   "volume": null,
+   "title": "陆法和传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陆法和传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs444",
+   "seq": 535,
+   "volume": null,
+   "title": "陆睿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陆睿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs445",
+   "seq": 536,
+   "volume": null,
+   "title": "陆瞨传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陆瞨传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs446",
+   "seq": 537,
+   "volume": null,
+   "title": "陆瞫传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陆瞫传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs447",
+   "seq": 538,
+   "volume": null,
+   "title": "陆腾传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陆腾传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs448",
+   "seq": 539,
+   "volume": null,
+   "title": "陈元康传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陈元康传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs449",
+   "seq": 540,
+   "volume": null,
+   "title": "陈留王拓跋虔传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陈留王拓跋虔传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs450",
+   "seq": 541,
+   "volume": null,
+   "title": "陈眣传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "陈眣传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs451",
+   "seq": 542,
+   "volume": null,
+   "title": "隋文献皇后独孤氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "隋文献皇后独孤氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs452",
+   "seq": 543,
+   "volume": null,
+   "title": "隋河间王杨弘传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "隋河间王杨弘传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs453",
+   "seq": 544,
+   "volume": null,
+   "title": "隋高祖文帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "隋高祖文帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs454",
+   "seq": 545,
+   "volume": null,
+   "title": "隐逸传序",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "隐逸传序"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs455",
+   "seq": 546,
+   "volume": null,
+   "title": "雷绍传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "雷绍传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs456",
+   "seq": 547,
+   "volume": null,
+   "title": "韦孝宽传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韦孝宽传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs457",
+   "seq": 548,
+   "volume": null,
+   "title": "韩凤传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韩凤传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs458",
+   "seq": 549,
+   "volume": null,
+   "title": "韩子熙传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韩子熙传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs459",
+   "seq": 550,
+   "volume": null,
+   "title": "韩显宗传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韩显宗传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs460",
+   "seq": 551,
+   "volume": null,
+   "title": "韩晋明传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韩晋明传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs461",
+   "seq": 552,
+   "volume": null,
+   "title": "韩禽传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韩禽传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs462",
+   "seq": 553,
+   "volume": null,
+   "title": "韩秀传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韩秀传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs463",
+   "seq": 554,
+   "volume": null,
+   "title": "韩褒传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韩褒传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs464",
+   "seq": 555,
+   "volume": null,
+   "title": "韩贤传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韩贤传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs465",
+   "seq": 556,
+   "volume": null,
+   "title": "韩麒麟传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "韩麒麟传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs466",
+   "seq": 557,
+   "volume": null,
+   "title": "颜之推传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "颜之推传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs467",
+   "seq": 558,
+   "volume": null,
+   "title": "高丽传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高丽传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs468",
+   "seq": 559,
+   "volume": null,
+   "title": "高元海传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高元海传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs469",
+   "seq": 560,
+   "volume": null,
+   "title": "高劢传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高劢传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs470",
+   "seq": 561,
+   "volume": null,
+   "title": "高思好传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高思好传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs471",
+   "seq": 562,
+   "volume": null,
+   "title": "高祖孝文帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高祖孝文帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs472",
+   "seq": 563,
+   "volume": null,
+   "title": "高聪传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高聪传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs473",
+   "seq": 564,
+   "volume": null,
+   "title": "高肇传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高肇传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs474",
+   "seq": 565,
+   "volume": null,
+   "title": "高谦之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高谦之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs475",
+   "seq": 566,
+   "volume": null,
+   "title": "高赹传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高赹传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs476",
+   "seq": 567,
+   "volume": null,
+   "title": "高车传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高车传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs477",
+   "seq": 568,
+   "volume": null,
+   "title": "高道穆传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高道穆传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs478",
+   "seq": 569,
+   "volume": null,
+   "title": "高闾传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高闾传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs479",
+   "seq": 570,
+   "volume": null,
+   "title": "高阳王元雍传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高阳王元雍传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs480",
+   "seq": 571,
+   "volume": null,
+   "title": "高阳王高..传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高阳王高..传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs481",
+   "seq": 572,
+   "volume": null,
+   "title": "高隆之传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "高隆之传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs482",
+   "seq": 573,
+   "volume": null,
+   "title": "魏先世纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "魏先世纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs483",
+   "seq": 574,
+   "volume": null,
+   "title": "魏兰根传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "魏兰根传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs484",
+   "seq": 575,
+   "volume": null,
+   "title": "魏收传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "魏收传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs485",
+   "seq": 576,
+   "volume": null,
+   "title": "魏澹传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "魏澹传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs486",
+   "seq": 577,
+   "volume": null,
+   "title": "魏献明皇后贺氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "魏献明皇后贺氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs487",
+   "seq": 578,
+   "volume": null,
+   "title": "鱼俱罗传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "鱼俱罗传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs488",
+   "seq": 579,
+   "volume": null,
+   "title": "鲍宏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "鲍宏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs489",
+   "seq": 580,
+   "volume": null,
+   "title": "黎景熙传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "黎景熙传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs490",
+   "seq": 581,
+   "volume": null,
+   "title": "齐武明皇后娄氏传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "齐武明皇后娄氏传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs491",
+   "seq": 582,
+   "volume": null,
+   "title": "齐炀王宇文宪传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "齐炀王宇文宪传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs492",
+   "seq": 583,
+   "volume": null,
+   "title": "齐赵郡王高睿传",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "齐赵郡王高睿传"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  },
+  {
+   "id": "bs493",
+   "seq": 584,
+   "volume": null,
+   "title": "齐高祖神武帝纪",
+   "body": "zh_extra",
+   "scope": "北朝",
+   "brief": "白话版北史",
+   "figures": [
+    "齐高祖神武帝纪"
+   ],
+   "avail": {
+    "fan": false,
+    "cn": false,
+    "zh": true
+   }
+  }
+ ],
+ "stats": {
+  "totalChapters": 99,
+  "totalItems": 592,
+  "zhExtra": 493,
+  "totalVolumes": 99,
+  "byBody": {
+   "juan": 99,
+   "zh_extra": 493
+  },
+  "editions": 2,
+  "annotatorThree": []
+ }
+}

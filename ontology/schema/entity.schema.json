@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yejinlei.github.io/china-history/ontology/schema/entity.schema.json",
+  "title": "中国通史本体论 · 实体规范 schema",
+  "version": "1.0.0",
+  "description": "对应 ontology/ONTOLOGY-SPEC.md v1.0 第 4—6 章。一条实体 = 一行 JSONL。",
+  "oneOf": [
+    { "$ref": "#/$defs/Period" },
+    { "$ref": "#/$defs/Phase" },
+    { "$ref": "#/$defs/Polity" },
+    { "$ref": "#/$defs/Person" },
+    { "$ref": "#/$defs/Place" },
+    { "$ref": "#/$defs/Event" },
+    { "$ref": "#/$defs/Reign" },
+    { "$ref": "#/$defs/Journey" },
+    { "$ref": "#/$defs/Corridor" },
+    { "$ref": "#/$defs/Work" },
+    { "$ref": "#/$defs/Audio" },
+    { "$ref": "#/$defs/Pinyin" },
+    { "$ref": "#/$defs/RegionalEra" },
+    { "$ref": "#/$defs/Relation" }
+  ],
+  "$defs": {
+    "coordinate": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "number" },
+      "description": "WGS84 [经度, 纬度]，经度 -180..180，纬度 -90..90"
+    },
+    "timeSpan": {
+      "type": "object",
+      "description": "整数年，公元前为负，无 0 年",
+      "properties": {
+        "year": { "type": "integer" },
+        "from": { "type": "integer" },
+        "to": { "type": "integer" },
+        "until": { "type": "integer" },
+        "focus": { "type": "integer" },
+        "birth": { "type": "integer" },
+        "death": { "type": "integer" },
+        "durationYears": { "type": "integer", "minimum": 0 },
+        "precision": { "enum": ["exact", "approx", "circa"] },
+        "era": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "ref": {
+      "type": "object",
+      "required": ["work"],
+      "properties": {
+        "work": { "type": "string", "minLength": 1 },
+        "juan": { "type": "array", "items": { "type": "string" } },
+        "edition": { "type": "string" },
+        "quote": { "type": "string" },
+        "pageRef": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "dataset": { "type": "string" },
+        "file": { "type": "string" },
+        "key": { "type": "string" },
+        "work": { "type": "string" },
+        "edition": { "type": "string" },
+        "quote": { "type": "string" }
+      },
+      "additionalProperties": true,
+      "anyOf": [
+        { "required": ["dataset"] },
+        { "required": ["work"] }
+      ]
+    },
+    "label": {
+      "type": "object",
+      "required": ["zh"],
+      "properties": {
+        "zh": { "type": "string", "minLength": 1 },
+        "en": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "conflict": {
+      "type": "object",
+      "properties": {
+        "field": { "type": "string" },
+        "values": {},
+        "sources": { "type": "array", "items": { "type": "string" } },
+        "note": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "base": {
+      "type": "object",
+      "required": ["id", "type", "label", "axes", "layer", "source", "provenance", "confidence"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(ch|sj|hs|hhs|sgz)_[a-z]{3}_[A-Za-z0-9_-]+$",
+          "description": "前缀_类型段_键，或 前缀_类型段_h<MD5前9位>"
+        },
+        "type": { "type": "string" },
+        "label": { "$ref": "#/$defs/label" },
+        "axes": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "enum": ["A1", "A2", "A3", "A4", "A5", "A6"] }
+        },
+        "layer": { "enum": ["L0", "L1", "L2", "L3", "L4", "L5", "L6"] },
+        "source": { "type": "string", "minLength": 1 },
+        "provenance": { "$ref": "#/$defs/provenance" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "names": { "type": "array", "items": { "type": "string" } },
+        "aliases": { "type": "array", "items": { "type": "string" } },
+        "time": { "$ref": "#/$defs/timeSpan" },
+        "coord": { "$ref": "#/$defs/coordinate" },
+        "refs": { "type": "array", "items": { "$ref": "#/$defs/ref" } },
+        "conflicts": { "type": "array", "items": { "$ref": "#/$defs/conflict" } },
+        "keywords": { "type": "array", "items": { "type": "string" } },
+        "summary": { "type": "string" },
+        "crossrefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["dataset", "id"],
+            "properties": {
+              "dataset": { "type": "string" },
+              "id": { "type": "string" }
+            }
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "Period": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Period" },
+        "time": { "$ref": "#/$defs/timeSpan" },
+        "seat": { "type": "string" },
+        "tint": { "type": "string", "pattern": "^#?[0-9a-fA-F]{3,8}$" }
+      },
+      "required": ["time"]
+    },
+    "Phase": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Phase" },
+        "time": { "$ref": "#/$defs/timeSpan" },
+        "snapshot": { "type": "string" },
+        "overview": { "type": "string" }
+      },
+      "required": ["time"]
+    },
+    "Polity": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Polity" },
+        "time": { "$ref": "#/$defs/timeSpan" },
+        "titles": { "type": "array", "items": { "type": "string" } },
+        "seat": { "type": "string" },
+        "rulers": { "type": "string" },
+        "geometryRef": { "type": "string" }
+      },
+      "required": ["time"]
+    },
+    "Person": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Person" },
+        "courtesy": { "type": "string" },
+        "eventCount": { "type": "integer", "minimum": 0 }
+      },
+      "required": ["names"]
+    },
+    "Place": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Place" },
+        "placeType": { "enum": ["settlement", "pass", "gazetteer", "city"] },
+        "modernName": { "type": "string" },
+        "appearYear": { "type": "integer" },
+        "vanishYear": { "type": "integer" },
+        "isCapital": { "type": "boolean" },
+        "capitalPeriods": {
+          "type": "array",
+          "items": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "integer" } }
+        },
+        "remark": { "type": "string" },
+        "attestedIn": { "type": "array", "items": { "type": "string" } },
+        "tier": { "type": "integer" }
+      },
+      "required": ["coord", "placeType", "names"]
+    },
+    "Event": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Event" },
+        "time": { "$ref": "#/$defs/timeSpan" },
+        "places": { "type": "array", "items": { "type": "string" } },
+        "coords": { "type": "array", "items": { "$ref": "#/$defs/coordinate" } },
+        "persons": { "type": "array", "items": { "type": "string" } },
+        "kind": { "enum": ["milestone", "landmark"] }
+      },
+      "required": ["time", "refs"],
+      "description": "史源 refs 为规范必填；存量数据部分缺失，校验器按告警统计覆盖率"
+    },
+    "Reign": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Reign" },
+        "monarch": { "type": "string" },
+        "time": { "$ref": "#/$defs/timeSpan" },
+        "eraNames": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["monarch", "time"]
+    },
+    "Journey": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Journey" },
+        "span": { "type": "string" },
+        "color": { "type": "string" },
+        "stops": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["coord"],
+            "properties": {
+              "name": { "type": ["string", "null"] },
+              "modern": { "type": ["string", "null"] },
+              "coord": { "$ref": "#/$defs/coordinate" },
+              "role": { "type": ["string", "null"] },
+              "year": { "type": ["integer", "null"] },
+              "note": { "type": ["string", "null"] }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "required": ["stops"]
+    },
+    "Corridor": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Corridor" },
+        "kind": { "enum": ["silk", "canal", "wall", "road"] },
+        "nodes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["coord"],
+            "properties": {
+              "name": { "type": ["string", "null"] },
+              "modern": { "type": ["string", "null"] },
+              "coord": { "$ref": "#/$defs/coordinate" },
+              "role": { "type": ["string", "null"] }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "required": ["nodes"]
+    },
+    "Work": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Work" },
+        "author": { "type": "string" },
+        "era": { "type": "string" },
+        "compType": { "type": "string" },
+        "juanCount": { "type": "integer", "minimum": 0 },
+        "edition": { "type": "string" }
+      }
+    },
+    "Audio": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Audio" },
+        "kind": { "enum": ["guqin", "narration", "ambient"] },
+        "mp3": { "type": "string" },
+        "ogg": { "type": "string" },
+        "durationSec": { "type": "number", "minimum": 0 },
+        "credit": { "type": "string" }
+      }
+    },
+    "Pinyin": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "Pinyin" },
+        "scope": { "enum": ["milestones", "landmarks"] },
+        "periodKey": { "type": "string" },
+        "rows": {}
+      }
+    },
+    "RegionalEra": {
+      "allOf": [{ "$ref": "#/$defs/base" }],
+      "properties": {
+        "type": { "const": "RegionalEra" },
+        "regime": { "type": "string" },
+        "polities": { "type": "array", "items": { "type": "string" } },
+        "time": { "$ref": "#/$defs/timeSpan" },
+        "spans": { "type": "array" }
+      }
+    },
+    "Relation": {
+      "type": "object",
+      "required": ["subject", "predicate", "object"],
+      "properties": {
+        "subject": { "type": "string", "minLength": 1 },
+        "predicate": {
+          "enum": [
+            "belongsTo", "occursIn", "activeIn", "inPeriod", "capitalInDynasty",
+            "partOf", "locatedIn", "foughtAt", "sourcedFrom", "succeededBy",
+            "traveledBy", "alliedWith", "warWith"
+          ]
+        },
+        "object": { "type": "string", "minLength": 1 },
+        "year": { "type": "integer" },
+        "periods": {
+          "type": "array",
+          "items": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "integer" } }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
