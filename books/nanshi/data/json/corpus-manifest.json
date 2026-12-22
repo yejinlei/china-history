@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "note": "《南史》原文与白话语料，据公开整理本清洗切分。",
+ "updated": "2026-12-22",
+ "note": "《南史》原文与白话语料，据公开整理本清洗切分。 原文据公开整理本(24shi.wiki)校核替换。",
  "texts": [
   {
    "id": "baiwen",
@@ -10,7 +10,7 @@
    "file": "",
    "chapterDir": "corpus/texts/chapters/baiwen",
    "units": 80,
-   "chars": 821412,
+   "chars": 805209,
    "kind": "原文"
   },
   {
@@ -21,7 +21,7 @@
    "file": "",
    "chapterDir": "corpus/texts/chapters/baiwen_cn",
    "units": 80,
-   "chars": 821412,
+   "chars": 828104,
    "kind": "原文·简体"
   },
   {
@@ -32,7 +32,7 @@
    "file": "",
    "chapterDir": "corpus/texts/chapters/zh",
    "units": 248,
-   "chars": 559225,
+   "chars": 570295,
    "kind": "白话"
   }
  ],

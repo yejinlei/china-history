@@ -1,1 +1,47 @@
-{"updated": "2026-12-19", "note": "《晋书》原文与白话语料，据公开整理本清洗切分。", "texts": [{"id": "baiwen", "title": "晋书·原文（繁体·整理本）", "abbr": "繁文", "lang": "zh-Hant", "file": "", "chapterDir": "corpus/texts/chapters/baiwen", "units": 100, "chars": 1143253, "kind": "原文"}, {"id": "baiwen_cn", "title": "晋书·原文（简体）", "abbr": "简文", "lang": "zh-Hans", "file": "", "chapterDir": "corpus/texts/chapters/baiwen_cn", "units": 100, "chars": 1143253, "kind": "原文·简体"}, {"id": "zh", "title": "晋书·白话今译", "abbr": "白话", "lang": "zh-Hans", "file": "", "chapterDir": "corpus/texts/chapters/zh", "units": 166, "chars": 1187800, "kind": "白话"}], "materials": [], "statusVocab": [{"id": "readable", "label": "全文入库", "desc": "已在站内接入逐篇阅读"}]}
+{
+ "updated": "2026-12-22",
+ "note": "《晋书》原文与白话语料，据公开整理本清洗切分。 原文据公开整理本(24shi.wiki)校核替换。",
+ "texts": [
+  {
+   "id": "baiwen",
+   "title": "晋书·原文（繁体·整理本）",
+   "abbr": "繁文",
+   "lang": "zh-Hant",
+   "file": "",
+   "chapterDir": "corpus/texts/chapters/baiwen",
+   "units": 130,
+   "chars": 1381316,
+   "kind": "原文"
+  },
+  {
+   "id": "baiwen_cn",
+   "title": "晋书·原文（简体）",
+   "abbr": "简文",
+   "lang": "zh-Hans",
+   "file": "",
+   "chapterDir": "corpus/texts/chapters/baiwen_cn",
+   "units": 130,
+   "chars": 1414946,
+   "kind": "原文·简体"
+  },
+  {
+   "id": "zh",
+   "title": "晋书·白话今译",
+   "abbr": "白话",
+   "lang": "zh-Hans",
+   "file": "",
+   "chapterDir": "corpus/texts/chapters/zh",
+   "units": 166,
+   "chars": 1198967,
+   "kind": "白话"
+  }
+ ],
+ "materials": [],
+ "statusVocab": [
+  {
+   "id": "readable",
+   "label": "全文入库",
+   "desc": "已在站内接入逐篇阅读"
+  }
+ ]
+}

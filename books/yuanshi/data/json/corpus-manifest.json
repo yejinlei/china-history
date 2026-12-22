@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "note": "《元史》原文与白话语料，据公开整理本清洗切分。",
+ "updated": "2026-12-22",
+ "note": "《元史》原文与白话语料，据公开整理本清洗切分。 原文据公开整理本(24shi.wiki)校核替换。",
  "texts": [
   {
    "id": "baiwen",
@@ -10,7 +10,7 @@
    "file": "",
    "chapterDir": "corpus/texts/chapters/baiwen",
    "units": 210,
-   "chars": 1167299,
+   "chars": 1902580,
    "kind": "原文"
   },
   {
@@ -21,7 +21,7 @@
    "file": "",
    "chapterDir": "corpus/texts/chapters/baiwen_cn",
    "units": 210,
-   "chars": 1167299,
+   "chars": 1897984,
    "kind": "原文·简体"
   },
   {
@@ -32,7 +32,7 @@
    "file": "",
    "chapterDir": "corpus/texts/chapters/zh",
    "units": 26,
-   "chars": 326548,
+   "chars": 328300,
    "kind": "白话"
   }
  ],
