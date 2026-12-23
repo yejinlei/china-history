@@ -739,7 +739,7 @@
   {
    "id": "yuan048",
    "title": "表第一 后妃表",
-   "chars": 4,
+   "chars": 842,
    "body": "biao",
    "top": "表"
   },
@@ -774,7 +774,7 @@
   {
    "id": "yuan205",
    "title": "表第五 下 三公表二",
-   "chars": 22,
+   "chars": 500,
    "body": "biao",
    "top": "表"
   },
@@ -788,56 +788,56 @@
   {
    "id": "yuan206",
    "title": "表第六 下 宰相年表二",
-   "chars": 22,
+   "chars": 2244,
    "body": "biao",
    "top": "表"
   },
   {
    "id": "yuan049",
    "title": "列传第一 后妃一",
-   "chars": 10,
+   "chars": 2068,
    "body": "liezhuan",
    "top": "列传"
   },
   {
    "id": "yuan050",
    "title": "列传第二 睿宗",
-   "chars": 8,
+   "chars": 3371,
    "body": "liezhuan",
    "top": "列传"
   },
   {
    "id": "yuan051",
    "title": "列传第三 后妃二",
-   "chars": 9,
+   "chars": 1832,
    "body": "liezhuan",
    "top": "列传"
   },
   {
    "id": "yuan052",
    "title": "列传第四",
-   "chars": 8,
+   "chars": 1225,
    "body": "liezhuan",
    "top": "列传"
   },
   {
    "id": "yuan053",
    "title": "列传第五",
-   "chars": 9,
+   "chars": 487,
    "body": "liezhuan",
    "top": "列传"
   },
   {
    "id": "yuan054",
    "title": "列传第六",
-   "chars": 9,
+   "chars": 3915,
    "body": "liezhuan",
    "top": "列传"
   },
   {
    "id": "yuan055",
    "title": "列传第七",
-   "chars": 10,
+   "chars": 2232,
    "body": "liezhuan",
    "top": "列传"
   },
